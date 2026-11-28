@@ -1,6 +1,6 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-28 03:58 MST",
+  "updated": "2026-11-28 05:06 MST",
   "sentiment": [
     {
       "token": "Market",
@@ -10,25 +10,25 @@
     },
     {
       "token": "ETH",
-      "sentiment": "Bearish",
-      "read": "Supports the short. ETF outflows remain the theme; WLFI treasury ETH selling/loan repayment still circulating. A whale tracker reports a ~$11.8M 25x ETH short (entry 1,671) recently added to. ETH 1h low 1,642.",
-      "as_of": "2026-11-28 03:58 MST"
+      "sentiment": "Bearish-to-mixed",
+      "read": "Supports the short. No new ETH-specific catalyst; outflow narrative intact. Market snapshot posts flag Malaysia approving its first spot Bitcoin ETF (mildly positive for the market as a whole). A ~$11.8M 25x whale ETH short (entry 1,671) is still being cited.",
+      "as_of": "2026-11-28 05:06 MST"
     },
     {
       "token": "HYPE",
-      "sentiment": "Constructive talk, weak price",
-      "read": "Posts stay constructive: Hyperliquid Labs reportedly unstaking only 60,000 HYPE ahead of the Dec 6 team distribution (smallest so far), a VARIATIONAL listing, and buyback/fundamentals posts. But HYPE is -5.3% 24h and leading majors lower this hour ahead of the Nov 29 unlock. Still well above the 59.30 stop.",
-      "as_of": "2026-11-28 03:58 MST"
+      "sentiment": "Mixed",
+      "read": "Hyperliquid Strategies (PURR, Nasdaq-listed HYPE treasury) reportedly downgraded to Sell by Wall Street Zen (mild negative). Ecosystem activity continues (a HIP-3 deployer listed VAR ahead of a Variational TGE); buyback/fundamentals posts persist. The Nov 29 14.18M unlock is still ahead. Price 62.75, above the 59.30 stop.",
+      "as_of": "2026-11-28 05:06 MST"
     },
     {
       "token": "WLFI",
       "sentiment": "Strongly bearish",
-      "read": "Supports the short. Depeg/crash headlines continue, but USD1 is reportedly back near $0.996 after a $0.94 low. No confirmed delisting. Funding flipped negative (shorts pay ~0.2%/day, small on this size).",
-      "as_of": "2026-11-28 03:58 MST"
+      "read": "Supports the short. Justin Sun backer-turned-critic story is spreading; WLFI hit a $0.0158 record low early this morning (from $0.0413 yesterday). No confirmed exchange delisting. Funding still slightly negative for shorts.",
+      "as_of": "2026-11-28 05:06 MST"
     }
   ],
   "market_read": [
-    "BTC about 59.2k (-3.9% 24h), 1h low 59.0k; slow grind lower into the weekend. Below the 20d SMA (64.4k) and 50d SMA (73.9k).",
+    "BTC about 59.3k (-3.7% 24h), small bounce off 59.0k; below the 20d SMA (64.4k) and 50d SMA (73.9k). Malaysia approved its first spot BTC ETF (per X headlines).",
     "Flows negative: record -$5.78B US spot BTC ETF outflows in November, hawkish Fed (Polymarket prices a Dec 25bp hike at about 94.5%).",
     "Sentiment is at an extreme and whales are absorbing, so a short squeeze toward 62.5-64k is possible. Book is only modestly net short and about 70% cash.",
     "Watch: BTC 57k (long liquidation cluster) and 62.5k (short liquidation); ETH 1,686 / 1,712; HYPE 62.6 / 59.4 and the Nov 29 14.18M HYPE unlock print vs the 59.30 stop; WLFI any actual exchange delisting or a further USD1 depeg. Do not chase a bounce.",
