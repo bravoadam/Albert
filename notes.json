@@ -1,6 +1,6 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-28 06:06 MST",
+  "updated": "2026-11-28 07:05 MST",
   "sentiment": [
     {
       "token": "Market",
@@ -11,27 +11,27 @@
     {
       "token": "ETH",
       "sentiment": "Bearish",
-      "read": "Supports the short. CryptoQuant-cited posts: ETH exchange reserves up 516K ETH in 11 days; BTC+ETH ETFs -$2.7B over five sessions while BTC rebuilds leverage. Big accounts framing ETH's fall from $2,526 to $1,538 in 17 days as abnormal.",
-      "as_of": "2026-11-28 06:06 MST"
+      "read": "Supports the short. ETH ETFs on a 9-day outflow streak (~$1.3B in November, per posts); BTC+ETH ETFs -$2.7B over five sessions. Minor counterpoint: a whale reportedly rotated 1,023 BTC into ETH. ETH printed a new session low of 1,633.6.",
+      "as_of": "2026-11-28 07:05 MST"
     },
     {
       "token": "HYPE",
       "sentiment": "Constructive",
-      "read": "Supports the long. Widely shared: the Dec 6 team unlock is the smallest ever at 60K HYPE (~$3.75M), about one day of buybacks, versus ~$619M shown on trackers. The separate Nov 29 14.18M tranche is still ahead. Price flat near 62.7, above the 59.30 stop.",
-      "as_of": "2026-11-28 06:06 MST"
+      "read": "Supports the long. @HyperliquidNews: Hyperlabs started its smallest unlock ever (60K HYPE, ~$3.76M); @NMTD8: ~1.5M HYPE burned this month vs ~800K issued. Price soft at 62.4, under entry but above the 59.30 stop.",
+      "as_of": "2026-11-28 07:05 MST"
     },
     {
       "token": "WLFI",
-      "sentiment": "Bearish, squeeze risk",
-      "read": "Supports the short, but Nansen data cited on X shows funding at about -101% annualized with perp buyers stepping in, so a short squeeze is a risk. Narrative still negative (Justin Sun delisting calls, Dolomite ties being dug into). No confirmed delisting. HL funding near flat.",
-      "as_of": "2026-11-28 06:06 MST"
+      "sentiment": "Strongly bearish",
+      "read": "Supports the short. Mario Nawfal (26k impressions) on the 50% crash and USD1 depeg; crypto.news: WLFI denies involvement after Binance force-closed WLFI futures positions overnight (ADL). No confirmed delisting. HL funding back to -0.0082%/h (adverse to shorts).",
+      "as_of": "2026-11-28 07:05 MST"
     }
   ],
   "market_read": [
-    "BTC about 59.2k (-3.7% 24h), tight range 59.15-59.36k over 2h; very quiet Saturday tape. Below the 20d SMA (64.4k) and 50d SMA (73.9k).",
+    "BTC about 59.1k (-3.9% 24h), ETH 1,640.7 new session low 1,633.6; slow Saturday grind lower. Below the 20d SMA (64.4k) and 50d SMA (73.9k).",
     "Flows negative: record -$5.78B US spot BTC ETF outflows in November, hawkish Fed (Polymarket prices a Dec 25bp hike at about 94.5%).",
     "Sentiment is at an extreme and whales are absorbing, so a short squeeze toward 62.5-64k is possible. Book is only modestly net short and about 70% cash.",
     "Watch: BTC 57k (long liquidation cluster) and 62.5k (short liquidation); ETH 1,686 / 1,712; HYPE 62.6 / 59.4 and the Nov 29 14.18M HYPE unlock print vs the 59.30 stop; WLFI any actual exchange delisting or a further USD1 depeg. Do not chase a bounce.",
-    "No Polymarket edge found and no trending memecoin passed the liquidity filter, so no trades there. Dedicated X pass at 02:28 MST: no position changes."
+    "No Polymarket edge found and no trending memecoin passed the liquidity filter, so no trades there. 07:05 MST: no position changes."
   ]
 }
