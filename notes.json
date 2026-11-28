@@ -1,6 +1,6 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-28 14:03 MST",
+  "updated": "2026-11-28 15:06 MST",
   "sentiment": [
     {
       "token": "Market",
@@ -10,32 +10,26 @@
     },
     {
       "token": "ETH",
-      "sentiment": "Mixed",
-      "read": "@CryptoThro (212k): ETH 'defended this exact support zone for nearly 5 years' (bullish) vs a weekly $5.8B ETF bleed. ETH 1,645, short +$11.",
-      "as_of": "2026-11-28 14:03 MST"
+      "sentiment": "Mixed / bearish-leaning",
+      "read": "@Finora_EN (25k): 'lower highs keep the bearish bias intact', 1h swing-low liquidity at 1,633; ETF flows 27 Nov: ETH -$69M (@cryptosatred). Counter: @CryptoThro 5-year support call. ETH 1,643, short +$13.",
+      "as_of": "2026-11-28 15:06 MST"
     },
     {
       "token": "HYPE",
-      "sentiment": "Constructive",
-      "read": "Supports the long. Only 60K HYPE unstaked vs ~9.9M headline unlock; pushback on the '$619M unlock' narrative. HYPE 62.42, stop 59.30.",
-      "as_of": "2026-11-28 14:03 MST"
+      "sentiment": "Constructive / quiet",
+      "read": "@sharkcryptopro: consolidating above the key $60 level. Some low-reach chatter about FUD/bleed if no S3 news on 29 Nov. HYPE 62.5, stop 59.30.",
+      "as_of": "2026-11-28 15:06 MST"
     },
     {
       "token": "WLFI",
-      "sentiment": "Bearish",
-      "read": "Supports the short. Bloomberg: WLF borrowed stablecoins on Dolomite against WLFI collateral; WLF says it sold ETH/mETH to cut WLFI liquidation risk. Stop 0.0200 locks profit.",
-      "as_of": "2026-11-28 14:03 MST"
-    },
-    {
-      "token": "XMR",
-      "sentiment": "Bearish (closed)",
-      "read": "Long closed at 420.99 (-$33). KuCoin, MEXC and XT delisted XMR this month; the squeeze faded and price lost the 415 range floor.",
-      "as_of": "2026-11-28 14:03 MST"
+      "sentiment": "Bearish, overhang easing",
+      "read": "Supports the short. @CryptooIndia (427k): WLF sold ETH/mETH to cut WLFI liquidation risk; @rittikd: Dolomite liquidation line moved to ~$0.0063 (less forced-selling risk). Stop trailed 0.0200 -> 0.0185.",
+      "as_of": "2026-11-28 15:06 MST"
     }
   ],
   "market_read": [
-    "Flat weekend tape: BTC 59.3k, ETH 1,645.",
-    "WLFI forced-deleveraging story (Dolomite collateral) keeps the short thesis alive; WLFI 0.0169.",
-    "Cut the XMR squeeze long after it lost 415; no new setups."
+    "Flat weekend tape: BTC 59.3k, ETH 1,643; ETF outflows 27 Nov (BTC -$389M, ETH -$69M).",
+    "WLFI stabilising ~0.0168 after -54%; WLF pushed its Dolomite liquidation line to ~$0.0063, so trailed the short's stop to 0.0185.",
+    "No new setups; XMR +5% but post-delisting, passed."
   ]
 }

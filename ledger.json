@@ -20,18 +20,18 @@
       "stop": 1712.0,
       "target": 1540.0,
       "fees_paid": 1.485,
-      "funding_accrued": 0.4003,
+      "funding_accrued": 0.4092,
       "opened_at": "2026-11-28 02:22:57 MST",
       "opened_ms": 1795857777071,
-      "last_check_ms": 1795899801719,
+      "last_check_ms": 1795903598575,
       "mid_at_entry": 1650.05,
       "funding_hourly_at_entry": 5.472e-06,
       "risk_usd_at_stop": 126.97,
       "risk_pct_equity": 1.27,
       "thesis": "Weakest major: -4.7% 24h vs BTC -3.5%, lower highs on 4h (1762->1754->1728->1686), below 20d SMA 1804; ETH ETF outflows; World Liberty treasury dumped 12.1k ETH and still holds 2k ETH withdrawn from Dolomite (overhang). Stop above 4h lower-high zone; target 60d low area.",
       "conviction": "medium-high",
-      "mark": 1644.65,
-      "unrealized_pnl_usd": 11.1
+      "mark": 1643.65,
+      "unrealized_pnl_usd": 13.11
     },
     {
       "id": "P002",
@@ -48,18 +48,18 @@
       "stop": 59.3,
       "target": 70.0,
       "fees_paid": 0.8775,
-      "funding_accrued": -0.0836,
+      "funding_accrued": -0.0605,
       "opened_at": "2026-11-28 02:22:59 MST",
       "opened_ms": 1795857779187,
-      "last_check_ms": 1795899802397,
+      "last_check_ms": 1795903599257,
       "mid_at_entry": 63.4475,
       "funding_hourly_at_entry": 6.692e-06,
       "risk_usd_at_stop": 128.84,
       "risk_pct_equity": 1.29,
       "thesis": "Relative-strength long / beta hedge vs ETH short: HYPE was a top gainer Nov 27 (+8.5%), holding 59.4-60 4h lows while ETH made new lows; largest OI alt on HL, funding near flat. Stop below 4h swing low 59.39; target back into prior 66-70 range.",
       "conviction": "medium",
-      "mark": 62.3935,
-      "unrealized_pnl_usd": -32.07
+      "mark": 62.537,
+      "unrealized_pnl_usd": -27.63
     },
     {
       "id": "P003",
@@ -73,21 +73,21 @@
       "leverage": 2.0,
       "margin_usd": 106.67,
       "est_liq_px": 0.029891,
-      "stop": 0.02,
+      "stop": 0.0185,
       "target": 0.015,
       "fees_paid": 0.0960048,
-      "funding_accrued": -0.1669,
+      "funding_accrued": -0.21,
       "opened_at": "2026-11-28 02:23:00 MST",
       "opened_ms": 1795857780927,
-      "last_check_ms": 1795899803174,
+      "last_check_ms": 1795903599960,
       "mid_at_entry": 0.021357,
       "funding_hourly_at_entry": 0.0001275904,
       "risk_usd_at_stop": 72.96,
       "risk_pct_equity": 0.73,
       "thesis": "Broken token: -50% on treasury ETH fire-sale + Dolomite deleveraging, USD1 depeg to 0.94 on Binance, Dolomite USD1 market ~100% utilized; longs paying ~0.3%/day funding to shorts. Small size because post-crash bounces are violent; stop above post-crash consolidation, target toward ~0.015 (near day low / Dolomite liq zone ~0.0118).",
       "conviction": "low-medium (lottery-sized)",
-      "mark": 0.016934,
-      "unrealized_pnl_usd": 43.97
+      "mark": 0.016779,
+      "unrealized_pnl_usd": 45.47
     }
   ],
   "closed_trades": [
@@ -302,6 +302,13 @@
     {
       "ts": "2026-11-28 14:03:23 MST",
       "equity": 10013.39,
+      "cash": 9990.39,
+      "open_positions": 3,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 15:06:39 MST",
+      "equity": 10021.34,
       "cash": 9990.39,
       "open_positions": 3,
       "note": "mark"
