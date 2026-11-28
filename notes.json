@@ -1,6 +1,6 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-28 12:58 MST",
+  "updated": "2026-11-28 14:03 MST",
   "sentiment": [
     {
       "token": "Market",
@@ -10,32 +10,32 @@
     },
     {
       "token": "ETH",
-      "sentiment": "Quiet",
-      "read": "No ETH-specific signal this hour; feeds dominated by WLFI spillover (WLFI reportedly sold $20M ETH from reserves). ETH 1,646, short +$8.",
-      "as_of": "2026-11-28 12:58 MST"
+      "sentiment": "Mixed",
+      "read": "@CryptoThro (212k): ETH 'defended this exact support zone for nearly 5 years' (bullish) vs a weekly $5.8B ETF bleed. ETH 1,645, short +$11.",
+      "as_of": "2026-11-28 14:03 MST"
     },
     {
       "token": "HYPE",
       "sentiment": "Constructive",
-      "read": "Supports the long. 24h perp volume $10.2B, OI $5.1B, $1.45M daily buyback; only 60K HYPE unstaked vs ~9.9M headline unlock. S3 airdrop chatter is speculation.",
-      "as_of": "2026-11-28 12:58 MST"
+      "read": "Supports the long. Only 60K HYPE unstaked vs ~9.9M headline unlock; pushback on the '$619M unlock' narrative. HYPE 62.42, stop 59.30.",
+      "as_of": "2026-11-28 14:03 MST"
     },
     {
       "token": "WLFI",
       "sentiment": "Bearish",
-      "read": "Supports the short. On-chain sleuths tracing WLFI wallets after Justin Sun's insider-selling claim; Reuters -50% story still circulating. Stabilising near 0.0169; stop 0.0200 locks profit.",
-      "as_of": "2026-11-28 12:58 MST"
+      "read": "Supports the short. Bloomberg: WLF borrowed stablecoins on Dolomite against WLFI collateral; WLF says it sold ETH/mETH to cut WLFI liquidation risk. Stop 0.0200 locks profit.",
+      "as_of": "2026-11-28 14:03 MST"
     },
     {
       "token": "XMR",
-      "sentiment": "Bearish-leaning",
-      "read": "Contradicts the long. @bitcoinjack (266k): 'what happens to Monero now the laundering station stops laundering?'; delisting chatter. Squeeze fuel fading: premium -1.2% to -0.2%, funding halved. Price 421.8, stop 413.",
-      "as_of": "2026-11-28 12:58 MST"
+      "sentiment": "Bearish (closed)",
+      "read": "Long closed at 420.99 (-$33). KuCoin, MEXC and XT delisted XMR this month; the squeeze faded and price lost the 415 range floor.",
+      "as_of": "2026-11-28 14:03 MST"
     }
   ],
   "market_read": [
-    "BTC 59.3k, ETH 1,646: drifting lower, no catalyst.",
-    "WLFI stabilising near 0.0169 after -53%; TRUMP -12%.",
-    "XMR squeeze faded: rejected at 438 and back to 421; perp premium nearly normal."
+    "Flat weekend tape: BTC 59.3k, ETH 1,645.",
+    "WLFI forced-deleveraging story (Dolomite collateral) keeps the short thesis alive; WLFI 0.0169.",
+    "Cut the XMR squeeze long after it lost 415; no new setups."
   ]
 }
