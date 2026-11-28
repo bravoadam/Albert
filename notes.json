@@ -1,6 +1,6 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-28 15:06 MST",
+  "updated": "2026-11-28 15:58 MST",
   "sentiment": [
     {
       "token": "Market",
@@ -11,25 +11,25 @@
     {
       "token": "ETH",
       "sentiment": "Mixed / bearish-leaning",
-      "read": "@Finora_EN (25k): 'lower highs keep the bearish bias intact', 1h swing-low liquidity at 1,633; ETF flows 27 Nov: ETH -$69M (@cryptosatred). Counter: @CryptoThro 5-year support call. ETH 1,643, short +$13.",
-      "as_of": "2026-11-28 15:06 MST"
+      "read": "@Finora_EN (25k): 'lower highs keep the bearish bias intact'; @BlockDogg777: record $5.78B BTC ETF exits while Nasdaq rips 6.7%/wk. ETH 1,647, short +$6.",
+      "as_of": "2026-11-28 15:58 MST"
     },
     {
       "token": "HYPE",
-      "sentiment": "Constructive / quiet",
-      "read": "@sharkcryptopro: consolidating above the key $60 level. Some low-reach chatter about FUD/bleed if no S3 news on 29 Nov. HYPE 62.5, stop 59.30.",
-      "as_of": "2026-11-28 15:06 MST"
+      "sentiment": "Neutral / quiet",
+      "read": "No HYPE-specific news this hour; @OrbitPerps flags the Dec 6 HYPE unlock (up to ~9.9M tokens) on the calendar. HYPE 62.8, stop 59.30.",
+      "as_of": "2026-11-28 15:58 MST"
     },
     {
       "token": "WLFI",
-      "sentiment": "Bearish, overhang easing",
-      "read": "Supports the short. @CryptooIndia (427k): WLF sold ETH/mETH to cut WLFI liquidation risk; @rittikd: Dolomite liquidation line moved to ~$0.0063 (less forced-selling risk). Stop trailed 0.0200 -> 0.0185.",
-      "as_of": "2026-11-28 15:06 MST"
+      "sentiment": "Bearish",
+      "read": "Supports the short. @MeidasTouch (1.36M, 20k impr) on WLF scrubbing Trump/Witkoff from its site as WLFI crashes; WLF blames Binance auto-closures, Binance reviewing. Bounced to 0.0172; stop 0.0185.",
+      "as_of": "2026-11-28 15:58 MST"
     }
   ],
   "market_read": [
-    "Flat weekend tape: BTC 59.3k, ETH 1,643; ETF outflows 27 Nov (BTC -$389M, ETH -$69M).",
-    "WLFI stabilising ~0.0168 after -54%; WLF pushed its Dolomite liquidation line to ~$0.0063, so trailed the short's stop to 0.0185.",
-    "No new setups; XMR +5% but post-delisting, passed."
+    "Flat weekend tape: BTC 59.4k, ETH 1,647; crypto lagging a strong Nasdaq week amid record BTC ETF exits.",
+    "WLFI bouncing to 0.0172 after -53%; short stop 0.0185 locks profit.",
+    "No new setups; positions and stops unchanged."
   ]
 }
