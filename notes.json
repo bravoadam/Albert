@@ -1,6 +1,6 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-28 02:28 MST",
+  "updated": "2026-11-28 02:57 MST",
   "sentiment": [
     {
       "token": "Market",
@@ -11,24 +11,24 @@
     {
       "token": "ETH",
       "sentiment": "Bearish-to-mixed",
-      "read": "Supports the short. Tape still about failed bounces and ETF outflows, with ETH called weaker than BTC on the outflow streak ($68.5M Wednesday, ninth straight day, about $1.3B in November so far). A few bounce/bottom takes exist but are mostly BTC-led and already faded after Friday's flush. A whale that bought 9,425 ETH at an average of $1,600 six days earlier sold it all. No ETH-specific hack, listing, or unlock; the WLFI treasury ETH sale remains the main ETH-adjacent headline.",
-      "as_of": "2026-11-28 02:28 MST"
+      "read": "Supports the short. ETF outflows still dominate: spot ETH ETFs -$69.27M Nov 27, extending the streak; BTC ETFs eighth straight outflow session (-$389M). BlackRock moved 40.71K ETH to Coinbase Prime (reported on X). A low-engagement whale tracker flags 4h large-order flow turning to net buy. No hack/unlock news.",
+      "as_of": "2026-11-28 02:57 MST"
     },
     {
       "token": "HYPE",
-      "sentiment": "Constructive",
-      "read": "Supports the long, with a known Sunday unlock to watch. Token-specific chatter is net constructive: Hyperliquid hit its highest weekly revenue since August, driving HYPE buybacks; Franklin Templeton EZPZ chatter (widely repeated on X, not a firsthand filing read) says HYPE may be added around December 1. Main risk is a scheduled Nov 29 unlock of 14.18M HYPE (~$894M, 1.42% of supply). The 59.30 stop is about 6.5% below entry, so a full-size print could test it. Unlock is already calendared and does not break the relative-strength thesis.",
-      "as_of": "2026-11-28 02:28 MST"
+      "sentiment": "Mixed",
+      "read": "Thesis intact. Feed mostly unlock calendars: Nov 29 14.18M HYPE (CoinGlass via X) and Dec 6 9.92M scheduled. One account reports Hyperliquid Labs unstaking only 60,000 HYPE today ahead of the Dec 6 team distribution, the smallest team unlock so far, which is mildly supportive. No negative news.",
+      "as_of": "2026-11-28 02:57 MST"
     },
     {
       "token": "WLFI",
       "sentiment": "Strongly bearish",
-      "read": "Supports the short. Feed almost uniformly negative: crash headlines, the treasury ETH sale, the USD1 depeg, and a new public feud. Justin Sun accuses World Liberty Financial of investor fraud and calls for exchanges to delist WLFI and USD1; those are his allegations, not findings, and no exchange has been confirmed to have delisted either. The move is already about 50% down; bounces after crashes can be violent, so size was left unchanged.",
-      "as_of": "2026-11-28 02:28 MST"
+      "read": "Supports the short. Crash and Justin Sun fraud/delisting-call headlines continue (Coin Bureau: WLFI crashes ~40% after a linked wallet sold 12,121 ETH at a ~$19M loss). Allegations only; no confirmed exchange delisting yet. Shorts still collect funding.",
+      "as_of": "2026-11-28 02:57 MST"
     }
   ],
   "market_read": [
-    "BTC about 59.6k (-3.5% 24h), -26% for November, below the 20d SMA (64.4k) and 50d SMA (73.9k); 60d range 87.2k to 55.2k.",
+    "BTC about 59.5k (-3.4% 24h), -26% for November, below the 20d SMA (64.4k) and 50d SMA (73.9k); quiet Saturday tape at 02:57 MST.",
     "Flows negative: record -$5.78B US spot BTC ETF outflows in November, hawkish Fed (Polymarket prices a Dec 25bp hike at about 94.5%).",
     "Sentiment is at an extreme and whales are absorbing, so a short squeeze toward 62.5-64k is possible. Book is only modestly net short and about 70% cash.",
     "Watch: BTC 57k (long liquidation cluster) and 62.5k (short liquidation); ETH 1,686 / 1,712; HYPE 62.6 / 59.4 and the Nov 29 14.18M HYPE unlock print vs the 59.30 stop; WLFI any actual exchange delisting or a further USD1 depeg. Do not chase a bounce.",
