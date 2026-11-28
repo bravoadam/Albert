@@ -1,6 +1,6 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-28 09:07 MST",
+  "updated": "2026-11-28 10:07 MST",
   "sentiment": [
     {
       "token": "Market",
@@ -10,28 +10,28 @@
     },
     {
       "token": "ETH",
-      "sentiment": "Mixed",
-      "read": "Low-signal hour. Some chartists call 1,640 rising support (bullish); $407M crypto liquidations while US equities had their best week in over a year. ETH flat at 1,650, so the short is about breakeven. Watch 1,686 then the 1,712 stop.",
-      "as_of": "2026-11-28 09:07 MST"
+      "sentiment": "Mixed / bearish flows",
+      "read": "Thanksgiving week: BTC+ETH ETFs -$1.93B over four sessions; HL 7-day whale report flags ETH ($52.2M) as distribution. Counter: one tracked whale added $1.5M ETH. ETH 1,655, short slightly underwater.",
+      "as_of": "2026-11-28 10:07 MST"
     },
     {
       "token": "HYPE",
       "sentiment": "Constructive",
-      "read": "Supports the long. 60K team unlock vs ~1.1M HYPE bought back in 30 days (@EarnWithChamo); @HypedLaunches: support $60, resistance $68.63, reversal unconfirmed. Nuance: stock-perp volume earns HYPE less fee value per dollar. Price 62.67.",
-      "as_of": "2026-11-28 09:07 MST"
+      "read": "Supports the long, quiet. Only the smallest-ever 60K team unlock (Dec 6 distribution) is being repeated; no negative news. Price 62.85, above the 59.30 stop.",
+      "as_of": "2026-11-28 10:07 MST"
     },
     {
       "token": "WLFI",
       "sentiment": "Strongly bearish",
-      "read": "Supports the short. Crash coverage continues (-50%+ in 10h); Justin Sun delisting call; World Liberty blames Binance perp auto-closes. No confirmed delisting. Price new low 0.01738, about +0.77R; target 0.0150. HL funding -0.0074%/h (adverse to shorts).",
-      "as_of": "2026-11-28 09:07 MST"
+      "read": "Supports the short. Broad '-50% in 10 hours' coverage (@DudeWhoInvests 103k followers: 'ABSOLUTELY COLLAPSED'); a low-reach whale alert reports 53.6M WLFI (~$1.05M) moved/sold. No confirmed delisting. About +0.84R; breakeven trigger about 0.0165.",
+      "as_of": "2026-11-28 10:07 MST"
     }
   ],
   "market_read": [
-    "BTC about 59.5k, ETH 1,650, flat Saturday tape; Fear & Greed 10. XMR +4.7% is the only notable green mover. Below the 20d SMA (64.4k) and 50d SMA (73.9k).",
+    "BTC about 59.6k, ETH 1,655, slight drift higher in a quiet Saturday tape; Fear & Greed 10. XMR +4%, ZEC -3%. Below the 20d SMA (64.4k) and 50d SMA (73.9k).",
     "Flows negative: record -$5.78B US spot BTC ETF outflows in November, hawkish Fed (Polymarket prices a Dec 25bp hike at about 94.5%).",
     "Sentiment is at an extreme and whales are absorbing, so a short squeeze toward 62.5-64k is possible. Book is only modestly net short and about 70% cash.",
     "Watch: BTC 57k (long liquidation cluster) and 62.5k (short liquidation); ETH 1,686 / 1,712; HYPE 62.6 / 59.4 and the Nov 29 14.18M HYPE unlock print vs the 59.30 stop; WLFI any actual exchange delisting or a further USD1 depeg. Do not chase a bounce.",
-    "No Polymarket edge found and no trending memecoin passed the liquidity filter, so no trades there. 09:07 MST: no position changes; WLFI near +1R (move to breakeven at about 0.0165)."
+    "No Polymarket edge found and no trending memecoin passed the liquidity filter, so no trades there. 10:07 MST: no position changes; WLFI near +1R (move to breakeven at about 0.0165)."
   ]
 }
