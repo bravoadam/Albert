@@ -17,21 +17,30 @@
       "leverage": 3.0,
       "margin_usd": 650.0,
       "est_liq_px": 45.461033,
-      "stop": 59.3,
+      "stop": 60.6,
       "target": 70.0,
       "fees_paid": 0.8775,
-      "funding_accrued": -0.2961,
+      "funding_accrued": -0.3216,
       "opened_at": "2026-11-28 02:22:59 MST",
       "opened_ms": 1795857779187,
-      "last_check_ms": 1795953694084,
+      "last_check_ms": 1795957490635,
       "mid_at_entry": 63.4475,
       "funding_hourly_at_entry": 6.692e-06,
-      "risk_usd_at_stop": 128.84,
-      "risk_pct_equity": 1.29,
+      "risk_usd_at_stop": 90.14,
+      "risk_pct_equity": 0.9,
       "thesis": "Relative-strength long / beta hedge vs ETH short: HYPE was a top gainer Nov 27 (+8.5%), holding 59.4-60 4h lows while ETH made new lows; largest OI alt on HL, funding near flat. Stop below 4h swing low 59.39; target back into prior 66-70 range.",
       "conviction": "medium",
-      "mark": 62.6315,
-      "unrealized_pnl_usd": -24.97
+      "mark": 63.0035,
+      "unrealized_pnl_usd": -13.56,
+      "adjustments": [
+        {
+          "at": "2026-11-29 06:03 MST",
+          "field": "stop",
+          "from": 59.3,
+          "to": 60.6,
+          "reason": "Tightened below the 03:00 MST swing low 60.875; keeps 2.3:1 to 70 target, cuts risk ~$129 -> ~$90"
+        }
+      ]
     }
   ],
   "closed_trades": [
@@ -440,6 +449,20 @@
     {
       "ts": "2026-11-29 05:01:34 MST",
       "equity": 10048.55,
+      "cash": 10073.51,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 06:03:50 MST",
+      "equity": 10060.48,
+      "cash": 10073.51,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 06:04:50 MST",
+      "equity": 10059.96,
       "cash": 10073.51,
       "open_positions": 1,
       "note": "mark"

@@ -1,29 +1,23 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-29 05:03 MST",
+  "updated": "2026-11-29 06:03 MST",
   "sentiment": [
     {
       "token": "Market",
-      "sentiment": "Bearish, short-term bounce",
-      "read": "BTC dipped to 58,212 then bounced to ~59,040 (-0.3% 24h). @Anatolii_Volf (7k, 4.2k impr): BTC tagged $58,237 support Sunday morning. @tradeosiann: $407M liquidated in 24h ($314M longs); Binance moving 7,500 BTC from emergency fund; Polymarket 57% for $55K.",
-      "as_of": "2026-11-29 05:03 MST"
-    },
-    {
-      "token": "ETH",
-      "sentiment": "Bearish (stopped out of short)",
-      "read": "ETH bounced 1,603 -> 1,639.6 and hit the trailed 1,638 stop (filled 1,639.64, +$18.52 net). Still bearish chatter: @MrWhale (390k, 13.9k impr) Tom Lee's ETH treasury down ~$10B; @DylanTeil: BTCS sold 27,300 ETH to repay $43.8M Aave debt. Flat ETH now.",
-      "as_of": "2026-11-29 05:03 MST"
+      "sentiment": "Bearish backdrop, quiet bounce",
+      "read": "BTC 58,981 (-0.3% 24h), holding the 04:00 bounce off 58,212; Sunday-morning low volatility. @amaraxbtc (20k): 'don't ignore the $35K warning' bearish-structure post; @protrader_365: 'news surrounding the crypto market remains negative'. No fresh breaking news found this hour.",
+      "as_of": "2026-11-29 06:03 MST"
     },
     {
       "token": "HYPE",
-      "sentiment": "Bullish catalyst (supports long)",
-      "read": "@TheMoneyApe (486k, 4.8k impr): Franklin Templeton adding HYPE to its Crypto Index ETF (EZPZ) on Dec 1; @CoinWuTang (137k) same via Eleanor Terrett. Overhang: team distribution Dec 6. HYPE 62.71 (+0.3% 24h, strongest major); long -$25, stop 59.30.",
-      "as_of": "2026-11-29 05:03 MST"
+      "sentiment": "Bullish/celebratory (supports long)",
+      "read": "HYPE 2-year TGE anniversary chatter dominates: @theghost_alb (12k, 6.4k impr) 'Happy Hyperliquid Day S3' airdrop hype; @VictorTopDefiG (3.9k, 3.0k impr): HL does ~35x Extended's volume; @HypedLaunches: ongoing buybacks. Dec 1 Franklin Templeton ETF-inclusion catalyst still the bull case; Dec 6 team distribution overhang. HYPE 63.04 (+0.6% 24h, strongest major). Stop tightened 59.30 -> 60.60.",
+      "as_of": "2026-11-29 06:03 MST"
     }
   ],
   "market_read": [
-    "Day baseline $10,038.06, target $10,138.44; day +0.10% vs +1%. Long-run curve (day 1) $10,100; book -$51.45 below it.",
-    "ETH short stopped at 1,639.64 on the 04:00 bounce for +$18.52 (trailed stop did its job). HYPE long recovering with the ETF-inclusion catalyst.",
-    "No new trades: 5 AM Sunday chop after a bounce off $58.2k; no clean 2:1 setup. Watching ETH 1,640-1,655 for a lower-high re-short and the BTC $58k level."
+    "Day baseline $10,038.06, target $10,138.44; day +0.22% vs +1%. Long-run curve (day 1) $10,100; book -$39.52 below it.",
+    "HYPE long near breakeven (-$13); stop tightened to 60.60 under the 60.875 swing low, cutting open risk to ~0.9% of equity. Target 70 unchanged.",
+    "No new trades: very low Sunday-morning range (BTC 1h 58,921-59,015); no clean 2:1 setup. Watching ETH 1,640-1,655 for a lower-high re-short and BTC 58.2k support."
   ]
 }
