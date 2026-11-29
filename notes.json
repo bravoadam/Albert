@@ -1,35 +1,29 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-28 22:59 MST",
+  "updated": "2026-11-29 00:07 MST",
   "sentiment": [
     {
       "token": "Market",
-      "sentiment": "Bearish lean / small bounce",
-      "read": "@freeearningidea (15k): 48h heatmap shows a short-liquidation cluster at $60.0-60.5k just above price, thinner liquidity below $59k. @AITrailblazerQ: BTC closed below the $59.3K range low at 5 PM ('strike one'). BTC bounced to 59,560 (-0.2%) this hour.",
-      "as_of": "2026-11-28 22:59 MST"
+      "sentiment": "Bearish / apathetic",
+      "read": "Capitulation tone: @CryptoA40672341 (81k, 2.4k impr) 'done with crypto... be back in 2 years'. @MrWhale (390k): Saylor's BTC holdings down $13.9B, Tom Lee's ETH treasury down ~$10B. @FhilarL: BTC ~1% above the June-bottom line with the November monthly close <2 days out. BTC 59,456 (-0.4%), 1h range ~59.39-59.46k.",
+      "as_of": "2026-11-29 00:07 MST"
     },
     {
       "token": "ETH",
-      "sentiment": "Bearish lean",
-      "read": "@CryptoPatel (65k, 1.5k impr): ETH 'increasingly weak', under a bearish structure, floats sub-$1,000 risk (supports). @dori_coin: frustration that ecosystem growth isn't translating into ETH value (supports). ETH bounced to 1,651.6 (1h high 1,653); short now -$1.6.",
-      "as_of": "2026-11-28 22:59 MST"
+      "sentiment": "Bearish lean (supports short)",
+      "read": "@CryptoPatel (65k, 2.4k impr): ETH 'increasingly weak', bearish HTF structure. @silentphnix: spot ETH ETFs -$69.4M net on Nov 27. @ANCrypto_: WLF sold treasury ETH/mETH to repay debt. ETH 1,648.45; short +$3.8.",
+      "as_of": "2026-11-29 00:07 MST"
     },
     {
       "token": "HYPE",
-      "sentiment": "Neutral / quiet",
-      "read": "No HYPE-specific news this hour; feed is HL ecosystem promos (agents, HIP-3 launchpads). HYPE bounced to 63.31 (+0.6% 24h) off the 62.04 low; long -$6.2, stop 59.30.",
-      "as_of": "2026-11-28 22:59 MST"
-    },
-    {
-      "token": "WLFI",
-      "sentiment": "Bearish (closed)",
-      "read": "Short hit its 0.0150 target on a wick (1h low 0.014956) and closed: +$63 on the last 2/3, +$89 total. @Cointelegraph (2.9M, 23k impr) on WLF's ETH sale; Justin Sun still pushing for delistings. Price bounced to 0.0162.",
-      "as_of": "2026-11-28 18:02 MST"
+      "sentiment": "Neutral / mildly positive",
+      "read": "2nd TGE-anniversary posts; @HypedLaunches: per Eleanor Terrett, Franklin Templeton plans to include HYPE in a crypto product (positive). @XammieCrypt (766 impr) revisits Lazarus funds moving via HL in Aug (negative, old news). HYPE 62.81 (-1.4%); long -$19.3, stop 59.30.",
+      "as_of": "2026-11-29 00:07 MST"
     }
   ],
   "market_read": [
-    "Day 1 goal: baseline $10,000, target $10,100; equity $10,045.72 (+0.46%). Behind pace; no chasing. New baseline at midnight MST.",
-    "Small late bounce: BTC 59,560 (-0.2%), ETH 1,651.6 (-0.2%), HYPE 63.31 (+0.6%), SOL 70.88; majors funding ~0.",
-    "No setup with 2:1 and clean invalidation this hour; ETH and HYPE stops/targets unchanged."
+    "New day: baseline $10,038.06 (00:06 MST mark), target $10,138.44. Long-run 1%/day curve for day 1 = $10,100; book -$61.94 below it.",
+    "Sunday-midnight tape is dead flat: BTC/ETH 1h ranges <0.2%, majors funding ~0. No 2:1 setup with clean invalidation, so no new trades.",
+    "Watch: November monthly close (Mon 5 PM MST), BTC $59.2k lows / $60.0-60.5k short-liquidation cluster; WLFI -15% and TRUMP -7% are the only big movers."
   ]
 }
