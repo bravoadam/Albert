@@ -17,21 +17,21 @@
       "leverage": 3.0,
       "margin_usd": 650.0,
       "est_liq_px": 45.461033,
-      "stop": 65.1,
+      "stop": 65.75,
       "target": 70.0,
       "fees_paid": 0.8775,
-      "funding_accrued": -0.4453,
+      "funding_accrued": -0.4692,
       "opened_at": "2026-11-28 02:22:59 MST",
       "opened_ms": 1795857779187,
-      "last_check_ms": 1795975397295,
+      "last_check_ms": 1795978787317,
       "mid_at_entry": 63.4475,
       "funding_hourly_at_entry": 6.692e-06,
       "risk_usd_at_stop": 0.0,
       "risk_pct_equity": 0.0,
       "thesis": "Relative-strength long / beta hedge vs ETH short: HYPE was a top gainer Nov 27 (+8.5%), holding 59.4-60 4h lows while ETH made new lows; largest OI alt on HL, funding near flat. Stop below 4h swing low 59.39; target back into prior 66-70 range.",
       "conviction": "medium",
-      "mark": 66.0195,
-      "unrealized_pnl_usd": 79.03,
+      "mark": 66.0205,
+      "unrealized_pnl_usd": 79.04,
       "adjustments": [
         {
           "at": "2026-11-29 06:03 MST",
@@ -67,6 +67,13 @@
           "from": 64.05,
           "to": 65.1,
           "reason": "Day hit +1% target (+1.14%); protect mode. Trailed below the 10:00 MST hourly low 65.129; locks ~+$48"
+        },
+        {
+          "at": "2026-11-29 11:59 MST",
+          "field": "stop",
+          "from": 65.1,
+          "to": 65.75,
+          "reason": "Protect mode (day +1.14%); trailed below 11:00 MST hourly low 65.808 after @OnchainLens flagged a whale moving 19.89K HYPE to Robinhood (likely sell). Locks ~+$68"
         }
       ]
     }
@@ -532,6 +539,13 @@
     },
     {
       "ts": "2026-11-29 11:03:17 MST",
+      "equity": 10152.55,
+      "cash": 10073.51,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 11:59:47 MST",
       "equity": 10152.55,
       "cash": 10073.51,
       "open_positions": 1,
