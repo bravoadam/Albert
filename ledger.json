@@ -17,21 +17,21 @@
       "leverage": 3.0,
       "margin_usd": 650.0,
       "est_liq_px": 45.461033,
-      "stop": 62.3,
+      "stop": 63.35,
       "target": 70.0,
       "fees_paid": 0.8775,
-      "funding_accrued": -0.3696,
+      "funding_accrued": -0.3965,
       "opened_at": "2026-11-28 02:22:59 MST",
       "opened_ms": 1795857779187,
-      "last_check_ms": 1795964542221,
+      "last_check_ms": 1795968429887,
       "mid_at_entry": 63.4475,
       "funding_hourly_at_entry": 6.692e-06,
-      "risk_usd_at_stop": 38.01,
-      "risk_pct_equity": 0.38,
+      "risk_usd_at_stop": 5.41,
+      "risk_pct_equity": 0.05,
       "thesis": "Relative-strength long / beta hedge vs ETH short: HYPE was a top gainer Nov 27 (+8.5%), holding 59.4-60 4h lows while ETH made new lows; largest OI alt on HL, funding near flat. Stop below 4h swing low 59.39; target back into prior 66-70 range.",
       "conviction": "medium",
-      "mark": 64.1705,
-      "unrealized_pnl_usd": 22.27,
+      "mark": 64.932,
+      "unrealized_pnl_usd": 45.65,
       "adjustments": [
         {
           "at": "2026-11-29 06:03 MST",
@@ -46,6 +46,13 @@
           "from": 60.6,
           "to": 62.3,
           "reason": "Trailed below the 05:00 MST higher low 62.369 after four higher hourly lows; risk ~$38"
+        },
+        {
+          "at": "2026-11-29 09:07 MST",
+          "field": "stop",
+          "from": 62.3,
+          "to": 63.35,
+          "reason": "Trailed below the 07:00 MST hourly low 63.418 (higher-low staircase 62.37/62.87/63.42/64.09); stop ~breakeven, protects the day near +0.8%"
         }
       ]
     }
@@ -484,6 +491,20 @@
     {
       "ts": "2026-11-29 08:02:22 MST",
       "equity": 10095.78,
+      "cash": 10073.51,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 09:07:02 MST",
+      "equity": 10119.49,
+      "cash": 10073.51,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 09:07:09 MST",
+      "equity": 10119.16,
       "cash": 10073.51,
       "open_positions": 1,
       "note": "mark"
