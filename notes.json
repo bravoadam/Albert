@@ -1,29 +1,29 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-29 14:03 MST",
+  "updated": "2026-11-29 14:59 MST",
   "sentiment": [
     {
       "token": "Market",
-      "sentiment": "Fading, bearish backdrop",
-      "read": "BTC 59,905 (+1.1% day) gave back the 61,070 squeeze high (14:00 hour low 59,764); ETH 1,653 (low 1,647.5). @CryptoReviewing (2.7k impr): BTC set for an 8th straight red week, last seen in 2022. @BFB: $98M 40x BTC long near 59,845, liq ~59,393 sits just below. Weekly/monthly close tonight.",
-      "as_of": "2026-11-29 14:03 MST"
+      "sentiment": "Bearish, selling into weekly close",
+      "read": "BTC 59,483 (+0.4% day); 14:00 hour fell to 59,202, through the ~59,393 liq level @BFB reported for a $98M 40x long (no X post yet confirming that liquidation). ETH 1,642 (low 1,634.9). @CryptoReviewing (4.2k impr): BTC heading for an 8th straight red week, only precedent 2022.",
+      "as_of": "2026-11-29 14:59 MST"
     },
     {
       "token": "HYPE (watch)",
-      "sentiment": "Bullish but sell-flow",
-      "read": "HYPE 64.71 (+3.8%), off the 66.70 high. @AnonVee_ (4.2k impr): 2 years since TGE, up 20x; @OnchainLens (3.5k impr): whale moved 19.89K HYPE (~$1.26M) to Robinhood, likely to sell.",
-      "as_of": "2026-11-29 14:03 MST"
+      "sentiment": "Bullish narrative, price fading",
+      "read": "HYPE 63.80 (+2.0%), 14:00 low 63.39, down from the 66.70 high. @AnonVee_ (4.9k impr): 2 years since TGE, up 20x. The earlier whale-to-Robinhood sell flag (@OnchainLens) still applies.",
+      "as_of": "2026-11-29 14:59 MST"
     },
     {
       "token": "ZEC (watch)",
       "sentiment": "Mildly bullish, fading",
-      "read": "ZEC 738 (+2.9%), pulled back from 762.83 high (14:00 low 736.3). @DyorNetCrypto keeps ZEC on its bullish 1H trend list; @zecblock: 100k+ ZEC moved to the Ironwood pool this week. No price catalyst.",
-      "as_of": "2026-11-29 14:03 MST"
+      "read": "ZEC 731 (+2.1%), 14:00 low 727 vs 762.83 high. @zecblock: 100k+ ZEC moved to the Ironwood pool this week; @DyorNetCrypto bullish 1H trend list. No price catalyst.",
+      "as_of": "2026-11-29 14:59 MST"
     }
   ],
   "market_read": [
     "Day baseline $10,038.06, target $10,138.44; day +1.03%, target still met. Long-run curve (day 1) $10,100; book +$41.28 above it.",
     "Book flat, all cash ($10,141.28). No trades this hour.",
-    "Protect mode: BTC fading toward 59.4-59.8k into the weekly close; not an A-grade short with a 40x whale liq magnet and squeeze risk on both sides. Staying flat."
+    "Risk-off into the weekly/monthly close: BTC lost 60k and ran through the reported 40x whale liq level. Short entry now would be chasing after the flush; staying flat in protect mode."
   ]
 }
