@@ -2,53 +2,9 @@
   "book": "Adam mock crypto paper-trading book (PAPER ONLY)",
   "base_currency": "USDT",
   "starting_equity": 10000.0,
-  "cash": 10053.5079,
+  "cash": 10073.5108,
   "created_at": "2026-11-28 02:22:36 MST",
   "open_positions": [
-    {
-      "id": "P001",
-      "venue": "Hyperliquid perp",
-      "instrument": "ETH-PERP",
-      "coin": "ETH",
-      "side": "short",
-      "size": 2.0,
-      "entry": 1650.0,
-      "notional_usd": 3300.0,
-      "leverage": 4.0,
-      "margin_usd": 825.0,
-      "est_liq_px": 2029.5,
-      "stop": 1638.0,
-      "target": 1540.0,
-      "fees_paid": 1.485,
-      "funding_accrued": 0.7396,
-      "opened_at": "2026-11-28 02:22:57 MST",
-      "opened_ms": 1795857777071,
-      "last_check_ms": 1795949877524,
-      "mid_at_entry": 1650.05,
-      "funding_hourly_at_entry": 5.472e-06,
-      "risk_usd_at_stop": -17.76,
-      "risk_pct_equity": 1.27,
-      "thesis": "Weakest major: -4.7% 24h vs BTC -3.5%, lower highs on 4h (1762->1754->1728->1686), below 20d SMA 1804; ETH ETF outflows; World Liberty treasury dumped 12.1k ETH and still holds 2k ETH withdrawn from Dolomite (overhang). Stop above 4h lower-high zone; target 60d low area.",
-      "conviction": "medium-high",
-      "mark": 1614.75,
-      "unrealized_pnl_usd": 71.24,
-      "adjustments": [
-        {
-          "ts": "2026-11-29 02:04 MST",
-          "field": "stop",
-          "from": 1712.0,
-          "to": 1662.0,
-          "reason": "Trail after breakdown: ETH 1h low 1,611.5; stop above the 1,655 breakdown-candle high, cuts risk to ~0.3%"
-        },
-        {
-          "ts": "2026-11-29 03:58 MST",
-          "field": "stop",
-          "from": 1662.0,
-          "to": 1638.0,
-          "reason": "Trail: ETH made lower low 1,603; stop above the 1,629 lower-high + buffer, locks a small profit"
-        }
-      ]
-    },
     {
       "id": "P002",
       "venue": "Hyperliquid perp",
@@ -64,18 +20,18 @@
       "stop": 59.3,
       "target": 70.0,
       "fees_paid": 0.8775,
-      "funding_accrued": -0.2706,
+      "funding_accrued": -0.2961,
       "opened_at": "2026-11-28 02:22:59 MST",
       "opened_ms": 1795857779187,
-      "last_check_ms": 1795949877977,
+      "last_check_ms": 1795953694084,
       "mid_at_entry": 63.4475,
       "funding_hourly_at_entry": 6.692e-06,
       "risk_usd_at_stop": 128.84,
       "risk_pct_equity": 1.29,
       "thesis": "Relative-strength long / beta hedge vs ETH short: HYPE was a top gainer Nov 27 (+8.5%), holding 59.4-60 4h lows while ETH made new lows; largest OI alt on HL, funding near flat. Stop below 4h swing low 59.39; target back into prior 66-70 range.",
       "conviction": "medium",
-      "mark": 61.3885,
-      "unrealized_pnl_usd": -63.15
+      "mark": 62.6315,
+      "unrealized_pnl_usd": -24.97
     }
   ],
   "closed_trades": [
@@ -177,6 +133,55 @@
       "exit_reason": "TARGET hit (range since last check 0.014956-0.016765)",
       "exit_fee": 0.0674,
       "realized_pnl_usd": 63.02
+    },
+    {
+      "id": "P001",
+      "venue": "Hyperliquid perp",
+      "instrument": "ETH-PERP",
+      "coin": "ETH",
+      "side": "short",
+      "size": 2.0,
+      "entry": 1650.0,
+      "notional_usd": 3300.0,
+      "leverage": 4.0,
+      "margin_usd": 825.0,
+      "est_liq_px": 2029.5,
+      "stop": 1638.0,
+      "target": 1540.0,
+      "fees_paid": 1.485,
+      "funding_accrued": 0.7546,
+      "opened_at": "2026-11-28 02:22:57 MST",
+      "opened_ms": 1795857777071,
+      "last_check_ms": 1795953683516,
+      "mid_at_entry": 1650.05,
+      "funding_hourly_at_entry": 5.472e-06,
+      "risk_usd_at_stop": -17.76,
+      "risk_pct_equity": 1.27,
+      "thesis": "Weakest major: -4.7% 24h vs BTC -3.5%, lower highs on 4h (1762->1754->1728->1686), below 20d SMA 1804; ETH ETF outflows; World Liberty treasury dumped 12.1k ETH and still holds 2k ETH withdrawn from Dolomite (overhang). Stop above 4h lower-high zone; target 60d low area.",
+      "conviction": "medium-high",
+      "mark": 1614.75,
+      "unrealized_pnl_usd": 71.24,
+      "adjustments": [
+        {
+          "ts": "2026-11-29 02:04 MST",
+          "field": "stop",
+          "from": 1712.0,
+          "to": 1662.0,
+          "reason": "Trail after breakdown: ETH 1h low 1,611.5; stop above the 1,655 breakdown-candle high, cuts risk to ~0.3%"
+        },
+        {
+          "ts": "2026-11-29 03:58 MST",
+          "field": "stop",
+          "from": 1662.0,
+          "to": 1638.0,
+          "reason": "Trail: ETH made lower low 1,603; stop above the 1,629 lower-high + buffer, locks a small profit"
+        }
+      ],
+      "exit": 1639.638,
+      "closed_at": "2026-11-29 05:01:23 MST",
+      "exit_reason": "STOP hit (range since last check 1613.5-1639.6)",
+      "exit_fee": 1.4757,
+      "realized_pnl_usd": 18.52
     }
   ],
   "equity_history": [
@@ -423,6 +428,20 @@
       "equity": 10061.6,
       "cash": 10053.51,
       "open_positions": 2,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 05:01:24 MST",
+      "equity": 10047.96,
+      "cash": 10073.51,
+      "open_positions": 1,
+      "note": "P001 ETH STOP @ 1639.64 pnl $18.52"
+    },
+    {
+      "ts": "2026-11-29 05:01:34 MST",
+      "equity": 10048.55,
+      "cash": 10073.51,
+      "open_positions": 1,
       "note": "mark"
     }
   ],
