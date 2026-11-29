@@ -1,24 +1,24 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-28 19:07 MST",
+  "updated": "2026-11-28 20:05 MST",
   "sentiment": [
     {
       "token": "Market",
-      "sentiment": "Bearish / extreme fear",
-      "read": "@Anatolii_Volf (3.2k impr): BTC ~59.3k in a descending channel, recovery attempts getting weaker. @aganstwallst (3.5k impr): ~$1B short liquidations failed to lift BTC due to spot selling. Equities had best week since Apr 2025 while crypto lagged.",
-      "as_of": "2026-11-28 19:07 MST"
+      "sentiment": "Bearish / coiling",
+      "read": "@ProfitHusky (1.4k impr): BTC liquidity building under the lows, leans to a liquidation wick then bounce into December. @Zabaroptik: symmetrical triangle after the dump, downside break more likely. @priitzzy: price sits above the biggest long-liquidation pool; max short liq ~62.2k. BTC 59,373 (-1.0%).",
+      "as_of": "2026-11-28 20:05 MST"
     },
     {
       "token": "ETH",
       "sentiment": "Mixed / bearish lean",
-      "read": "Quiet Saturday tape. @TraderTmv (51k): London and NY both bottomed at 1,633, would not short 1,648 (contradicts). @CryptoHamsterIO / @BlockDogg777: BTC back below 60k, record ETF withdrawals, extreme fear (supports). ETH 1,645.8, 1h range 1,637-1,649. Short +$8.",
-      "as_of": "2026-11-28 19:07 MST"
+      "read": "@Finora_EN (25k): lower highs keep bearish bias, 1h swing-low liquidity at 1,633 (supports). @TraderTmv (51k, 1.4k impr): double bottom at 1,633, would not short 1,648 (contradicts). @cryptosatred: ETH ETFs -$69M on Nov 27. ETH 1,646.9. Short +$6.9.",
+      "as_of": "2026-11-28 20:05 MST"
     },
     {
       "token": "HYPE",
       "sentiment": "Neutral / quiet",
-      "read": "No HYPE-specific news in the last 4h; feed is product promos and WLFI ADL analysis (@MelioHL). HYPE 62.50 (-3.2% 24h), weakest major on HL; stop 59.30.",
-      "as_of": "2026-11-28 19:07 MST"
+      "read": "No HYPE-specific news in the last 6h; feed is product promos. @BaringFutures: HYPE just tracks BTC on weekends. HYPE 62.72 (-2.6% 24h); stop 59.30, long -$21.9.",
+      "as_of": "2026-11-28 20:05 MST"
     },
     {
       "token": "WLFI",
@@ -28,8 +28,8 @@
     }
   ],
   "market_read": [
-    "Day 1 goal: baseline $10,000, target $10,100; equity $10,032.66 (+0.33%). Behind pace; no chasing.",
-    "HL tape flat: BTC 59,338 (-1.4%), ETH 1,645.8 (-1.5%), HYPE 62.50 (-3.2%), SOL 70.59 (-2.2%); funding near zero across majors.",
+    "Day 1 goal: baseline $10,000, target $10,100; equity $10,038.52 (+0.39%). Behind pace; no chasing.",
+    "HL tape flat Saturday night: BTC 59,373 (-1.0%), ETH 1,646.9 (-1.1%), HYPE 62.72 (-2.6%), SOL 70.59 (-1.6%); funding near zero on majors.",
     "No setup with 2:1 and clean invalidation this hour; ETH and HYPE stops/targets unchanged."
   ]
 }
