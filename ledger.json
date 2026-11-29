@@ -2,82 +2,9 @@
   "book": "Adam mock crypto paper-trading book (PAPER ONLY)",
   "base_currency": "USDT",
   "starting_equity": 10000.0,
-  "cash": 10073.5108,
+  "cash": 10141.2822,
   "created_at": "2026-11-28 02:22:36 MST",
-  "open_positions": [
-    {
-      "id": "P002",
-      "venue": "Hyperliquid perp",
-      "instrument": "HYPE-PERP",
-      "coin": "HYPE",
-      "side": "long",
-      "size": 30.740612,
-      "entry": 63.434,
-      "notional_usd": 1950.0,
-      "leverage": 3.0,
-      "margin_usd": 650.0,
-      "est_liq_px": 45.461033,
-      "stop": 65.75,
-      "target": 70.0,
-      "fees_paid": 0.8775,
-      "funding_accrued": -0.4692,
-      "opened_at": "2026-11-28 02:22:59 MST",
-      "opened_ms": 1795857779187,
-      "last_check_ms": 1795978787317,
-      "mid_at_entry": 63.4475,
-      "funding_hourly_at_entry": 6.692e-06,
-      "risk_usd_at_stop": 0.0,
-      "risk_pct_equity": 0.0,
-      "thesis": "Relative-strength long / beta hedge vs ETH short: HYPE was a top gainer Nov 27 (+8.5%), holding 59.4-60 4h lows while ETH made new lows; largest OI alt on HL, funding near flat. Stop below 4h swing low 59.39; target back into prior 66-70 range.",
-      "conviction": "medium",
-      "mark": 66.0205,
-      "unrealized_pnl_usd": 79.04,
-      "adjustments": [
-        {
-          "at": "2026-11-29 06:03 MST",
-          "field": "stop",
-          "from": 59.3,
-          "to": 60.6,
-          "reason": "Tightened below the 03:00 MST swing low 60.875; keeps 2.3:1 to 70 target, cuts risk ~$129 -> ~$90"
-        },
-        {
-          "at": "2026-11-29 08:02 MST",
-          "field": "stop",
-          "from": 60.6,
-          "to": 62.3,
-          "reason": "Trailed below the 05:00 MST higher low 62.369 after four higher hourly lows; risk ~$38"
-        },
-        {
-          "at": "2026-11-29 09:07 MST",
-          "field": "stop",
-          "from": 62.3,
-          "to": 63.35,
-          "reason": "Trailed below the 07:00 MST hourly low 63.418 (higher-low staircase 62.37/62.87/63.42/64.09); stop ~breakeven, protects the day near +0.8%"
-        },
-        {
-          "at": "2026-11-29 10:03 MST",
-          "field": "stop",
-          "from": 63.35,
-          "to": 64.05,
-          "reason": "Trailed below the 08:00 MST hourly low 64.092 (higher lows 63.42/64.09/64.72); locks ~+$16 with the day at +0.98%"
-        },
-        {
-          "at": "2026-11-29 11:03 MST",
-          "field": "stop",
-          "from": 64.05,
-          "to": 65.1,
-          "reason": "Day hit +1% target (+1.14%); protect mode. Trailed below the 10:00 MST hourly low 65.129; locks ~+$48"
-        },
-        {
-          "at": "2026-11-29 11:59 MST",
-          "field": "stop",
-          "from": 65.1,
-          "to": 65.75,
-          "reason": "Protect mode (day +1.14%); trailed below 11:00 MST hourly low 65.808 after @OnchainLens flagged a whale moving 19.89K HYPE to Robinhood (likely sell). Locks ~+$68"
-        }
-      ]
-    }
-  ],
+  "open_positions": [],
   "closed_trades": [
     {
       "id": "P003",
@@ -226,6 +153,83 @@
       "exit_reason": "STOP hit (range since last check 1613.5-1639.6)",
       "exit_fee": 1.4757,
       "realized_pnl_usd": 18.52
+    },
+    {
+      "id": "P002",
+      "venue": "Hyperliquid perp",
+      "instrument": "HYPE-PERP",
+      "coin": "HYPE",
+      "side": "long",
+      "size": 30.740612,
+      "entry": 63.434,
+      "notional_usd": 1950.0,
+      "leverage": 3.0,
+      "margin_usd": 650.0,
+      "est_liq_px": 45.461033,
+      "stop": 65.75,
+      "target": 70.0,
+      "fees_paid": 0.8775,
+      "funding_accrued": -0.494,
+      "opened_at": "2026-11-28 02:22:59 MST",
+      "opened_ms": 1795857779187,
+      "last_check_ms": 1795982320962,
+      "mid_at_entry": 63.4475,
+      "funding_hourly_at_entry": 6.692e-06,
+      "risk_usd_at_stop": 0.0,
+      "risk_pct_equity": 0.0,
+      "thesis": "Relative-strength long / beta hedge vs ETH short: HYPE was a top gainer Nov 27 (+8.5%), holding 59.4-60 4h lows while ETH made new lows; largest OI alt on HL, funding near flat. Stop below 4h swing low 59.39; target back into prior 66-70 range.",
+      "conviction": "medium",
+      "mark": 66.0205,
+      "unrealized_pnl_usd": 79.04,
+      "adjustments": [
+        {
+          "at": "2026-11-29 06:03 MST",
+          "field": "stop",
+          "from": 59.3,
+          "to": 60.6,
+          "reason": "Tightened below the 03:00 MST swing low 60.875; keeps 2.3:1 to 70 target, cuts risk ~$129 -> ~$90"
+        },
+        {
+          "at": "2026-11-29 08:02 MST",
+          "field": "stop",
+          "from": 60.6,
+          "to": 62.3,
+          "reason": "Trailed below the 05:00 MST higher low 62.369 after four higher hourly lows; risk ~$38"
+        },
+        {
+          "at": "2026-11-29 09:07 MST",
+          "field": "stop",
+          "from": 62.3,
+          "to": 63.35,
+          "reason": "Trailed below the 07:00 MST hourly low 63.418 (higher-low staircase 62.37/62.87/63.42/64.09); stop ~breakeven, protects the day near +0.8%"
+        },
+        {
+          "at": "2026-11-29 10:03 MST",
+          "field": "stop",
+          "from": 63.35,
+          "to": 64.05,
+          "reason": "Trailed below the 08:00 MST hourly low 64.092 (higher lows 63.42/64.09/64.72); locks ~+$16 with the day at +0.98%"
+        },
+        {
+          "at": "2026-11-29 11:03 MST",
+          "field": "stop",
+          "from": 64.05,
+          "to": 65.1,
+          "reason": "Day hit +1% target (+1.14%); protect mode. Trailed below the 10:00 MST hourly low 65.129; locks ~+$48"
+        },
+        {
+          "at": "2026-11-29 11:59 MST",
+          "field": "stop",
+          "from": 65.1,
+          "to": 65.75,
+          "reason": "Protect mode (day +1.14%); trailed below 11:00 MST hourly low 65.808 after @OnchainLens flagged a whale moving 19.89K HYPE to Robinhood (likely sell). Locks ~+$68"
+        }
+      ],
+      "exit": 65.68425,
+      "closed_at": "2026-11-29 12:58:40 MST",
+      "exit_reason": "STOP hit (range since last check 65.532-66.319)",
+      "exit_fee": 0.9086,
+      "realized_pnl_usd": 66.89
     }
   ],
   "equity_history": [
@@ -550,6 +554,13 @@
       "cash": 10073.51,
       "open_positions": 1,
       "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 12:58:40 MST",
+      "equity": 10141.28,
+      "cash": 10141.28,
+      "open_positions": 0,
+      "note": "P002 HYPE STOP @ 65.6843 pnl $66.89"
     }
   ],
   "risk_summary_at_open": {

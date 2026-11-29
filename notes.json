@@ -1,29 +1,29 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-29 11:59 MST",
+  "updated": "2026-11-29 12:58 MST",
   "sentiment": [
     {
       "token": "Market",
-      "sentiment": "Short squeeze, bounce",
-      "read": "BTC 60,641 (+2.0%), tagged 61,070; ETH broke 1,665 to 1,679. @btc_counterflow: $13.13M BTC liquidations in 15 min, mostly shorts; @Anatolii_Volf: +4.8% off the 58,237 Sunday low, reversal talk. @bpaynews: still on pace for worst month since 2022, record ETF outflows.",
-      "as_of": "2026-11-29 11:59 MST"
+      "sentiment": "Bounce, compression",
+      "read": "BTC 60,478 (+2.0%) holding above 60k after the 61,070 squeeze high; ETH 1,668. @BFB (2.9k impr): whale opened a $98M 40x BTC long on Hyperliquid near 59,845, liq ~59,393. @bull_genius: 10-day compression triangle after a downtrend. @2bitcrypto_YT: real test is tonight's weekly/monthly close.",
+      "as_of": "2026-11-29 12:58 MST"
     },
     {
-      "token": "HYPE",
-      "sentiment": "Bullish, one sell-flow flag",
-      "read": "HYPE 66.04 (+5.8% 24h), 11:00 high 66.70. @breyonchain (2k impr): Franklin Templeton EZPZ adds HYPE Dec 1. Negative: @OnchainLens (1.6k impr) whale moved 19.89K HYPE (~$1.26M) to Robinhood, likely to sell. Stop tightened to 65.75 (locks ~+$68).",
-      "as_of": "2026-11-29 11:59 MST"
+      "token": "HYPE (closed)",
+      "sentiment": "Bullish but sell-flow",
+      "read": "HYPE 65.73 (+5.1%); dipped to 65.53 and hit our 65.75 trailing stop. @AnonVee_ (2.2k impr): 2-year TGE, up 20x; @OnchainLens: whale moved 19.89K HYPE to Robinhood, likely to sell.",
+      "as_of": "2026-11-29 12:58 MST"
     },
     {
       "token": "ZEC (watch)",
       "sentiment": "Bullish",
-      "read": "ZEC 751.8 (+4.3%), broke 750 to 760.61 then faded back. No entry in protect mode.",
-      "as_of": "2026-11-29 11:59 MST"
+      "read": "ZEC 756.1 (+4.8%), new high 762.83, higher lows. @TehLamboXcharts: hold this zone for relief rally; @DyorNetCrypto lists ZEC/HYPE among bullish 1H Ichimoku setups. Extended; no entry in protect mode.",
+      "as_of": "2026-11-29 12:58 MST"
     }
   ],
   "market_read": [
-    "Day baseline $10,038.06, target $10,138.44; day +1.14%, target hit. Long-run curve (day 1) $10,100; book +$52.55 above it.",
-    "HYPE long +$79 uPnL; stop tightened 65.10 -> 65.75 (locks ~+$68). Target 70 unchanged.",
-    "ETH short idea dropped: 1,665 broke on a BTC short squeeze to 61k. Protect mode, no new trades."
+    "Day baseline $10,038.06, target $10,138.44; day +1.03%, target still met. Long-run curve (day 1) $10,100; book +$41.28 above it.",
+    "HYPE long stopped out at 65.68 for +$66.89 realized (trailing stop). Book is flat, all cash.",
+    "Protect mode: staying flat into the weekly/monthly close; only an A-grade setup at reduced size would be taken."
   ]
 }
