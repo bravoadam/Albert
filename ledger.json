@@ -561,6 +561,20 @@
       "cash": 10141.28,
       "open_positions": 0,
       "note": "P002 HYPE STOP @ 65.6843 pnl $66.89"
+    },
+    {
+      "ts": "2026-11-29 14:03:33 MST",
+      "equity": 10141.28,
+      "cash": 10141.28,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 14:03:42 MST",
+      "equity": 10141.28,
+      "cash": 10141.28,
+      "open_positions": 0,
+      "note": "mark"
     }
   ],
   "risk_summary_at_open": {
