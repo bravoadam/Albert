@@ -1,24 +1,24 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-28 21:05 MST",
+  "updated": "2026-11-28 21:59 MST",
   "sentiment": [
     {
       "token": "Market",
-      "sentiment": "Bearish / coiling",
-      "read": "@yabuliskiclub: weekly candle closed below $60k, thin weekend liquidity is a pause before Monday. @ProfitHusky (1.7k impr): stops resting under the lows, expects a liquidation wick then bounce. @priitzzy: price sits above the biggest long-liquidation pool. BTC 59,259 (-1.3%).",
-      "as_of": "2026-11-28 21:05 MST"
+      "sentiment": "Bearish / frozen",
+      "read": "@SH_BRO_07: market 'FROZEN', sentiment index cold; BTC 59.3k. @FhilarL: BTC ~1% above the June-bottom line with the November candle closing in under two days. @0xchenlaoshi (69k): van de Poppe calls $100k in Q1 2027 (contrarian bull). BTC 59,303 (-1.1%).",
+      "as_of": "2026-11-28 21:59 MST"
     },
     {
       "token": "ETH",
-      "sentiment": "Mixed / bearish lean",
-      "read": "@yabuliskiclub: ETH ~1,641, weekend pause before Monday (neutral). @TraderTmv (51k, 1.5k impr): double bottom at 1,633, would not short 1,648 (contradicts). @CryptoHamsterIO: record ETF withdrawals, extreme fear (supports). ETH 1,642.1, 1h range 1,637-1,648. Short +$16.1.",
-      "as_of": "2026-11-28 21:05 MST"
+      "sentiment": "Mixed",
+      "read": "@spluscollective (14k, 1.9k impr): thinks a short-term ETH bottom is in, long with PT 2,100 / stop 1,490 (contradicts). @ANCrypto_: WLF sold treasury ETH/mETH to repay debt (supply overhang, supports). @SH_BRO_07: a top trader's 10x ETH short +20%. ETH 1,642.8. Short +$14.9.",
+      "as_of": "2026-11-28 21:59 MST"
     },
     {
       "token": "HYPE",
-      "sentiment": "Neutral / quiet",
-      "read": "No HYPE-specific news in the last 4h; HIP-3/ecosystem promos only. @BaringFutures: HYPE just tracks BTC on weekends. HYPE 62.30 (-3.0% 24h), drifting to the 1h lows; stop 59.30, long -$35.0.",
-      "as_of": "2026-11-28 21:05 MST"
+      "sentiment": "Neutral / mildly positive",
+      "read": "@Dhruv_Sniper: HYPE TGE 2nd anniversary, 'remarkably strong' through the bear market; HIP-3 ecosystem promos. No price-moving news. HYPE 62.19 (-2.9% 24h), at the 1h lows; stop 59.30, long -$38.1.",
+      "as_of": "2026-11-28 21:59 MST"
     },
     {
       "token": "WLFI",
@@ -28,8 +28,8 @@
     }
   ],
   "market_read": [
-    "Day 1 goal: baseline $10,000, target $10,100; equity $10,034.67 (+0.35%). Behind pace; no chasing.",
-    "HL tape flat: BTC 59,259 (-1.3%), ETH 1,642.1 (-1.4%), HYPE 62.30 (-3.0%), SOL 70.29 (-1.9%), ZEC -4.1%; majors funding ~0.",
+    "Day 1 goal: baseline $10,000, target $10,100; equity $10,030.37 (+0.30%). Behind pace; no chasing. New baseline at midnight MST.",
+    "HL tape frozen: BTC 59,303 (-1.1%), ETH 1,642.8 (-1.2%), HYPE 62.19 (-2.9%), SOL 70.36 (-1.7%); majors funding ~0.",
     "No setup with 2:1 and clean invalidation this hour; ETH and HYPE stops/targets unchanged."
   ]
 }
