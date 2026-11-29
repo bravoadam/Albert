@@ -1,29 +1,29 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-29 01:05 MST",
+  "updated": "2026-11-29 02:04 MST",
   "sentiment": [
     {
       "token": "Market",
-      "sentiment": "Bearish / fearful",
-      "read": "@freeearningidea (15k, 1.5k impr): short-liquidation cluster $60.0-60.5k just above price; long liquidations concentrated near $58k. @Woo_Minkyu: BTC near 1-year low while leverage ratio is near its 1-year high (flush risk). BTC 59,271 (-0.65%).",
-      "as_of": "2026-11-29 01:05 MST"
+      "sentiment": "Bearish (breakdown)",
+      "read": "BTC broke the $59.2k lows: 1h low 58,383, now 58,694 (-1.4%). @shanaka86 (306k, 4.2k impr): WLF sold $20M ETH to pay debt on Nov 27; WLFI fell 39% in minutes ~8h later. @freeearningidea: long liquidations concentrated near $58k (next magnet). @Woo_Minkyu: leverage near 1y high.",
+      "as_of": "2026-11-29 02:04 MST"
     },
     {
       "token": "ETH",
-      "sentiment": "Bearish lean (supports short)",
-      "read": "@MrWhale (390k, 4.2k impr): Tom Lee's ETH treasury down ~$10B. @cryptosatred: Nov 27 ETF flows ETH -$69.3M, BTC -$389M. @dori_coin: ecosystem growth not accruing to ETH. ETH 1,645.5; short +$10.0.",
-      "as_of": "2026-11-29 01:05 MST"
+      "sentiment": "Bearish (supports short)",
+      "read": "ETH hit 1,611.5, now 1,624.9 (-1.65%). @MrWhale (390k, 6.6k impr): Tom Lee's ETH treasury down ~$10B. ETF flows Nov 27 ETH -$69.3M (@cryptosatred). Short +$51; stop trailed 1,712 -> 1,662.",
+      "as_of": "2026-11-29 02:04 MST"
     },
     {
       "token": "HYPE",
-      "sentiment": "Neutral / mildly positive",
-      "read": "2nd TGE-anniversary posts dominate; @VictorTopDefiG: HYPE staking fee-discount tier math. No price-moving news. HYPE 62.75 (-1.5%); long -$20.9, stop 59.30.",
-      "as_of": "2026-11-29 01:05 MST"
+      "sentiment": "Mildly bullish (catalyst)",
+      "read": "@CoinWuTang (137k): Franklin Templeton reportedly preparing to add HYPE to its Franklin Crypto Index ETF (per Eleanor Terrett); @0xElowen: expected around Dec 1. Price followed beta down to 61.50 low, now 61.99; long -$45, stop 59.30.",
+      "as_of": "2026-11-29 02:04 MST"
     }
   ],
   "market_read": [
-    "Day baseline $10,038.06, target $10,138.44; day +0.05%. Long-run curve (day 1) $10,100; book -$57.40 below it.",
-    "Still a flat tape: BTC 1h 59,254-59,351, ETH 1,644.9-1,647.7. No 2:1 setup with clean invalidation; no new trades.",
-    "Watch: BTC $60.0-60.5k short-liq cluster vs $58k long-liq pool, elevated leverage; monthly close Mon 5 PM MST."
+    "Day baseline $10,038.06, target $10,138.44; day +0.22%. Long-run curve (day 1) $10,100; book -$40.28 below it.",
+    "Range broke lower ~01:00-02:00 MST: BTC 58,383 low, ETH 1,611.5. Not chasing the breakdown at the lows; trailed ETH short stop to 1,662 to lock in risk reduction.",
+    "Watch: $58k long-liquidation pool; HYPE Franklin Templeton ETF inclusion ~Dec 1; monthly close Mon 5 PM MST."
   ]
 }

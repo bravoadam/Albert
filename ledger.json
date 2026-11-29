@@ -17,21 +17,30 @@
       "leverage": 4.0,
       "margin_usd": 825.0,
       "est_liq_px": 2029.5,
-      "stop": 1712.0,
+      "stop": 1662.0,
       "target": 1540.0,
       "fees_paid": 1.485,
-      "funding_accrued": 0.7259,
+      "funding_accrued": 0.7394,
       "opened_at": "2026-11-28 02:22:57 MST",
       "opened_ms": 1795857777071,
-      "last_check_ms": 1795939515152,
+      "last_check_ms": 1795943018367,
       "mid_at_entry": 1650.05,
       "funding_hourly_at_entry": 5.472e-06,
-      "risk_usd_at_stop": 126.97,
+      "risk_usd_at_stop": 30.3,
       "risk_pct_equity": 1.27,
       "thesis": "Weakest major: -4.7% 24h vs BTC -3.5%, lower highs on 4h (1762->1754->1728->1686), below 20d SMA 1804; ETH ETF outflows; World Liberty treasury dumped 12.1k ETH and still holds 2k ETH withdrawn from Dolomite (overhang). Stop above 4h lower-high zone; target 60d low area.",
       "conviction": "medium-high",
-      "mark": 1645.35,
-      "unrealized_pnl_usd": 10.03
+      "mark": 1624.75,
+      "unrealized_pnl_usd": 51.24,
+      "adjustments": [
+        {
+          "ts": "2026-11-29 02:04 MST",
+          "field": "stop",
+          "from": 1712.0,
+          "to": 1662.0,
+          "reason": "Trail after breakdown: ETH 1h low 1,611.5; stop above the 1,655 breakdown-candle high, cuts risk to ~0.3%"
+        }
+      ]
     },
     {
       "id": "P002",
@@ -48,18 +57,18 @@
       "stop": 59.3,
       "target": 70.0,
       "fees_paid": 0.8775,
-      "funding_accrued": -0.2024,
+      "funding_accrued": -0.2256,
       "opened_at": "2026-11-28 02:22:59 MST",
       "opened_ms": 1795857779187,
-      "last_check_ms": 1795939515606,
+      "last_check_ms": 1795943018826,
       "mid_at_entry": 63.4475,
       "funding_hourly_at_entry": 6.692e-06,
       "risk_usd_at_stop": 128.84,
       "risk_pct_equity": 1.29,
       "thesis": "Relative-strength long / beta hedge vs ETH short: HYPE was a top gainer Nov 27 (+8.5%), holding 59.4-60 4h lows while ETH made new lows; largest OI alt on HL, funding near flat. Stop below 4h swing low 59.39; target back into prior 66-70 range.",
       "conviction": "medium",
-      "mark": 62.7595,
-      "unrealized_pnl_usd": -20.94
+      "mark": 61.9765,
+      "unrealized_pnl_usd": -45.03
     }
   ],
   "closed_trades": [
@@ -384,6 +393,13 @@
     {
       "ts": "2026-11-29 01:05:15 MST",
       "equity": 10042.6,
+      "cash": 10053.51,
+      "open_positions": 2,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 02:03:38 MST",
+      "equity": 10059.72,
       "cash": 10053.51,
       "open_positions": 2,
       "note": "mark"
