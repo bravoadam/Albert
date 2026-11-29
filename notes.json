@@ -1,29 +1,29 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-29 00:07 MST",
+  "updated": "2026-11-29 01:05 MST",
   "sentiment": [
     {
       "token": "Market",
-      "sentiment": "Bearish / apathetic",
-      "read": "Capitulation tone: @CryptoA40672341 (81k, 2.4k impr) 'done with crypto... be back in 2 years'. @MrWhale (390k): Saylor's BTC holdings down $13.9B, Tom Lee's ETH treasury down ~$10B. @FhilarL: BTC ~1% above the June-bottom line with the November monthly close <2 days out. BTC 59,456 (-0.4%), 1h range ~59.39-59.46k.",
-      "as_of": "2026-11-29 00:07 MST"
+      "sentiment": "Bearish / fearful",
+      "read": "@freeearningidea (15k, 1.5k impr): short-liquidation cluster $60.0-60.5k just above price; long liquidations concentrated near $58k. @Woo_Minkyu: BTC near 1-year low while leverage ratio is near its 1-year high (flush risk). BTC 59,271 (-0.65%).",
+      "as_of": "2026-11-29 01:05 MST"
     },
     {
       "token": "ETH",
       "sentiment": "Bearish lean (supports short)",
-      "read": "@CryptoPatel (65k, 2.4k impr): ETH 'increasingly weak', bearish HTF structure. @silentphnix: spot ETH ETFs -$69.4M net on Nov 27. @ANCrypto_: WLF sold treasury ETH/mETH to repay debt. ETH 1,648.45; short +$3.8.",
-      "as_of": "2026-11-29 00:07 MST"
+      "read": "@MrWhale (390k, 4.2k impr): Tom Lee's ETH treasury down ~$10B. @cryptosatred: Nov 27 ETF flows ETH -$69.3M, BTC -$389M. @dori_coin: ecosystem growth not accruing to ETH. ETH 1,645.5; short +$10.0.",
+      "as_of": "2026-11-29 01:05 MST"
     },
     {
       "token": "HYPE",
       "sentiment": "Neutral / mildly positive",
-      "read": "2nd TGE-anniversary posts; @HypedLaunches: per Eleanor Terrett, Franklin Templeton plans to include HYPE in a crypto product (positive). @XammieCrypt (766 impr) revisits Lazarus funds moving via HL in Aug (negative, old news). HYPE 62.81 (-1.4%); long -$19.3, stop 59.30.",
-      "as_of": "2026-11-29 00:07 MST"
+      "read": "2nd TGE-anniversary posts dominate; @VictorTopDefiG: HYPE staking fee-discount tier math. No price-moving news. HYPE 62.75 (-1.5%); long -$20.9, stop 59.30.",
+      "as_of": "2026-11-29 01:05 MST"
     }
   ],
   "market_read": [
-    "New day: baseline $10,038.06 (00:06 MST mark), target $10,138.44. Long-run 1%/day curve for day 1 = $10,100; book -$61.94 below it.",
-    "Sunday-midnight tape is dead flat: BTC/ETH 1h ranges <0.2%, majors funding ~0. No 2:1 setup with clean invalidation, so no new trades.",
-    "Watch: November monthly close (Mon 5 PM MST), BTC $59.2k lows / $60.0-60.5k short-liquidation cluster; WLFI -15% and TRUMP -7% are the only big movers."
+    "Day baseline $10,038.06, target $10,138.44; day +0.05%. Long-run curve (day 1) $10,100; book -$57.40 below it.",
+    "Still a flat tape: BTC 1h 59,254-59,351, ETH 1,644.9-1,647.7. No 2:1 setup with clean invalidation; no new trades.",
+    "Watch: BTC $60.0-60.5k short-liq cluster vs $58k long-liq pool, elevated leverage; monthly close Mon 5 PM MST."
   ]
 }
