@@ -1,6 +1,6 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-28 17:04 MST",
+  "updated": "2026-11-28 18:02 MST",
   "sentiment": [
     {
       "token": "Market",
@@ -10,26 +10,26 @@
     },
     {
       "token": "ETH",
-      "sentiment": "Neutral / soft",
-      "read": "No ETH-specific catalyst; recaps (@ScarlettMetaX via CMC) show ETH -1.85% 7d, BTC stuck below 60k. ETH 1,646, short +$9.",
-      "as_of": "2026-11-28 17:04 MST"
+      "sentiment": "Mixed",
+      "read": "@crypto_varo (37k, 5.3k impr): ETH ETFs 9 red sessions, -$593M; WLF sold ~12K ETH near 1,655; bear trigger on a daily close below 1,620. Counter: @TraderTmv (51k): London and NY both bottomed at 1,633, wouldn't short 1,648. ETH 1,642, short +$17.",
+      "as_of": "2026-11-28 18:02 MST"
     },
     {
       "token": "HYPE",
-      "sentiment": "Mixed",
-      "read": "@TrackFi_ai eyes 'bearish continuation' toward 45-50; @younweb3 notes stacked shorts above price as squeeze fuel. HYPE 62.66, stop 59.30.",
-      "as_of": "2026-11-28 17:04 MST"
+      "sentiment": "Neutral / quiet",
+      "read": "No HYPE-specific news; mostly airdrop nostalgia posts. HYPE 62.40 (-2% 24h), stop 59.30.",
+      "as_of": "2026-11-28 18:02 MST"
     },
     {
       "token": "WLFI",
-      "sentiment": "Bearish",
-      "read": "Supports the short. @cryptorapcalls: WLFI ~-95% from peak, 'First TRUMP. Then MELANIA. Now WLFI.'; WLF says no WLFI sold and liquidation price cut to ~$0.0063. WLFI 0.0166, stop 0.0185.",
-      "as_of": "2026-11-28 17:04 MST"
+      "sentiment": "Bearish (closed)",
+      "read": "Short hit its 0.0150 target on a wick (1h low 0.014956) and closed: +$63 on the last 2/3, +$89 total. @Cointelegraph (2.9M, 23k impr) on WLF's ETH sale; Justin Sun still pushing for delistings. Price bounced to 0.0162.",
+      "as_of": "2026-11-28 18:02 MST"
     }
   ],
   "market_read": [
-    "Dead-flat Saturday evening: BTC 59.3k, ETH 1,646, 1h ranges under 0.3%.",
-    "WLFI drifting back to 0.0166 lows; short stop 0.0185 locks profit.",
-    "No new setups; positions and stops unchanged."
+    "Quiet tape: BTC 59.2k, ETH 1,642; ETH ETFs 9 straight outflow days (-$593M).",
+    "WLFI short closed at target 0.0150 (+$89 total over two exits).",
+    "Open book: ETH short + HYPE long. No new setups."
   ]
 }
