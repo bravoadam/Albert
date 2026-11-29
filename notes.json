@@ -1,29 +1,29 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-29 09:07 MST",
+  "updated": "2026-11-29 10:03 MST",
   "sentiment": [
     {
       "token": "Market",
-      "sentiment": "Mixed, bearish backdrop",
-      "read": "BTC 60,019 (+0.9% 24h), pinned at 60k after a 58.2k Sunday-morning low; ETH 1,660 capped below 1,665. @Anatolii_Volf (9.5k impr): BTC dipped to 58,237 support; @AJFinancial2021: record ETF outflows; @CryptoAnu_: big short-liquidation cluster above 60k. @0xPhilanthrop warns Monday Nov 30 risk (unsourced).",
-      "as_of": "2026-11-29 09:07 MST"
+      "sentiment": "Bearish backdrop, tape stable",
+      "read": "BTC 60,127 (+0.9%), ETH 1,664 testing 1,665-1,666 cap. @thesarahidahosa: record $5.4B Nov BTC ETF outflows, stablecoin cap shrinking; @daddycryptonht: 8th straight day of ETF outflows ($389M); @amaraxbtc: weekly close in extreme fear, Monday could get ugly. @CryptoAnu_: short-liquidation cluster above 60k.",
+      "as_of": "2026-11-29 10:03 MST"
     },
     {
       "token": "HYPE",
       "sentiment": "Bullish (supports long)",
-      "read": "HYPE 64.94 (+3.6% 24h, top major), hourly higher lows. @nahnah64: Assistance Fund bought 13k HYPE at ~62.4; @HypedLaunches: Nov 28 buyback $748.6K, HL tops burn/buyback rankings; @AlexOCrypt0: Franklin Templeton EZPZ adds HYPE ~Dec 1. Overhang: @ChartsHell notes Labs unstaked 60K HYPE for Dec 6 team distribution. Stop trailed to 63.35 (~breakeven).",
-      "as_of": "2026-11-29 09:07 MST"
+      "read": "HYPE 65.49 (+4.5% 24h, top major). @narrativeflow_: Grayscale HYPG staking ETF manages $146M; @AlexOCrypt0: Franklin Templeton EZPZ adds HYPE ~Dec 1; @HypedLaunches: whale @Cbb0fe optimistic on S3 airdrop. Overhang: Dec 6 team distribution. Stop trailed to 64.05 (locks ~+$16).",
+      "as_of": "2026-11-29 10:03 MST"
     },
     {
       "token": "ZEC (watch)",
       "sentiment": "Bullish",
-      "read": "ZEC 743.6 (+2.8%), hourly higher lows, high 750.16. @CryptoVince_: sharp bounce from 691.76 to ~733. Extended; no entry without a clean 750 break and 2:1.",
-      "as_of": "2026-11-29 09:07 MST"
+      "read": "ZEC 745.6 (+3.2%), consolidating under the 750.16 high. No entry without a clean break and 2:1.",
+      "as_of": "2026-11-29 10:03 MST"
     }
   ],
   "market_read": [
-    "Day baseline $10,038.06, target $10,138.44; day +0.81% vs +1% ($19 short). Long-run curve (day 1) $10,100; book +$19.16 above it, first time above the curve.",
-    "HYPE long +$46 uPnL; stop trailed 62.30 -> 63.35 (below 07:00 low), now ~breakeven. Target 70 unchanged.",
-    "No new trades: Sunday range at BTC 60k / ETH 1,665; ZEC strong but extended into 750. Day near target, so A-grade only."
+    "Day baseline $10,038.06, target $10,138.44; day +0.98% vs +1% ($2 short). Long-run curve (day 1) $10,100; book +$36.34 above it.",
+    "HYPE long +$63 uPnL; stop trailed 63.35 -> 64.05, locking a small profit. Target 70 unchanged.",
+    "No new trades: day essentially at target, so protect mode (A-grade only, reduced size). ETH at 1,665 resistance, ZEC under 750, LIT +12% extended."
   ]
 }
