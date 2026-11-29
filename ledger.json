@@ -20,18 +20,18 @@
       "stop": 1712.0,
       "target": 1540.0,
       "fees_paid": 1.485,
-      "funding_accrued": 0.5063,
+      "funding_accrued": 0.5487,
       "opened_at": "2026-11-28 02:22:57 MST",
       "opened_ms": 1795857777071,
-      "last_check_ms": 1795914166737,
+      "last_check_ms": 1795918030821,
       "mid_at_entry": 1650.05,
       "funding_hourly_at_entry": 5.472e-06,
       "risk_usd_at_stop": 126.97,
       "risk_pct_equity": 1.27,
       "thesis": "Weakest major: -4.7% 24h vs BTC -3.5%, lower highs on 4h (1762->1754->1728->1686), below 20d SMA 1804; ETH ETF outflows; World Liberty treasury dumped 12.1k ETH and still holds 2k ETH withdrawn from Dolomite (overhang). Stop above 4h lower-high zone; target 60d low area.",
       "conviction": "medium-high",
-      "mark": 1641.65,
-      "unrealized_pnl_usd": 17.21
+      "mark": 1646.15,
+      "unrealized_pnl_usd": 8.25
     },
     {
       "id": "P002",
@@ -48,18 +48,18 @@
       "stop": 59.3,
       "target": 70.0,
       "fees_paid": 0.8775,
-      "funding_accrued": -0.0352,
+      "funding_accrued": -0.0587,
       "opened_at": "2026-11-28 02:22:59 MST",
       "opened_ms": 1795857779187,
-      "last_check_ms": 1795914167190,
+      "last_check_ms": 1795918031295,
       "mid_at_entry": 63.4475,
       "funding_hourly_at_entry": 6.692e-06,
       "risk_usd_at_stop": 128.84,
       "risk_pct_equity": 1.29,
       "thesis": "Relative-strength long / beta hedge vs ETH short: HYPE was a top gainer Nov 27 (+8.5%), holding 59.4-60 4h lows while ETH made new lows; largest OI alt on HL, funding near flat. Stop below 4h swing low 59.39; target back into prior 66-70 range.",
       "conviction": "medium",
-      "mark": 62.4015,
-      "unrealized_pnl_usd": -31.77
+      "mark": 62.4895,
+      "unrealized_pnl_usd": -29.09
     }
   ],
   "closed_trades": [
@@ -338,6 +338,13 @@
       "cash": 10053.51,
       "open_positions": 2,
       "note": "P003 WLFI TARGET @ 0.015 pnl $63.02"
+    },
+    {
+      "ts": "2026-11-28 19:07:11 MST",
+      "equity": 10032.66,
+      "cash": 10053.51,
+      "open_positions": 2,
+      "note": "mark"
     }
   ],
   "risk_summary_at_open": {
@@ -345,5 +352,11 @@
     "gross_notional_usd": 5570.0,
     "margin_used_usd": 1635.0,
     "net_delta_usd": -1670.0
+  },
+  "daily_baselines": {
+    "2026-11-28": {
+      "equity": 10000.0,
+      "note": "Book opened 02:20 MST on Nov 28 (after midnight), so day-1 baseline = starting equity $10,000; target $10,100"
+    }
   }
 }
