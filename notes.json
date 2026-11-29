@@ -1,23 +1,23 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-29 06:03 MST",
+  "updated": "2026-11-29 07:04 MST",
   "sentiment": [
     {
       "token": "Market",
-      "sentiment": "Bearish backdrop, quiet bounce",
-      "read": "BTC 58,981 (-0.3% 24h), holding the 04:00 bounce off 58,212; Sunday-morning low volatility. @amaraxbtc (20k): 'don't ignore the $35K warning' bearish-structure post; @protrader_365: 'news surrounding the crypto market remains negative'. No fresh breaking news found this hour.",
-      "as_of": "2026-11-29 06:03 MST"
+      "sentiment": "Bearish backdrop, short-covering bounce",
+      "read": "BTC pushed to 60,080 in the 06:00 hour, now 59,646 (+1.0% 24h); ETH 1,652 (+0.7%) after a wick to 1,665. Top post still @MrWhale (390k, 17.8k impr): Saylor BTC down $13.87B, Tom Lee ETH treasury down ~$10B; @Sarmad_Crypto (3.7k impr) same. No fresh breaking news.",
+      "as_of": "2026-11-29 07:04 MST"
     },
     {
       "token": "HYPE",
       "sentiment": "Bullish/celebratory (supports long)",
-      "read": "HYPE 2-year TGE anniversary chatter dominates: @theghost_alb (12k, 6.4k impr) 'Happy Hyperliquid Day S3' airdrop hype; @VictorTopDefiG (3.9k, 3.0k impr): HL does ~35x Extended's volume; @HypedLaunches: ongoing buybacks. Dec 1 Franklin Templeton ETF-inclusion catalyst still the bull case; Dec 6 team distribution overhang. HYPE 63.04 (+0.6% 24h, strongest major). Stop tightened 59.30 -> 60.60.",
-      "as_of": "2026-11-29 06:03 MST"
+      "read": "2-year TGE anniversary chatter continues: @VictorTopDefiG (3.9k, 3.5k impr) HL ~35x Extended's volume; @wale_net (861 impr) 'Happy Hyperliquid Day S3'; @HypedLaunches on buybacks. Dec 1 Franklin Templeton ETF inclusion still the catalyst; Dec 6 team distribution overhang. HYPE 63.47 (+1.8% 24h, wick to 64.29). Long ~breakeven, stop 60.60.",
+      "as_of": "2026-11-29 07:04 MST"
     }
   ],
   "market_read": [
-    "Day baseline $10,038.06, target $10,138.44; day +0.22% vs +1%. Long-run curve (day 1) $10,100; book -$39.52 below it.",
-    "HYPE long near breakeven (-$13); stop tightened to 60.60 under the 60.875 swing low, cutting open risk to ~0.9% of equity. Target 70 unchanged.",
-    "No new trades: very low Sunday-morning range (BTC 1h 58,921-59,015); no clean 2:1 setup. Watching ETH 1,640-1,655 for a lower-high re-short and BTC 58.2k support."
+    "Day baseline $10,038.06, target $10,138.44; day +0.36% vs +1%. Long-run curve (day 1) $10,100; book -$25.37 below it.",
+    "HYPE long back to breakeven (+$1) after a 64.29 wick; stop 60.60 / target 70 unchanged (+1R at ~66.3 triggers breakeven stop).",
+    "No new trades: 06:00 bounce (BTC 60,080, ETH 1,665) overshot the ETH 1,640-1,655 re-short zone, so no clean lower high yet; not chasing longs into a bearish backdrop."
   ]
 }
