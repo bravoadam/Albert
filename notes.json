@@ -1,29 +1,29 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-29 14:59 MST",
+  "updated": "2026-11-29 16:04 MST",
   "sentiment": [
     {
       "token": "Market",
-      "sentiment": "Bearish, selling into weekly close",
-      "read": "BTC 59,483 (+0.4% day); 14:00 hour fell to 59,202, through the ~59,393 liq level @BFB reported for a $98M 40x long (no X post yet confirming that liquidation). ETH 1,642 (low 1,634.9). @CryptoReviewing (4.2k impr): BTC heading for an 8th straight red week, only precedent 2022.",
-      "as_of": "2026-11-29 14:59 MST"
+      "sentiment": "Bearish drift",
+      "read": "BTC 59,222 (-0.3% day), grinding lower in a 59,151-59,560 range after losing 60k; ETH 1,634 (-0.8%). @ChentoTrades (15.8k impr): the 60k breakout stalled again like every push since the 27th; @_ctm_crypto: on track for an 8th straight red weekly candle, second-longest streak on record.",
+      "as_of": "2026-11-29 16:04 MST"
     },
     {
       "token": "HYPE (watch)",
-      "sentiment": "Bullish narrative, price fading",
-      "read": "HYPE 63.80 (+2.0%), 14:00 low 63.39, down from the 66.70 high. @AnonVee_ (4.9k impr): 2 years since TGE, up 20x. The earlier whale-to-Robinhood sell flag (@OnchainLens) still applies.",
-      "as_of": "2026-11-29 14:59 MST"
+      "sentiment": "Bullish narrative, price flat",
+      "read": "HYPE 63.56 (+1.3%), holding 63.3-64.0 after the drop from 66.70. 2-year anniversary posts dominate (@0xchewa, @MBxxvv); @HypedLaunches: Grayscale calls HYPG the largest Hyperliquid fund.",
+      "as_of": "2026-11-29 16:04 MST"
     },
     {
       "token": "ZEC (watch)",
-      "sentiment": "Mildly bullish, fading",
-      "read": "ZEC 731 (+2.1%), 14:00 low 727 vs 762.83 high. @zecblock: 100k+ ZEC moved to the Ironwood pool this week; @DyorNetCrypto bullish 1H trend list. No price catalyst.",
-      "as_of": "2026-11-29 14:59 MST"
+      "sentiment": "Neutral, fading",
+      "read": "ZEC 722.6 (+0.7%), 15:00 low 718.2, sliding from the 762.83 high. Low-engagement chatter; @RogueInfra: mid-range, ~$630M volume. No catalyst.",
+      "as_of": "2026-11-29 16:04 MST"
     }
   ],
   "market_read": [
     "Day baseline $10,038.06, target $10,138.44; day +1.03%, target still met. Long-run curve (day 1) $10,100; book +$41.28 above it.",
     "Book flat, all cash ($10,141.28). No trades this hour.",
-    "Risk-off into the weekly/monthly close: BTC lost 60k and ran through the reported 40x whale liq level. Short entry now would be chasing after the flush; staying flat in protect mode."
+    "Low-volatility bleed into the weekly/monthly close; no A-grade setup, staying flat in protect mode."
   ]
 }
