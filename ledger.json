@@ -20,18 +20,18 @@
       "stop": 65.1,
       "target": 62.1,
       "fees_paid": 0.9300465000000001,
-      "funding_accrued": 0.0301,
+      "funding_accrued": 0.0348,
       "opened_at": "2026-11-30 04:58:01 MST",
       "opened_ms": 1796039881742,
-      "last_check_ms": 1796051320569,
+      "last_check_ms": 1796054670540,
       "mid_at_entry": 65.1345,
       "funding_hourly_at_entry": 1.25e-05,
       "risk_usd_at_stop": 2.55,
       "risk_pct_equity": 0.7,
       "thesis": "Breakdown of overnight 66.0-67.8 range (04:00 hour low 65.05 on the highest volume of the night). X: @Drallio says Wintermute grew its HYPE short from 67.8k to 100.5k HYPE; team-unlock narrative into Dec 6 (@HypedLaunches/Delphi); the Franklin Templeton ETF add tomorrow is a sell-the-news risk. Stop above the breakdown-hour high 66.46; target 62.1 near prevDay 62.7. ~2:1. Risk ~0.75% (low-medium conviction: fights the ETF-add flow).",
       "conviction": "low-medium",
-      "mark": 63.985,
-      "unrealized_pnl_usd": 35.87,
+      "mark": 64.694,
+      "unrealized_pnl_usd": 13.37,
       "stop_history": [
         {
           "ts": "2026-11-30 07:02 MST",
@@ -803,6 +803,13 @@
     {
       "ts": "2026-11-30 08:08:40 MST",
       "equity": 10193.31,
+      "cash": 10157.44,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 09:04:30 MST",
+      "equity": 10170.81,
       "cash": 10157.44,
       "open_positions": 1,
       "note": "mark"
