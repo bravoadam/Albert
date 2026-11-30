@@ -1,35 +1,41 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-30 03:05 MST",
+  "updated": "2026-11-30 04:03 MST",
   "sentiment": [
     {
       "token": "Market",
-      "sentiment": "Bearish/cautious",
-      "read": "BTC 59,317, new overnight low 59,205. @WiseAnalyze: 8 straight red weekly candles; @ChemistDeFi: Strategy leaves MSCI indexes at today's US close (~$2.8B selling cited).",
-      "as_of": "2026-11-30 03:05 MST"
+      "sentiment": "Ranging/bearish",
+      "read": "BTC 59,661, held the 59.2k low. @LennaertSnyder: ranging after the repricing from 76K; @Jimbo_Finance: record $5.78B spot BTC ETF outflows in November; MSCI drops Strategy at today's US close.",
+      "as_of": "2026-11-30 04:03 MST"
+    },
+    {
+      "token": "ZEC (watch)",
+      "sentiment": "Bullish",
+      "read": "ZEC 772.8 (+11.4%), retesting 777. @Cryptoceek: next squeeze level $822.5, but futures vol 15x spot; @gandreou007: privacy comeback thesis.",
+      "as_of": "2026-11-30 04:03 MST"
+    },
+    {
+      "token": "WLFI (watch)",
+      "sentiment": "Very bearish",
+      "read": "WLFI 0.01344 (-18%), record low. @laurashin: USD1 stablecoin dipped to $0.94 on Binance. Funding -0.026%/h (crowded short).",
+      "as_of": "2026-11-30 04:03 MST"
     },
     {
       "token": "XMR (watch)",
-      "sentiment": "Bearish (CEX access)",
-      "read": "XMR 379.3 (-9.6%), flushed 413->375 as KuCoin spot delisting went live 08:00 UTC (@TheBeastzilla). @BasicSwapDEX: new XMR DEX swaps live.",
-      "as_of": "2026-11-30 03:05 MST"
+      "sentiment": "Bearish/mixed",
+      "read": "XMR 385.6 (-8.2%), bounced from 376 after the KuCoin delisting. @ScottGShore: trading moving to DEXs.",
+      "as_of": "2026-11-30 04:03 MST"
     },
     {
       "token": "HYPE (watch)",
       "sentiment": "Mildly bullish",
-      "read": "HYPE 66.33 (+7.9% 24h), drifting off 67.77. @HYPERDailyTK: Grayscale HYPG leads institutional HYPE exposure; rest is ecosystem shills.",
-      "as_of": "2026-11-30 03:05 MST"
-    },
-    {
-      "token": "ZEC (watch)",
-      "sentiment": "Mildly bullish",
-      "read": "ZEC 748.9, fading from 777. @Cryptoceek: $8.9M shorts liquidated, next squeeze level $822.5, but futures vol 15x spot.",
-      "as_of": "2026-11-30 03:05 MST"
+      "read": "HYPE 66.32 (+8.1%). @HYPERDailyTK: Grayscale HYPG leads institutional HYPE exposure.",
+      "as_of": "2026-11-30 04:03 MST"
     }
   ],
   "market_read": [
     "Day baseline $10,141.28, target $10,242.69; day +0.00%. Long-run curve (day 2) $10,201; book $59.72 below.",
-    "Overnight bleed continues: BTC 59.3k (low 59.2k), XMR -9.6% on KuCoin delisting; MSCI drops Strategy at today's US close.",
-    "Book flat; BTC short trigger = hourly close < 59.2k with volume, stop > 59.85k."
+    "BTC held 59.2k and reclaimed 59.6k; ZEC leading (+11%), WLFI at a record low on the USD1 depeg.",
+    "Book flat; watching for a ZEC hold above 777 and the MSCI-exit flow into the US close."
   ]
 }
