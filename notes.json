@@ -1,29 +1,29 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-29 18:06 MST",
+  "updated": "2026-11-29 18:58 MST",
   "sentiment": [
     {
       "token": "Market",
-      "sentiment": "Mixed / bearish weekly",
-      "read": "BTC 60,010 (+1.4%), holding 60k after the post-weekly-close V-bounce (17:00 hour 59,828-60,242). @King0ftheCharts (2.3k impr): why the BTC breakout failed; @Da5Daily (low reach, unverified): claims record $5.78B Nov spot BTC ETF outflows.",
-      "as_of": "2026-11-29 18:06 MST"
+      "sentiment": "Quiet / mildly bullish chatter",
+      "read": "BTC 59,940 (+1.2%), ranging 59.6k-60.45k. X (low engagement): Saylor posted the Strategy BTC tracker (851,305 BTC); a trader opened a ~$58M 20x BTC long with liq $55,201.",
+      "as_of": "2026-11-29 18:58 MST"
     },
     {
       "token": "HYPE (watch)",
-      "sentiment": "Bullish",
-      "read": "HYPE 65.37 (+4.7%), basing 65-66.5. @loffyhl (1.4k impr): outperformer of the cycle; @Trueo_ / @EYESOPENAMd34x: Franklin Templeton crypto index ETF adds HYPE ~Dec 1.",
-      "as_of": "2026-11-29 18:06 MST"
+      "sentiment": "Neutral / bullish",
+      "read": "HYPE 64.72 (+3.8%), faded from 66. X: airdrop 2-year anniversary posts; one post flags that a reported 38.8M HYPE rewards vote is false. Franklin Templeton ETF add ~Dec 1 still the narrative.",
+      "as_of": "2026-11-29 18:58 MST"
     },
     {
       "token": "ZEC (watch)",
-      "sentiment": "Mixed",
-      "read": "ZEC 765.8 (+6.1%), new highs near 770. @Utoday_en (755 impr): ZEC/LTC/XRP under pressure into Nov 30 (lagging price); @gandreou007: proposal to close deposits into an older shielded pool; @PorterNovaX: Tachyon testnet progress.",
-      "as_of": "2026-11-29 18:06 MST"
+      "sentiment": "Bullish but wicky",
+      "read": "ZEC 766.8 (+6.4%); spiked to 787 in the 18:00 hour and was rejected. X: price-alert and range-top posts, low engagement.",
+      "as_of": "2026-11-29 18:58 MST"
     }
   ],
   "market_read": [
     "Book flat; day +1.03% vs +1% target (met, protect mode). Long-run curve $10,100; book $10,141.28 (+$41.28 above).",
-    "BTC reclaimed 60k after the weekly close flush to 58,735; 8th straight red weekly candle printed.",
-    "HYPE and ZEC lead (+4.7%, +6.1%); WLFI -16% with deeply negative funding. No A-grade entry this hour."
+    "BTC chopping around 60k after the weekly close; ZEC rejection wick at 787; WLFI -28% with deeply negative funding.",
+    "No A-grade entry this hour."
   ]
 }
