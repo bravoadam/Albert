@@ -2,9 +2,38 @@
   "book": "Adam mock crypto paper-trading book (PAPER ONLY)",
   "base_currency": "USDT",
   "starting_equity": 10000.0,
-  "cash": 10141.2822,
+  "cash": 10139.8872,
   "created_at": "2026-11-28 02:22:36 MST",
-  "open_positions": [],
+  "open_positions": [
+    {
+      "id": "P006",
+      "venue": "Hyperliquid perp",
+      "instrument": "HYPE-PERP",
+      "coin": "HYPE",
+      "side": "short",
+      "size": 47.608809,
+      "entry": 65.114,
+      "notional_usd": 3100.0,
+      "leverage": 3.0,
+      "margin_usd": 1033.33,
+      "est_liq_px": 83.562967,
+      "stop": 66.55,
+      "target": 62.1,
+      "fees_paid": 1.395,
+      "funding_accrued": 0.0002,
+      "opened_at": "2026-11-30 04:58:01 MST",
+      "opened_ms": 1796039881742,
+      "last_check_ms": 1796039905673,
+      "mid_at_entry": 65.1345,
+      "funding_hourly_at_entry": 1.25e-05,
+      "risk_usd_at_stop": 71.16,
+      "risk_pct_equity": 0.7,
+      "thesis": "Breakdown of overnight 66.0-67.8 range (04:00 hour low 65.05 on the highest volume of the night). X: @Drallio says Wintermute grew its HYPE short from 67.8k to 100.5k HYPE; team-unlock narrative into Dec 6 (@HypedLaunches/Delphi); the Franklin Templeton ETF add tomorrow is a sell-the-news risk. Stop above the breakdown-hour high 66.46; target 62.1 near prevDay 62.7. ~2:1. Risk ~0.75% (low-medium conviction: fights the ETF-add flow).",
+      "conviction": "low-medium",
+      "mark": 65.1155,
+      "unrealized_pnl_usd": -0.07
+    }
+  ],
   "closed_trades": [
     {
       "id": "P003",
@@ -672,6 +701,20 @@
       "equity": 10141.28,
       "cash": 10141.28,
       "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 04:57:32 MST",
+      "equity": 10141.28,
+      "cash": 10141.28,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 04:58:25 MST",
+      "equity": 10139.82,
+      "cash": 10139.89,
+      "open_positions": 1,
       "note": "mark"
     }
   ],
