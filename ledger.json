@@ -2,52 +2,9 @@
   "book": "Adam mock crypto paper-trading book (PAPER ONLY)",
   "base_currency": "USDT",
   "starting_equity": 10000.0,
-  "cash": 10157.4398,
+  "cash": 10154.8746,
   "created_at": "2026-11-28 02:22:36 MST",
-  "open_positions": [
-    {
-      "id": "P006",
-      "venue": "Hyperliquid perp",
-      "instrument": "HYPE-PERP",
-      "coin": "HYPE",
-      "side": "short",
-      "size": 31.740793,
-      "entry": 65.114,
-      "notional_usd": 2066.77,
-      "leverage": 3.0,
-      "margin_usd": 688.92,
-      "est_liq_px": 83.562967,
-      "stop": 65.1,
-      "target": 62.1,
-      "fees_paid": 0.9300465000000001,
-      "funding_accrued": 0.0348,
-      "opened_at": "2026-11-30 04:58:01 MST",
-      "opened_ms": 1796039881742,
-      "last_check_ms": 1796054670540,
-      "mid_at_entry": 65.1345,
-      "funding_hourly_at_entry": 1.25e-05,
-      "risk_usd_at_stop": 2.55,
-      "risk_pct_equity": 0.7,
-      "thesis": "Breakdown of overnight 66.0-67.8 range (04:00 hour low 65.05 on the highest volume of the night). X: @Drallio says Wintermute grew its HYPE short from 67.8k to 100.5k HYPE; team-unlock narrative into Dec 6 (@HypedLaunches/Delphi); the Franklin Templeton ETF add tomorrow is a sell-the-news risk. Stop above the breakdown-hour high 66.46; target 62.1 near prevDay 62.7. ~2:1. Risk ~0.75% (low-medium conviction: fights the ETF-add flow).",
-      "conviction": "low-medium",
-      "mark": 64.694,
-      "unrealized_pnl_usd": 13.37,
-      "stop_history": [
-        {
-          "ts": "2026-11-30 07:02 MST",
-          "from": 66.55,
-          "to": 65.6,
-          "why": "trail above 06:00 lower high 65.26"
-        },
-        {
-          "ts": "2026-11-30 08:10 MST",
-          "from": 65.6,
-          "to": 65.1,
-          "why": "+1R tagged; stop to ~breakeven just above 07:00 lower high 65.00"
-        }
-      ]
-    }
-  ],
+  "open_positions": [],
   "closed_trades": [
     {
       "id": "P003",
@@ -314,6 +271,53 @@
       "exit_reason": "Partial 1/3: +1R (63.68) tagged in the 07:00 hour (low 63.54); banking into Franklin EZPZ add risk Dec 1",
       "exit_fee": 0.4569,
       "realized_pnl_usd": 17.09
+    },
+    {
+      "id": "P006",
+      "venue": "Hyperliquid perp",
+      "instrument": "HYPE-PERP",
+      "coin": "HYPE",
+      "side": "short",
+      "size": 31.740793,
+      "entry": 65.114,
+      "notional_usd": 2066.77,
+      "leverage": 3.0,
+      "margin_usd": 688.92,
+      "est_liq_px": 83.562967,
+      "stop": 65.1,
+      "target": 62.1,
+      "fees_paid": 0.9300465000000001,
+      "funding_accrued": -0.0125,
+      "opened_at": "2026-11-30 04:58:01 MST",
+      "opened_ms": 1796039881742,
+      "last_check_ms": 1796057840386,
+      "mid_at_entry": 65.1345,
+      "funding_hourly_at_entry": 1.25e-05,
+      "risk_usd_at_stop": 2.55,
+      "risk_pct_equity": 0.7,
+      "thesis": "Breakdown of overnight 66.0-67.8 range (04:00 hour low 65.05 on the highest volume of the night). X: @Drallio says Wintermute grew its HYPE short from 67.8k to 100.5k HYPE; team-unlock narrative into Dec 6 (@HypedLaunches/Delphi); the Franklin Templeton ETF add tomorrow is a sell-the-news risk. Stop above the breakdown-hour high 66.46; target 62.1 near prevDay 62.7. ~2:1. Risk ~0.75% (low-medium conviction: fights the ETF-add flow).",
+      "conviction": "low-medium",
+      "mark": 64.694,
+      "unrealized_pnl_usd": 13.37,
+      "stop_history": [
+        {
+          "ts": "2026-11-30 07:02 MST",
+          "from": 66.55,
+          "to": 65.6,
+          "why": "trail above 06:00 lower high 65.26"
+        },
+        {
+          "ts": "2026-11-30 08:10 MST",
+          "from": 65.6,
+          "to": 65.1,
+          "why": "+1R tagged; stop to ~breakeven just above 07:00 lower high 65.00"
+        }
+      ],
+      "exit": 65.16509999999998,
+      "closed_at": "2026-11-30 09:57:20 MST",
+      "exit_reason": "STOP hit (range since last check 64.257-65.272)",
+      "exit_fee": 0.9308,
+      "realized_pnl_usd": -3.5
     }
   ],
   "equity_history": [
@@ -813,6 +817,13 @@
       "cash": 10157.44,
       "open_positions": 1,
       "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 09:57:20 MST",
+      "equity": 10154.87,
+      "cash": 10154.87,
+      "open_positions": 0,
+      "note": "P006 HYPE STOP @ 65.1651 pnl $-3.5"
     }
   ],
   "risk_summary_at_open": {
