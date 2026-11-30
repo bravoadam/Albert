@@ -2,9 +2,38 @@
   "book": "Adam mock crypto paper-trading book (PAPER ONLY)",
   "base_currency": "USDT",
   "starting_equity": 10000.0,
-  "cash": 10154.8746,
+  "cash": 10151.4996,
   "created_at": "2026-11-28 02:22:36 MST",
-  "open_positions": [],
+  "open_positions": [
+    {
+      "id": "P008",
+      "venue": "Hyperliquid perp",
+      "instrument": "BTC-PERP",
+      "coin": "BTC",
+      "side": "short",
+      "size": 0.128713,
+      "entry": 58269.0,
+      "notional_usd": 7500.0,
+      "leverage": 5.0,
+      "margin_usd": 1500.0,
+      "est_liq_px": 69194.4375,
+      "stop": 58920.0,
+      "target": 56960.0,
+      "fees_paid": 3.375,
+      "funding_accrued": 0.0,
+      "opened_at": "2026-11-30 12:03:42 MST",
+      "opened_ms": 1796065422815,
+      "last_check_ms": 1796065426098,
+      "mid_at_entry": 58270.5,
+      "funding_hourly_at_entry": 4.9385e-06,
+      "risk_usd_at_stop": 90.54,
+      "risk_pct_equity": 0.89,
+      "thesis": "Range breakdown: BTC 11:00 MST hour closed 58,261, below the 58.4-59.5k range floor (trigger set at 09:57). Decoupling lower vs rallying equities (SPX +1%, NDX +1.5%, @TiltMacro / @Jua__Team); X tone bearish (@_m2money next leg down, @DreadPirateDale 55-56k support test). Stop 58,920 above the broken 58.8-58.9k floor/10:00 open; target 57,000 (~2:1, top of the 57-57.5k demand zone per @MasudSharif0). Risk ~1% equity, medium conviction (breakdown volume only moderate).",
+      "conviction": "medium",
+      "mark": 58270.5,
+      "unrealized_pnl_usd": -0.19
+    }
+  ],
   "closed_trades": [
     {
       "id": "P003",
@@ -830,6 +859,20 @@
       "equity": 10154.87,
       "cash": 10154.87,
       "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 12:03:26 MST",
+      "equity": 10154.87,
+      "cash": 10154.87,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 12:03:46 MST",
+      "equity": 10151.31,
+      "cash": 10151.5,
+      "open_positions": 1,
       "note": "mark"
     }
   ],
