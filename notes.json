@@ -1,29 +1,29 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-29 21:06 MST",
+  "updated": "2026-11-29 22:05 MST",
   "sentiment": [
     {
       "token": "Market",
-      "sentiment": "Bearish narrative, steady bid",
-      "read": "BTC 60,510 (+2.1%), ETH 1,678. @Sarmad_Crypto (793 impr): bears in control after the red weekly streak; @_morkie (660 impr): Strive CEO hints at more BTC buys; @Lolsonrealtor: claims USDT supply down $10.5B in 7 weeks.",
-      "as_of": "2026-11-29 21:06 MST"
+      "sentiment": "Mixed, squeeze-leaning",
+      "read": "BTC 60,459 (+1.8%), ETH 1,683. @0xMochi_eth (643 impr): ~$23.5B short-liq leverage overhead from ~$61.9K vs ~$3.5B long liqs below; @david_eng_mba: Shariah-compliant spot BTC ETF lists in Malaysia Dec 2; MSTR/Metaplanet leave MSCI after today's close.",
+      "as_of": "2026-11-29 22:05 MST"
     },
     {
       "token": "HYPE (watch)",
-      "sentiment": "Bullish",
-      "read": "HYPE 67.33 (+8.1%), high 67.70. @Hyperliquid_Hub: HYPE outperforming on Franklin Templeton ETF inclusion (Dec 1); @MirrorlyLive: tracked trader opened a $2.0M long at 67.08.",
-      "as_of": "2026-11-29 21:06 MST"
+      "sentiment": "Bullish, at supply",
+      "read": "HYPE 67.48 (+8.4%), under the 67.70 high. @gandreou007: Grayscale HYPE fund holds 2.28M HYPE, 89% staked; @priitzzy: 15m supply at 67.77, demand 65.14.",
+      "as_of": "2026-11-29 22:05 MST"
     },
     {
       "token": "ZEC (watch)",
-      "sentiment": "Bullish",
-      "read": "ZEC 772.4 (+6.9%), holding under 787. @Defirocky (312 impr): accumulating on the privacy/quantum thesis; @DyorNetCrypto: top 1h bullish trend.",
-      "as_of": "2026-11-29 21:06 MST"
+      "sentiment": "Bullish (low-quality chatter)",
+      "read": "ZEC 773.3 (+6.6%). @Defirocky: 'ZEC 50K' post; @DyorNetCrypto: top-5 4h bullish trend. No fresh catalyst.",
+      "as_of": "2026-11-29 22:05 MST"
     }
   ],
   "market_read": [
     "Book flat; day +1.03% vs +1% target (met, protect mode). Long-run curve $10,100; book $10,141.28 (+$41.28 above).",
-    "Majors grinding higher (BTC 60.5k); HYPE leads (+8%) into the Dec 1 ETF add; MSTR leaves MSCI indexes at the Nov 30 close.",
-    "HYPE breakout long considered and passed: extended into a sell-the-news event."
+    "Majors grinding higher (BTC 60.5k); short-liq cluster cited above ~61.9K; MSTR leaves MSCI indexes at the Nov 30 close.",
+    "No A-grade setup; standing aside into the new day."
   ]
 }
