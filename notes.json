@@ -1,35 +1,29 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-30 06:01 MST",
+  "updated": "2026-11-30 07:02 MST",
   "sentiment": [
     {
       "token": "HYPE (short P006)",
-      "sentiment": "Mixed",
-      "read": "HYPE 65.15; 05:00 hour 64.42-65.99 on heavy volume. Supports: Wintermute short to 100.5k HYPE (@Drallio). Against: Franklin ETF add tomorrow (@CultFinance_), BTC short-squeeze risk.",
-      "as_of": "2026-11-30 06:01 MST"
+      "sentiment": "Mixed/neutral",
+      "read": "HYPE 64.21, lower high 65.26. Franklin's add is to its existing index ETF EZPZ, not a new ETF (@VictorTopDefiG citing Scott Melker); @Karamata2_2: 'unlocked doesn't mean sold'. Price action supports the short.",
+      "as_of": "2026-11-30 07:02 MST"
     },
     {
       "token": "Market",
-      "sentiment": "Choppy, squeeze risk above",
-      "read": "BTC 59,595, wicked 58,960-59,927. @MrWhale: $89.4M BTC short with liquidation at $60,320; MSCI drops Strategy at today's US close.",
-      "as_of": "2026-11-30 06:01 MST"
-    },
-    {
-      "token": "ZEC (watch)",
-      "sentiment": "Bullish",
-      "read": "ZEC 769.9 (+7%), on top-gainer lists (@CheekyCrypto); below the 779 rejection.",
-      "as_of": "2026-11-30 06:01 MST"
+      "sentiment": "Bearish month-end",
+      "read": "BTC 59,082 fading. @0xPepesso: $86M 40x BTC long with liquidation at $58,528; @BitcoinHopium: BTC -22.9% in Nov; Strategy added 1,195 BTC (@DailyStackHQ).",
+      "as_of": "2026-11-30 07:02 MST"
     },
     {
       "token": "WLFI (watch)",
       "sentiment": "Very bearish",
-      "read": "WLFI 0.01329 (-19.7%) after the USD1 depeg; funding -0.0375%/h (crowded short).",
-      "as_of": "2026-11-30 06:01 MST"
+      "read": "WLFI 0.01280 (-23.2%), funding -0.061%/h (crowded short).",
+      "as_of": "2026-11-30 07:02 MST"
     }
   ],
   "market_read": [
-    "Day baseline $10,141.28, target $10,242.69; day -0.04%. Long-run curve (day 2) $10,201; book $63.90 below.",
-    "HYPE short flat (-$2.79); stop 66.55 unchanged; cut if HYPE reclaims 66.0 on a closing basis.",
-    "BTC chop 58.96-59.93k; large short-liquidation cluster ~60.3k; MSCI Strategy exit at US close."
+    "Day baseline $10,141.28, target $10,242.69; day +0.41%. Long-run curve (day 2) $10,201; book $18.33 below.",
+    "HYPE short +$42.78; stop trailed to 65.60; +1R at 63.68.",
+    "BTC fading to 59.1k into the US open; liquidation clusters at 58.5k (longs) and 60.3k (shorts)."
   ]
 }
