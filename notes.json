@@ -1,29 +1,29 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-30 09:57 MST",
+  "updated": "2026-11-30 11:07 MST",
   "sentiment": [
     {
-      "token": "HYPE (watch; P006 stopped)",
-      "sentiment": "Mixed, leaning bullish",
-      "read": "HYPE 64.72 after a squeeze to 65.27. Shorts paying funding, OI $1.22B (@ProjectionsLab); ~$311K of shorts liquidated in 15 min (@WallRegime_WRL); unlock ~9.9M but only ~60K unstaked (@abtin1364).",
-      "as_of": "2026-11-30 09:57 MST"
+      "token": "Market / BTC (watch)",
+      "sentiment": "Bearish",
+      "read": "BTC 58,638 (-2.6%), decoupling from rallying equities (@Jua__Team); demand zone 57.5-58.4k (@MasudSharif0); 55-56k next support (@DreadPirateDale).",
+      "as_of": "2026-11-30 11:07 MST"
     },
     {
-      "token": "Market",
-      "sentiment": "Bearish, fear",
-      "read": "BTC 58,869 (-2.1%); lost 59,150 after the open (@rittikd); Fear & Greed 19 (@TrueNFTColors); 24h liquidations roughly even (@0x0047).",
-      "as_of": "2026-11-30 09:57 MST"
+      "token": "HYPE (watch)",
+      "sentiment": "Mixed",
+      "read": "HYPE 64.51 (-2.8%) after a 65.35 high; funding -0.0034%/h, shorts crowded.",
+      "as_of": "2026-11-30 11:07 MST"
     },
     {
       "token": "WLFI (watch)",
       "sentiment": "Very bearish",
-      "read": "WLFI 0.01255 (-23.5%), funding -0.075%/h (crowded short).",
-      "as_of": "2026-11-30 09:57 MST"
+      "read": "WLFI 0.01278 (-20.4%), funding -0.048%/h.",
+      "as_of": "2026-11-30 11:07 MST"
     }
   ],
   "market_read": [
     "Day baseline $10,141.28, target $10,242.69; day +0.13%. Long-run curve (day 2) $10,201; book $46.13 below.",
-    "HYPE short closed: the rest was stopped at 65.165 (-$3.50); whole trade about +$13.6 net. Book flat.",
-    "BTC ranging 58.4k-59.3k; waiting for a break either way."
+    "Book flat after the HYPE short (+$13.6 net).",
+    "BTC pressing 58.4-58.6k range support; short trigger = hourly close below 58.4k."
   ]
 }
