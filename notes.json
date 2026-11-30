@@ -1,29 +1,29 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-29 23:04 MST",
+  "updated": "2026-11-29 23:59 MST",
   "sentiment": [
     {
       "token": "Market",
-      "sentiment": "Cautious/bearish",
-      "read": "BTC 60,005 (+0.8%), rejected at 60.6k. @david_eng_mba (1.3k impr): Shariah-compliant spot BTC ETF lists in Malaysia Dec 2; @tinaa2526: US spot BTC ETFs -$5.78B net in November.",
-      "as_of": "2026-11-29 23:04 MST"
+      "sentiment": "Cautious",
+      "read": "BTC 60,055 (+1.0%). @treasuryox: MSTR/Metaplanet leave MSCI at Monday's close; @zBit_Official: record ETF outflows in focus; @hamanh_hl: BTC red 8 straight weeks while stocks ripped.",
+      "as_of": "2026-11-29 23:59 MST"
     },
     {
       "token": "HYPE (watch)",
-      "sentiment": "Bullish, rejected at supply",
-      "read": "HYPE 66.71 (+5.4%), tagged 67.77 supply and faded. @gandreou007: Grayscale fund 2.28M HYPE, 89% staked; @Elikrypt: Nov 30-Dec 6 unlock list.",
-      "as_of": "2026-11-29 23:04 MST"
+      "sentiment": "Mixed/range",
+      "read": "HYPE 67.10 (+6.5%). @TheMoneyApe (900 impr): HL whale AguilaTrades opened ~$30.17M BTC position; @cryptowithgopal: HYPE ranging ~$56-70 on 1h.",
+      "as_of": "2026-11-29 23:59 MST"
     },
     {
       "token": "ZEC (watch)",
-      "sentiment": "Mixed-bullish",
-      "read": "ZEC 760.3 (+4.1%). @FXScrypto: spot ZEC ETF >$2M inflow last week; @TheCurrencyA: devs propose cutting off new Sapling value.",
-      "as_of": "2026-11-29 23:04 MST"
+      "sentiment": "Bullish",
+      "read": "ZEC 764.5 (+6.1%). @cryptowithgopal: 1h triple bottom off $670-700; @Pinnacle_charts: long from $670 up 19%+.",
+      "as_of": "2026-11-29 23:59 MST"
     }
   ],
   "market_read": [
-    "Book flat; day +1.03% vs +1% target (met, protect mode). Long-run curve $10,100; book $10,141.28 (+$41.28 above).",
-    "Majors rejected intraday highs (BTC 60.6k, HYPE 67.77) into the weekday open; MSTR leaves MSCI indexes at the Nov 30 close.",
-    "No A-grade setup; standing aside into the new day."
+    "Day closes +1.03% vs +1% target (met). Long-run curve $10,100; book $10,141.28 (+$41.28 above).",
+    "Majors flat-to-up into the Monday open; MSTR leaves MSCI indexes at the Nov 30 close.",
+    "Book flat; new baseline set at the first mark of Nov 30."
   ]
 }
