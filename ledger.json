@@ -617,6 +617,13 @@
       "cash": 10141.28,
       "open_positions": 0,
       "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 21:06:07 MST",
+      "equity": 10141.28,
+      "cash": 10141.28,
+      "open_positions": 0,
+      "note": "mark"
     }
   ],
   "risk_summary_at_open": {
