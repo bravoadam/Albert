@@ -1,29 +1,29 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-11-30 00:59 MST",
+  "updated": "2026-11-30 01:57 MST",
   "sentiment": [
     {
       "token": "Market",
-      "sentiment": "Bearish month-end",
-      "read": "BTC 59,679, lost 60k. @fedhabit: BTC down ~23% in November; @Abdulkarim2: BTC ETF $5.5B outflows; Malaysia Shariah BTC ETF lists Dec 2.",
-      "as_of": "2026-11-30 00:59 MST"
+      "sentiment": "Bearish/cautious",
+      "read": "BTC 59,531, lower highs since 60,605. @juliadziesinska: November closed down ~26%, worst month for US spot BTC ETFs; @LunoGlobal: Nvidia +31% while BTC lags; MSCI drops Strategy/Metaplanet this week.",
+      "as_of": "2026-11-30 01:57 MST"
     },
     {
       "token": "HYPE (watch)",
-      "sentiment": "Two-sided",
-      "read": "HYPE 66.76 (+6.4%). @ANCrypto_: Wall Street adding HYPE but a ~$665M unlock follows; @TNTCapitalC: shorting at $67.",
-      "as_of": "2026-11-30 00:59 MST"
+      "sentiment": "Neutral",
+      "read": "HYPE 66.40 (+7.1% 24h), fading from 67.77. Top posts mostly HL-ecosystem token shills; @moziinnovation: HYPE/ZEC leading majors.",
+      "as_of": "2026-11-30 01:57 MST"
     },
     {
       "token": "ZEC (watch)",
-      "sentiment": "Bullish/squeeze",
-      "read": "ZEC 760.2 (+6.0%). @huaviduc753: $8.9M shorts wiped, futures volume >15x spot.",
-      "as_of": "2026-11-30 00:59 MST"
+      "sentiment": "Mildly bullish",
+      "read": "ZEC 753.0, fading from 777. Payments/adoption chatter (@Z_cashier); no fresh catalyst.",
+      "as_of": "2026-11-30 01:57 MST"
     }
   ],
   "market_read": [
-    "New day: baseline $10,141.28, target $10,242.69; day +0.00%. Long-run curve (day 2) $10,201; book $59.72 below.",
-    "BTC slipped under 60k into month-end; MSTR/Metaplanet leave MSCI at today's close; HYPE ETF add Dec 1 vs unlock overhang.",
+    "Day baseline $10,141.28, target $10,242.69; day +0.00%. Long-run curve (day 2) $10,201; book $59.72 below.",
+    "Overnight slow bleed: BTC 59.5k with lower highs; XMR -6.6%; MSCI drop of Strategy/Metaplanet this week.",
     "Book flat; waiting for a clean 2:1 setup in the US session."
   ]
 }
