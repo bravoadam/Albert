@@ -1,35 +1,29 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-01 10:57 MST",
+  "updated": "2026-12-01 12:04 MST",
   "sentiment": [
     {
-      "token": "HYPE (closed P011)",
-      "sentiment": "Mixed",
-      "read": "Stopped at 68.4 (10:00 low 68.30), now 68.89. @MirrorlyLive: $2.07M whale long at 68.99. @darkglide_io: top-40 HL wallets covered $95M of shorts but are still 92.4% net short. @HypedLaunches: key resistance is 70. Fidelity-trust buzz has faded.",
-      "as_of": "2026-12-01 10:57 MST"
+      "token": "ZEC (long P012)",
+      "sentiment": "Bullish",
+      "read": "Entry 877.78, stop 852, target 930. @ApolloTradingHQ (545): relative strength, bull-flag breakout, $900 target. @gandreou007: +11% to start December. NU7.1 poll results today (@cmcal_bot). Some froth ('$10,000' calls).",
+      "as_of": "2026-12-01 12:04 MST"
     },
     {
       "token": "BTC (flat)",
-      "sentiment": "Bearish lean",
-      "read": "BTC 60,533. @afsheenjaf (2.1k): 10Y above 5%, hot JOLTS, ~92% Dec 9 hike priced. @News_crypto (1.8k): US ETFs -89.7K BTC YTD, weak demand. -$423M ETF outflow (@luxquantcrypto).",
-      "as_of": "2026-12-01 10:57 MST"
+      "sentiment": "Mixed, cautious",
+      "read": "BTC 60,790. @Donald_tuk: stalled at 61.4K on Iran/oil fears. @Lambo_CryptoX: worst month since Jun 2022, ETF outflows. Fear & Greed 12 (@TrueNFTColors).",
+      "as_of": "2026-12-01 12:04 MST"
     },
     {
-      "token": "ZEC (watch)",
-      "sentiment": "Bullish",
-      "read": "ZEC 854 (+10.6%), testing the 865.7 high. @gandreou007: +11% to start December. @Eliastrip: +19.5% on the week vs BTC +1.8%. Trigger: hourly close above 866.",
-      "as_of": "2026-12-01 10:57 MST"
-    },
-    {
-      "token": "TRUMP (watch)",
-      "sentiment": "Pump, skeptical",
-      "read": "0.928 (+24%) after a 1.108 spike. @DylanTeil: +40% toward $1. @FeeBeacon: 'exit liquidity'. No catalyst found; not trading it.",
-      "as_of": "2026-12-01 10:57 MST"
+      "token": "HYPE (watch)",
+      "sentiment": "Mixed",
+      "read": "HYPE 69.36, still under 70. @icooperTrades (810): tagged resistance and was rejected instantly. @loffyhl (506): long-term bullish. Re-entry only on an hourly close above 70.",
+      "as_of": "2026-12-01 12:04 MST"
     }
   ],
   "market_read": [
-    "Dec 1: baseline $10,147.96, target $10,249.44; the day is -1.07%. Long-run curve (day 3) $10,303.01; the book is $263.34 below it.",
-    "P011 HYPE long stopped out at 68.33 (-$73.08, ~1R). The book is flat.",
-    "Macro risk-off (yields above 5%, ETF outflows). Watch: ZEC above 866, HYPE above 70, BTC above 61.3k. No revenge trades."
+    "Dec 1: baseline $10,147.96, target $10,249.44; the day is -1.10%. Long-run curve (day 3) $10,303.01; the book is $266.28 below it.",
+    "Opened P012 ZEC long at 877.78 on the 866 breakout trigger; stop 852, target 930, risk 0.96%.",
+    "Macro risk-off (yields above 5%, oil/Iran, ETF outflows). Only planned triggers; no chasing."
   ]
 }
