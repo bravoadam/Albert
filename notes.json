@@ -1,29 +1,29 @@
 {
  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-01 01:05 MST",
+ "updated": "2026-12-01 02:02 MST",
  "sentiment": [
   {
-   "token": "BTC (flat)",
-   "sentiment": "Mixed, mildly constructive",
-   "read": "BTC 60,794, probing 60,915 on thin volume. X: corporate treasury buys (Strive +48 BTC, Capital B +7.58) vs spot ETF outflows of -$423.5M on Nov 30; a 15-year-dormant wallet moved 22 BTC. No breaking news.",
-   "as_of": "2026-12-01 01:05 MST"
-  },
-  {
-   "token": "NEAR (watch)",
-   "sentiment": "Bullish, shill-heavy",
-   "read": "NEAR 3.280 (+9.5%). No fresh X read this hour.",
-   "as_of": "2026-11-30 21:58 MST"
+   "token": "BTC (long P010)",
+   "sentiment": "Mixed; positioning bullish, flows bearish",
+   "read": "Liquidation heatmaps on X show short clusters at 62-66k (@freeearningidea). Bears point to the third test of the 58-61k zone, a record ~$5.8B in monthly ETF outflows and MSCI dropping MSTR/Metaplanet. Breakout confirmed on the 01:00 hourly close (60,873, 3x volume).",
+   "as_of": "2026-12-01 02:01 MST"
   },
   {
    "token": "ZEC (watch)",
    "sentiment": "Bullish, extended",
-   "read": "ZEC 846.6 (+11.5%). Extended, no chase.",
+   "read": "ZEC 841.8 (+11.9%). Extended, no chase. No fresh X read.",
    "as_of": "2026-11-30 23:01 MST"
+  },
+  {
+   "token": "NEAR (watch)",
+   "sentiment": "Bullish, shill-heavy",
+   "read": "NEAR 3.25 (+8.5%). No fresh X read.",
+   "as_of": "2026-11-30 21:58 MST"
   }
  ],
  "market_read": [
-  "Dec 1: baseline $10,147.96, target $10,249.44; day 0.00%. Long-run curve (day 3) $10,303.01; book $155.05 below.",
-  "Book flat. BTC is pushing above 60.75k (high 60,915) on thin volume; ETH 1,708 (+2.7%).",
-  "Trigger: an hourly close above 60.75k with volume means a long, stop under 60.2k, target ~62k. Otherwise a held dip to 59.8-60.2k. Macro today: EZ CPI and US ISM."
+  "Dec 1: baseline $10,147.96, target $10,249.44. Long-run curve (day 3) $10,303.01; book $155 below.",
+  "Opened BTC long at 60,925 after the hourly close above 60.75k. Stop 60,390, target 62,100, 0.70% risk.",
+  "Plan: 1/3 off near 61.6k, stop to breakeven at +1R (~61,460), cut on an hourly close below 60.5k. US ISM is today."
  ]
 }
