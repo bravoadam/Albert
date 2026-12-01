@@ -20,18 +20,18 @@
       "stop": 60750.0,
       "target": 62100.0,
       "fees_paid": 3.285,
-      "funding_accrued": -0.2747,
+      "funding_accrued": -0.3719,
       "opened_at": "2026-12-01 02:01:43 MST",
       "opened_ms": 1796115703976,
-      "last_check_ms": 1796126497424,
+      "last_check_ms": 1796130317613,
       "mid_at_entry": 60894.5,
       "funding_hourly_at_entry": 1.25e-05,
       "risk_usd_at_stop": 34.82,
       "risk_pct_equity": 0.34,
       "thesis": "Hourly close above the 60.75k trigger (01:00 MST closed 60,873, vol 3.0k vs 985 prior) breaking the multi-day 60.2-60.75k range. Short-liquidation clusters at 62-66k (X heatmap posts). Stop 60,390 under the 00:00/01:00 hourly lows; target 62,100 under the 11-27 62.2k high; first hurdle 61.0-61.1k. Headwinds: 10-day ETF outflow streak, MSTR dropped from MSCI, US ISM today. B-grade, 0.75% risk.",
       "conviction": "medium-low (B)",
-      "mark": 61225.5,
-      "unrealized_pnl_usd": 35.72,
+      "mark": 61145.5,
+      "unrealized_pnl_usd": 26.04,
       "adjustments": [
         {
           "ts": "2026-12-01 04:05 MST",
@@ -1072,6 +1072,20 @@
     {
       "ts": "2026-12-01 05:01:37 MST",
       "equity": 10180.4,
+      "cash": 10144.67,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 06:05:10 MST",
+      "equity": 10170.59,
+      "cash": 10144.67,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 06:05:17 MST",
+      "equity": 10170.71,
       "cash": 10144.67,
       "open_positions": 1,
       "note": "mark"
