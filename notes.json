@@ -1,29 +1,29 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-01 13:00 MST",
+  "updated": "2026-12-01 14:00 MST",
   "sentiment": [
     {
-      "token": "ZEC (long P012)",
-      "sentiment": "Bullish, thinning",
-      "read": "Mark 864.85 (-$47). The 12:00 hour gave back the breakout to 865.8. @ApolloTradingHQ (924): bull-flag breakout, $900 target. @CryptoCurb (1.2k): '$10,000' froth. No negative news. Cut on an hourly close below 858; stop 852.",
-      "as_of": "2026-12-01 13:00 MST"
+      "token": "ZEC (closed P012)",
+      "sentiment": "Bullish narrative, weak tape",
+      "read": "Stopped at 851.15 (-$100). The breakout failed back into the range. @WhaleNarrative (661): '$8,000' valuation talk. @CheekyCrypto: top 24h gainer. NU7.1 20-second blocks approved (@CryptoVince_). Crowded.",
+      "as_of": "2026-12-01 14:00 MST"
     },
     {
       "token": "BTC (flat)",
-      "sentiment": "Bearish lean",
-      "read": "BTC 60,624. @SantimentData (4.1k): retail capitulating while whales keep selling (-1.04% over 30 days). @Lambo_CryptoX: worst month since Jun 2022, ETF outflows.",
-      "as_of": "2026-12-01 13:00 MST"
+      "sentiment": "Undecided, low signal",
+      "read": "BTC 60,377, drifting lower. Only low-reach posts: 'real bottom or relief rally?' debate (@nohopiumtrading). An unverified RSA-2048 rumor (@SAMHE2).",
+      "as_of": "2026-12-01 14:00 MST"
     },
     {
       "token": "HYPE (watch)",
       "sentiment": "Mixed",
-      "read": "HYPE 68.70, under 70. @icooperTrades (1.4k): rejected at resistance. Re-entry only on an hourly close above 70.",
-      "as_of": "2026-12-01 13:00 MST"
+      "read": "HYPE 68.09, lower lows under 70. No re-entry.",
+      "as_of": "2026-12-01 14:00 MST"
     }
   ],
   "market_read": [
-    "Dec 1: baseline $10,147.96, target $10,249.44; the day is -1.55%. Long-run curve (day 3) $10,303.01; the book is $311.98 below it.",
-    "P012 ZEC long at 864.85 (-$47); stop 852, target 930; cut on an hourly close below 858.",
-    "Whales selling BTC, ETF outflows, yields at 5%. No new trades while the day is behind."
+    "Dec 1: baseline $10,147.96, target $10,249.44; the day is -2.05% (the -3% halt is at $9,843.52). Long-run curve $10,303.01; the book is $363.35 below it.",
+    "Two breakout stops today (HYPE -$73, ZEC -$100). The book is flat.",
+    "Standing down for the rest of Dec 1 except A-grade at minimum size. Fresh baseline at midnight."
   ]
 }
