@@ -1,29 +1,29 @@
 {
  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-11-30 17:58 MST",
+ "updated": "2026-11-30 18:57 MST",
  "sentiment": [
   {
    "token": "BTC (long P009)",
    "sentiment": "Mixed-bearish",
-   "read": "BTC 59,494; the 17:00 hour held above the 16:00 low (59,270 vs 59,226) and closed 59,495. X tone: November was BTC's worst month since 2022, with $5.78B of spot ETF outflows (@afsheenjaf, 2.3k impr). @cryptosuinavi notes OI rose into the decline. Relief angle: an 8% difficulty drop eases miner selling (@david_eng_mba, 1.7k impr).",
-   "as_of": "2026-11-30 17:58 MST"
+   "read": "BTC 59,439, choppy 59.25-59.52k this hour, holding above the 59,150 stop. X: November closed at about 59.5k, down about 23% (@JoeBitcoin_). OI rose into the drop (@cryptosuinavi). Liquidation map shows dense short liquidity at 59.85k overhead (@priitzzy), a squeeze magnet that supports the long.",
+   "as_of": "2026-11-30 18:57 MST"
   },
   {
    "token": "ZEC (watch)",
    "sentiment": "Bullish, extended",
-   "read": "ZEC 832.8 (+8.7%) after about $2.5M in short liquidations in one hour (TokenPost via X); it tops the 1h trend lists. Extended, no chase.",
-   "as_of": "2026-11-30 17:58 MST"
+   "read": "ZEC 827.3 (+7.8%), cooling from the 844 high. No chase.",
+   "as_of": "2026-11-30 18:57 MST"
   },
   {
    "token": "WLFI (watch)",
-   "sentiment": "Very bearish",
-   "read": "WLFI 0.0129 (-6.6%), funding -0.069%/h: a crowded short, avoid.",
-   "as_of": "2026-11-30 17:58 MST"
+   "sentiment": "Bearish, bouncing",
+   "read": "WLFI 0.01386 (+4.4%) with funding -0.052%/h: a short-covering bounce in a crowded short. Avoid.",
+   "as_of": "2026-11-30 18:57 MST"
   }
  ],
  "market_read": [
-  "Day baseline $10,141.28, target $10,242.69; day -0.96%. Long-run curve (day 2) $10,201; book $157.27 below.",
-  "Holding the BTC long (stop 59,150, target 60,450); no changes. The breakout is stalling just under 59.5-59.8k.",
-  "Macro tomorrow: Eurozone CPI and US ISM. Alts are mixed: HYPE +3%, ZEC +9%, XMR -5%."
+  "Day baseline $10,141.28, target $10,242.69; day -0.99%. Long-run curve (day 2) $10,201; book $160.57 below.",
+  "Holding the BTC long (stop 59,150, target 60,450): two hours of chop under 59.6k, no follow-through yet but no break.",
+  "Macro tomorrow: Eurozone CPI and US ISM. XMR is weak (-5.7%); HYPE and ZEC are leading."
  ]
 }
