@@ -1,29 +1,29 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-01 08:58 MST",
+  "updated": "2026-12-01 10:01 MST",
   "sentiment": [
     {
       "token": "HYPE (long P011)",
-      "sentiment": "Bullish (Fidelity trust news)",
-      "read": "HYPE 69.76. @TheBlockCo (7.4k impr): a Fidelity Hyperliquid Fund Delaware trust was formed Nov 19 (not an SEC filing). Echoed by @VikingoDigital_ and @gokhshtein. @2ezCrypto: a legal shell; watch for an SEC filing. The 08:00 hour flushed to 68.72 and held.",
-      "as_of": "2026-12-01 08:58 MST"
+      "sentiment": "Bullish headlines, weak price",
+      "read": "HYPE 68.63, a lower low at 68.53. Fidelity Delaware-trust posts are still spreading (@DustyBC 5.2k, @Crypto_Crib_ 3.3k, @Crypto_McKenna 3.1k). @beincrypto: not an ETF filing yet. The news looks priced in; macro risk-off dominates. Stop 68.4 holds.",
+      "as_of": "2026-12-01 10:01 MST"
     },
     {
       "token": "BTC (flat)",
-      "sentiment": "Mixed",
-      "read": "BTC 61,040. @tcozipla: rejected at 61.5k, momentum fading as equities open and yields near 5%. ISM 55.4 vs 55.0 expected (@BitSmart_). A whale is 750 BTC short on HL (@CultFinance_, earlier).",
-      "as_of": "2026-12-01 08:58 MST"
+      "sentiment": "Bearish lean",
+      "read": "BTC 60,656. JOLTS hot at 7.7M, 10Y above 5%, ~92% Dec 9 hike priced (@afsheenjaf). @Cryptoceek: the rebound is on thin ice. @News_crypto: US ETFs -89.7K BTC YTD.",
+      "as_of": "2026-12-01 10:01 MST"
     },
     {
       "token": "ZEC (watch)",
       "sentiment": "Bullish, extended",
-      "read": "ZEC 849.2 (+10.8%). Extended, no chase. No fresh X read.",
+      "read": "ZEC 846.5 (+8.9%). No chase. No fresh X read.",
       "as_of": "2026-11-30 23:01 MST"
     }
   ],
   "market_read": [
-    "Dec 1: baseline $10,147.96, target $10,249.44; the day is -0.37%. Long-run curve (day 3) $10,303.01; the book is $192.17 below it.",
-    "Opened P011 HYPE long at 69.77 (3x, $3,400): stop 68.4, target 73.0, 0.69% risk. A dip-buy after the Fidelity trust headline flush held 68.7.",
-    "ISM 55.4 beat (benign). BTC is rangebound at 60.4-61.5k; no BTC trade until it reclaims 61.3-61.5k."
+    "Dec 1: baseline $10,147.96, target $10,249.44; the day is -0.92%. Long-run curve (day 3) $10,303.01; the book is $247.92 below it.",
+    "P011 HYPE long -$56 at 68.62; stop 68.4 (not widened), target 73.0.",
+    "Macro risk-off (hot JOLTS, yields above 5%). No new beta; no revenge trades."
   ]
 }

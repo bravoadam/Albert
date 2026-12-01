@@ -20,18 +20,18 @@
       "stop": 68.4,
       "target": 73.0,
       "fees_paid": 1.53,
-      "funding_accrued": -0.0001,
+      "funding_accrued": -0.0437,
       "opened_at": "2026-12-01 08:58:29 MST",
       "opened_ms": 1796140709883,
-      "last_check_ms": 1796140717106,
+      "last_check_ms": 1796144475246,
       "mid_at_entry": 69.7935,
       "funding_hourly_at_entry": 1.25e-05,
       "risk_usd_at_stop": 69.7,
       "risk_pct_equity": 0.69,
       "thesis": "Planned dip-buy: HYPE flushed to 68.72 into the 68.5-69 support zone after the Fidelity Hyperliquid Fund (Delaware trust, per The Block) headline, held, and reclaimed 69.8. Structure: higher lows since the 56 double bottom; 07:00 1.2M-vol wick to 72.13 shows supply there. Stop 68.4 below the flush low; target 73.0 (just above 72.13, below the 75 key level). ISM 55.4 beat (benign). Headwinds: BTC whale 750 BTC short, ETF outflows. B-grade, ~0.75% risk.",
       "conviction": "medium-low (B)",
-      "mark": 69.7595,
-      "unrealized_pnl_usd": -0.39
+      "mark": 68.6165,
+      "unrealized_pnl_usd": -56.13
     }
   ],
   "closed_trades": [
@@ -1147,6 +1147,13 @@
     {
       "ts": "2026-12-01 08:58:37 MST",
       "equity": 10110.84,
+      "cash": 10111.22,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 10:01:15 MST",
+      "equity": 10055.09,
       "cash": 10111.22,
       "open_positions": 1,
       "note": "mark"
