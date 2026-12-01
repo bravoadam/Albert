@@ -2,9 +2,38 @@
   "book": "Adam mock crypto paper-trading book (PAPER ONLY)",
   "base_currency": "USDT",
   "starting_equity": 10000.0,
-  "cash": 10112.7516,
+  "cash": 10111.2216,
   "created_at": "2026-11-28 02:22:36 MST",
-  "open_positions": [],
+  "open_positions": [
+    {
+      "id": "P011",
+      "venue": "Hyperliquid perp",
+      "instrument": "HYPE-PERP",
+      "coin": "HYPE",
+      "side": "long",
+      "size": 48.733355,
+      "entry": 69.76741026018503,
+      "notional_usd": 3400.0,
+      "leverage": 3.0,
+      "margin_usd": 1133.33,
+      "est_liq_px": 49.999977,
+      "stop": 68.4,
+      "target": 73.0,
+      "fees_paid": 1.53,
+      "funding_accrued": -0.0001,
+      "opened_at": "2026-12-01 08:58:29 MST",
+      "opened_ms": 1796140709883,
+      "last_check_ms": 1796140717106,
+      "mid_at_entry": 69.7935,
+      "funding_hourly_at_entry": 1.25e-05,
+      "risk_usd_at_stop": 69.7,
+      "risk_pct_equity": 0.69,
+      "thesis": "Planned dip-buy: HYPE flushed to 68.72 into the 68.5-69 support zone after the Fidelity Hyperliquid Fund (Delaware trust, per The Block) headline, held, and reclaimed 69.8. Structure: higher lows since the 56 double bottom; 07:00 1.2M-vol wick to 72.13 shows supply there. Stop 68.4 below the flush low; target 73.0 (just above 72.13, below the 75 key level). ISM 55.4 beat (benign). Headwinds: BTC whale 750 BTC short, ETF outflows. B-grade, ~0.75% risk.",
+      "conviction": "medium-low (B)",
+      "mark": 69.7595,
+      "unrealized_pnl_usd": -0.39
+    }
+  ],
   "closed_trades": [
     {
       "id": "P003",
@@ -1106,6 +1135,20 @@
       "equity": 10112.75,
       "cash": 10112.75,
       "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 08:58:16 MST",
+      "equity": 10112.75,
+      "cash": 10112.75,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 08:58:37 MST",
+      "equity": 10110.84,
+      "cash": 10111.22,
+      "open_positions": 1,
       "note": "mark"
     }
   ],
