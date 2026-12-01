@@ -1,29 +1,29 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-01 06:05 MST",
+  "updated": "2026-12-01 07:04 MST",
   "sentiment": [
     {
-      "token": "BTC (long P010)",
-      "sentiment": "Mixed / cautiously constructive",
-      "read": "BTC 61,145, drifting on low volume under 61.5k. @CryptoTitans1 (8.2k impr): up about 6% from 57,838, at a critical decision zone. @quantlibrary: grinding higher but no convincing breakout yet. @JundoHud: about $5.8B of ETF outflows, resistance near 62k. @Bitcoin__Wizard: triangle breakout toward 63-65k.",
-      "as_of": "2026-12-01 06:05 MST"
+      "token": "BTC (P010 stopped)",
+      "sentiment": "Cautious / bearish",
+      "read": "BTC 60,573 after losing 60.9k. @Sarmad_Crypto (3.4k impr): bull trap? Resistance at 62k. @CultFinance_: a whale opened a $30.5M BTC short on HL (750 BTC total). @amaraxbtc: a relief rally, not a reversal.",
+      "as_of": "2026-12-01 07:04 MST"
     },
     {
       "token": "HYPE (watch)",
-      "sentiment": "Bullish",
-      "read": "HYPE 70.35 (+8.2%). @MavenHL (1.4k impr): fourth attempt at the post-Trump-speech highs. @HypedLaunches: a whale withdrew 280k HYPE ($18.6M) from Binance and test-staked it. Wicks at 70.75 and 71.10. Trigger: an hourly close above 71.1 on volume.",
-      "as_of": "2026-12-01 06:05 MST"
+      "sentiment": "Bullish, leading",
+      "read": "HYPE 71.32 (+11%), 07:00 high 72.13. @Tyler_Did_It (1.6k impr): ZEC and HYPE lead the rebound. @fbsferock: watching for a range breakout and pullback entry. Trigger: an hourly close above 71.1 on volume.",
+      "as_of": "2026-12-01 07:04 MST"
     },
     {
       "token": "ZEC (watch)",
       "sentiment": "Bullish, extended",
-      "read": "ZEC 857.4 (+11.3%). Extended, no chase. No fresh X read.",
+      "read": "ZEC 847.0 (+12.3%). Extended, no chase. No fresh X read.",
       "as_of": "2026-11-30 23:01 MST"
     }
   ],
   "market_read": [
-    "Dec 1: baseline $10,147.96, target $10,249.44; the day is +0.22%. Long-run curve (day 3) $10,303.01; the book is $132.30 below it.",
-    "BTC long P010 +$26: low-volume drift to 61.1k after the 61,495 high. Stop 60,750 and target 62,100 unchanged; partial at 61.6-61.7k.",
-    "US ISM/JOLTS around 08:00 MST. No new trades; HYPE is the watch trigger above 71.1."
+    "Dec 1: baseline $10,147.96, target $10,249.44; the day is -0.35%. Long-run curve (day 3) $10,303.01; the book is $190.26 below it.",
+    "P010 BTC long stopped at 60,689 (-$35.21) after the 06:00 breakdown below 60.9k. The book is flat.",
+    "Watching HYPE for an hourly close above 71.1 or a pullback that holds 70.5. No chasing while the day is behind."
   ]
 }

@@ -2,47 +2,9 @@
   "book": "Adam mock crypto paper-trading book (PAPER ONLY)",
   "base_currency": "USDT",
   "starting_equity": 10000.0,
-  "cash": 10144.6726,
+  "cash": 10112.7516,
   "created_at": "2026-11-28 02:22:36 MST",
-  "open_positions": [
-    {
-      "id": "P010",
-      "venue": "Hyperliquid perp",
-      "instrument": "BTC-PERP",
-      "coin": "BTC",
-      "side": "long",
-      "size": 0.119819,
-      "entry": 60925.05891093131,
-      "notional_usd": 7300.0,
-      "leverage": 5.0,
-      "margin_usd": 1460.0,
-      "est_liq_px": 49501.610365,
-      "stop": 60750.0,
-      "target": 62100.0,
-      "fees_paid": 3.285,
-      "funding_accrued": -0.3719,
-      "opened_at": "2026-12-01 02:01:43 MST",
-      "opened_ms": 1796115703976,
-      "last_check_ms": 1796130317613,
-      "mid_at_entry": 60894.5,
-      "funding_hourly_at_entry": 1.25e-05,
-      "risk_usd_at_stop": 34.82,
-      "risk_pct_equity": 0.34,
-      "thesis": "Hourly close above the 60.75k trigger (01:00 MST closed 60,873, vol 3.0k vs 985 prior) breaking the multi-day 60.2-60.75k range. Short-liquidation clusters at 62-66k (X heatmap posts). Stop 60,390 under the 00:00/01:00 hourly lows; target 62,100 under the 11-27 62.2k high; first hurdle 61.0-61.1k. Headwinds: 10-day ETF outflow streak, MSTR dropped from MSCI, US ISM today. B-grade, 0.75% risk.",
-      "conviction": "medium-low (B)",
-      "mark": 61145.5,
-      "unrealized_pnl_usd": 26.04,
-      "adjustments": [
-        {
-          "ts": "2026-12-01 04:05 MST",
-          "action": "stop tightened",
-          "from": 60390.0,
-          "to": 60750,
-          "reason": "03:00 hour closed 61,312 above the 61.0-61.3k hurdle; trail under the 02:00 hourly low 60,765"
-        }
-      ]
-    }
-  ],
+  "open_positions": [],
   "closed_trades": [
     {
       "id": "P003",
@@ -422,6 +384,48 @@
       "exit_reason": "TARGET hit (range since last check 59335.0-60516.0)",
       "exit_fee": 3.0137,
       "realized_pnl_usd": 90.97
+    },
+    {
+      "id": "P010",
+      "venue": "Hyperliquid perp",
+      "instrument": "BTC-PERP",
+      "coin": "BTC",
+      "side": "long",
+      "size": 0.119819,
+      "entry": 60925.05891093131,
+      "notional_usd": 7300.0,
+      "leverage": 5.0,
+      "margin_usd": 1460.0,
+      "est_liq_px": 49501.610365,
+      "stop": 60750.0,
+      "target": 62100.0,
+      "fees_paid": 3.285,
+      "funding_accrued": -0.3943,
+      "opened_at": "2026-12-01 02:01:43 MST",
+      "opened_ms": 1796115703976,
+      "last_check_ms": 1796133891395,
+      "mid_at_entry": 60894.5,
+      "funding_hourly_at_entry": 1.25e-05,
+      "risk_usd_at_stop": 34.82,
+      "risk_pct_equity": 0.34,
+      "thesis": "Hourly close above the 60.75k trigger (01:00 MST closed 60,873, vol 3.0k vs 985 prior) breaking the multi-day 60.2-60.75k range. Short-liquidation clusters at 62-66k (X heatmap posts). Stop 60,390 under the 00:00/01:00 hourly lows; target 62,100 under the 11-27 62.2k high; first hurdle 61.0-61.1k. Headwinds: 10-day ETF outflow streak, MSTR dropped from MSCI, US ISM today. B-grade, 0.75% risk.",
+      "conviction": "medium-low (B)",
+      "mark": 61145.5,
+      "unrealized_pnl_usd": 26.04,
+      "adjustments": [
+        {
+          "ts": "2026-12-01 04:05 MST",
+          "action": "stop tightened",
+          "from": 60390.0,
+          "to": 60750,
+          "reason": "03:00 hour closed 61,312 above the 61.0-61.3k hurdle; trail under the 02:00 hourly low 60,765"
+        }
+      ],
+      "exit": 60689.25,
+      "closed_at": "2026-12-01 07:04:51 MST",
+      "exit_reason": "STOP hit (range since last check 60329.0-61206.0)",
+      "exit_fee": 3.2723,
+      "realized_pnl_usd": -35.21
     }
   ],
   "equity_history": [
@@ -1089,6 +1093,13 @@
       "cash": 10144.67,
       "open_positions": 1,
       "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 07:04:51 MST",
+      "equity": 10112.75,
+      "cash": 10112.75,
+      "open_positions": 0,
+      "note": "P010 BTC STOP @ 60689.2 pnl $-35.21"
     }
   ],
   "risk_summary_at_open": {
