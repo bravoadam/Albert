@@ -2,9 +2,38 @@
   "book": "Adam mock crypto paper-trading book (PAPER ONLY)",
   "base_currency": "USDT",
   "starting_equity": 10000.0,
-  "cash": 10056.9919,
+  "cash": 10054.0219,
   "created_at": "2026-11-28 02:22:36 MST",
-  "open_positions": [],
+  "open_positions": [
+    {
+      "id": "P009",
+      "venue": "Hyperliquid perp",
+      "instrument": "BTC-PERP",
+      "coin": "BTC",
+      "side": "long",
+      "size": 0.110789,
+      "entry": 59572.692740440965,
+      "notional_usd": 6600.0,
+      "leverage": 5.0,
+      "margin_usd": 1320.0,
+      "est_liq_px": 48402.812852,
+      "stop": 59150.0,
+      "target": 60450.0,
+      "fees_paid": 2.97,
+      "funding_accrued": -0.0004,
+      "opened_at": "2026-11-30 16:59:13 MST",
+      "opened_ms": 1796083153382,
+      "last_check_ms": 1796083172928,
+      "mid_at_entry": 59569.5,
+      "funding_hourly_at_entry": 1.25e-05,
+      "risk_usd_at_stop": 52.77,
+      "risk_pct_equity": 0.52,
+      "thesis": "BTC range breakout: hourly close above 59.5k after a failed breakdown/bear trap at 57.8k; ETH/alts firming. Small size: mixed sentiment (Trump Media plans to sell unencumbered BTC, ETF outflows) and 59.9k resistance.",
+      "conviction": "low-medium",
+      "mark": 59575.5,
+      "unrealized_pnl_usd": 0.31
+    }
+  ],
   "closed_trades": [
     {
       "id": "P003",
@@ -905,6 +934,20 @@
       "equity": 10056.99,
       "cash": 10056.99,
       "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 16:59:00 MST",
+      "equity": 10056.99,
+      "cash": 10056.99,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 16:59:32 MST",
+      "equity": 10054.33,
+      "cash": 10054.02,
+      "open_positions": 1,
       "note": "mark"
     }
   ],
