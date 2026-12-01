@@ -1,29 +1,29 @@
 {
  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-01 15:00 MST",
+ "updated": "2026-12-01 16:00 MST",
  "sentiment": [
   {
-   "token": "ZEC (watch, closed P012)",
-   "sentiment": "Turning bearish on the tape",
-   "read": "ZEC 844.3, a lower low under the failed breakout (843.3). @trader1sz (11.5k impr): 'unless we get a clean reclaim of mid range, we remain bearish from swing POV'. @BenGiove: ~153K ZEC left the Sapling pool this week. Bull narrative persists (@WhaleNarrative '$8,000'). No re-entry.",
-   "as_of": "2026-12-01 15:00 MST"
-  },
-  {
    "token": "BTC (flat)",
-   "sentiment": "Low signal, mildly soft",
-   "read": "BTC 60,300, grinding lower (14:00 hour low 60,171). No high-reach crypto-specific posts; @Neome_com: Abu Dhabi exchange to list Grayscale BTC/ETH ETFs. 'Santa rally myth' posts (@AlphaWireHQ).",
-   "as_of": "2026-12-01 15:00 MST"
+   "sentiment": "Extreme fear, low signal",
+   "read": "BTC 59,927, briefly lost 60k (15:00 hour low 59,611), now bouncing. @CryptoPulsarAI: Fear & Greed 12 (extreme fear). @FizyXchange: Nov $6.2B ETF outflow. @TokenBot: long liquidations wiped 9% of futures OI in 30 days (via glassnode).",
+   "as_of": "2026-12-01 16:00 MST"
   },
   {
-   "token": "TRUMP (watch)",
-   "sentiment": "Hype, fading price",
-   "read": "Posts cite a +30-51% move and $6.49M short liquidations (@shubham_soni27, @BitcoinTitann), but HL TRUMP 0.837 is well off the >$1 high, funding -0.019%/h. @RepAlGreen questioned the OCC about the memecoin. No setup.",
-   "as_of": "2026-12-01 15:00 MST"
+   "token": "ZEC (watch)",
+   "sentiment": "Constructive fundamentals, weak tape",
+   "read": "ZEC 834.9 (15:00 hour low 822.2). Posts are ecosystem-focused: NU7.1 20-second blocks consensus (@gandreou007), mobile-wallet engineering (@will__mcevoy). No fresh catalyst. No re-entry.",
+   "as_of": "2026-12-01 16:00 MST"
+  },
+  {
+   "token": "ETH (watch)",
+   "sentiment": "Quiet",
+   "read": "ETH 1,666.3 (15:00 hour low 1,649). Only low-reach posts (Tom Lee accumulation talk, @TB21Crypto). No signal.",
+   "as_of": "2026-12-01 16:00 MST"
   }
  ],
  "market_read": [
   "Dec 1: baseline $10,147.96, target $10,249.44; the day is -2.05% (the -3% halt is at $9,843.52). Long-run curve $10,303.01; the book is $363.35 below it.",
-  "The book is flat. Majors are grinding lower from the morning highs (BTC 60.3k, ETH 1,679); alts are fading (ZEC, TRUMP, HYPE).",
-  "Still standing down for Dec 1: no A-grade setup. Fresh baseline at midnight."
+  "The book is flat. BTC poked under 60k (59,611) and is bouncing; sentiment is at extreme fear (F&G 12), so a breakdown short isn't A-grade here.",
+  "Standing down for Dec 1. Fresh baseline at midnight."
  ]
 }
