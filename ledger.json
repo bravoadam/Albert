@@ -20,18 +20,18 @@
       "stop": 852.0,
       "target": 930.0,
       "fees_paid": 1.44,
-      "funding_accrued": -0.0001,
+      "funding_accrued": -0.0364,
       "opened_at": "2026-12-01 12:04:56 MST",
       "opened_ms": 1796151896906,
-      "last_check_ms": 1796151904261,
+      "last_check_ms": 1796155220967,
       "mid_at_entry": 877.37,
       "funding_hourly_at_entry": 1.25e-05,
       "risk_usd_at_stop": 96.87,
       "risk_pct_equity": 0.96,
       "thesis": "Planned watch-list trigger fired: the 11:00 MST hour closed 867.9 above the 865.7 high on 32.1k volume (2x the 10:00 hour), breaking ZEC's multi-hour 832-866 range. Strongest relative strength on the board (+13.6% day, +19.5% week); X: @ApolloTradingHQ bull-flag breakout, 900 target. Stop 852 under the 11:00 breakout-hour low 853.4; target 930 (~2.1R); plan a partial into the 900 round number and a move to breakeven at +1R. Headwinds: extended day, macro risk-off (10Y above 5%, ETF outflows). B-grade, ~1% risk.",
       "conviction": "medium (B)",
-      "mark": 877.37,
-      "unrealized_pnl_usd": -1.5
+      "mark": 864.845,
+      "unrealized_pnl_usd": -47.2
     }
   ],
   "closed_trades": [
@@ -1215,6 +1215,13 @@
     {
       "ts": "2026-12-01 12:05:04 MST",
       "equity": 10036.73,
+      "cash": 10038.23,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 13:00:20 MST",
+      "equity": 9991.03,
       "cash": 10038.23,
       "open_positions": 1,
       "note": "mark"
