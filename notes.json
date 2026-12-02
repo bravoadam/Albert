@@ -1,29 +1,29 @@
 {
-  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-02 05:03 MST",
-  "sentiment": [
-    {
-      "token": "BTC (flat)",
-      "sentiment": "Mixed",
-      "read": "BTC 59,982; the 59.5k range low held (03:00 low 59,563, bounce to 60,095). @seth_fin (4.1k impr): bottomed at 58K, breakout/pullback playing out. @gmulun: 'repeating the same structure that led to $87K'. ETF outflows unchanged.",
-      "as_of": "2026-12-02 05:03 MST"
-    },
-    {
-      "token": "ZEC (watch)",
-      "sentiment": "Neutral",
-      "read": "ZEC 808.1, back above 800. @investingLive_ (3.9k impr): 'Zcash remains rangebound amid lack of fresh catalysts'.",
-      "as_of": "2026-12-02 05:03 MST"
-    },
-    {
-      "token": "NEAR (watch)",
-      "sentiment": "Bearish",
-      "read": "NEAR 3.128 (-4.4%); OI $100M to $121M in an hour. @LanaValentis (390 impr): pulled back to the broken neckline of a daily head-and-shoulders.",
-      "as_of": "2026-12-02 05:03 MST"
-    }
-  ],
-  "market_read": [
-    "Dec 2: baseline $9,939.66, target $10,039.06; the day is -0.90% (the -3% halt is at $9,641.47). Long-run curve (day 4) $10,406.04; the book is $555.84 below it.",
-    "The book is flat. BTC defended 59.5k and is back at 60k, mid-range with no edge. Triggers: a held reclaim above 60.3k (long) or a 1h close below 59.5k (short).",
-    "Alts are still weaker than BTC; NEAR OI is building fast near its daily neckline."
-  ]
+ "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
+ "updated": "2026-12-02 06:07 MST",
+ "sentiment": [
+  {
+   "token": "BTC (flat)",
+   "sentiment": "Bearish lean",
+   "read": "BTC 59,818 (-2.0% 24h); the 05:00 hour was flat 59,931-60,153. @freeearningidea (872 impr): short-liquidation clusters stacked at $60.5k-62k above price. @ANCrypto_ (194 impr): CoinDesk says spot BTC ETFs have had 10 straight days of net outflows.",
+   "as_of": "2026-12-02 06:07 MST"
+  },
+  {
+   "token": "ZEC (watch)",
+   "sentiment": "Mixed/bearish",
+   "read": "ZEC 802.5 (-6.1% 24h). @DouglasTuman (335 impr) cites a Monero delisting and asks for a Zcash dev response. @uncnooman (143 impr) quotes Justin Drake: Zcash is 'in one of the most vulnerable positions' to an AI attacker. Low engagement.",
+   "as_of": "2026-12-02 06:07 MST"
+  },
+  {
+   "token": "NEAR (watch)",
+   "sentiment": "Bearish",
+   "read": "NEAR 3.107 (-5.0% 24h), OI $121M. @LanaValentis (1.4k impr): NEAR is retesting the broken daily head-and-shoulders neckline.",
+   "as_of": "2026-12-02 06:07 MST"
+  }
+ ],
+ "market_read": [
+  "Dec 2: baseline $9,939.66, target $10,039.06; the day is -0.90% (the -3% halt is at $9,641.47). Long-run curve (day 4) $10,406.04; the book is $555.84 below it.",
+  "The book is flat. BTC is at 59.8k, mid-range, and the 06:00 hour is quiet. Triggers are unchanged: a held reclaim above 60.3k (long) or a 1h close below 59.5k (short).",
+  "Alts are still weaker than BTC (ZEC -6.1%, NEAR -5.0%, HYPE -4.9%); ETF outflows continue."
+ ]
 }
