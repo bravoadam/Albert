@@ -1,23 +1,23 @@
 {
  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-02 11:00 MST",
+ "updated": "2026-12-02 12:08 MST",
  "sentiment": [
   {
    "token": "ZEC (short P014)",
    "sentiment": "Mixed, leaning bearish",
-   "read": "ZEC 785.3 (-8.0% 24h on HL). Lower highs 798.5 -> 792.0 since 09:00. @richardseiler (6.9k impr): ZEC +139% in a year vs BTC -31%, 'quantum scare is being priced through privacy coins first' (bullish long-term). @0xSweep (5.6k impr): holding yearly uptrend, 'Lost this, and Zcash is cooked'. @RogueInfra: 'Zcash tests the floor' near the day low. Supports the short tactically; stop trailed to 799.",
-   "as_of": "2026-12-02 11:00 MST"
+   "read": "ZEC 787.6 (-9.3% 24h on HL); 11:00 hour made a new low 776.4, lower highs 798.5 -> 792.0 -> 789.0. @0xSweep (6.1k impr): 'Lost this, and Zcash is cooked for some time'. @gandreou007: +140% in a year, privacy narrative (long-term bullish). @nearstatsorg: whale swap $498.7K ZEC -> 8.3 BTC. Supports the short tactically; stop trailed to 793.",
+   "as_of": "2026-12-02 12:08 MST"
   },
   {
    "token": "BTC (flat)",
-   "sentiment": "Bearish / cautious",
-   "read": "BTC 59,507, pinned under 60k with the 59.2k floor intact. @cryptogems555 (27k impr): still ~$60K after 10 straight sessions of ETF selling. @virtualbacon (6.6k impr): ETF/CME basis trade unwinding, so funds are selling both legs. @priitzzy: expects a sweep of the daily low first.",
-   "as_of": "2026-12-02 11:00 MST"
+   "sentiment": "Bearish",
+   "read": "BTC 59,492, pinned under 60k above the 59.2k floor. @AlexMasonCrypto (29k impr): derivatives/paper supply blamed for the crash. @virtualbacon (8.5k impr): ETF/CME basis unwind, funds selling both legs. @thecryptobasic: critical support $54K-$59K. @drei4u: BTC won't rally with Nasdaq on big ETF outflow days.",
+   "as_of": "2026-12-02 12:08 MST"
   }
  ],
  "market_read": [
-  "Dec 2: baseline $9,939.66, target $10,039.06; equity $9,866.77, the day is -0.73% (the -3% halt is at $9,641.47). Long-run curve (day 4) $10,406.04; the book is $539.27 below it.",
-  "P014 ZEC short: entry 789.21, mark 785.61, uPnL +$18.37. Stop trailed 803 -> 799 (above the 798.5 lower high); target 755.",
-  "BTC 59.5k: basis-trade unwind and ETF selling keep it heavy, but the 59.2k floor holds; no trigger. TRUMP -15%, NEAR -5%, HYPE -3.7% on the day; no clean setup with 2:1 at a valid level."
+  "Dec 2: baseline $9,939.66, target $10,039.06; equity $9,856.78, the day is -0.83% (the -3% halt is at $9,641.47). Long-run curve (day 4) $10,406.04; the book is $549.26 below it.",
+  "P014 ZEC short: entry 789.21, mark 787.59, uPnL +$8.39. Stop trailed 799 -> 793 (above the 789.0 lower high); target 755.",
+  "BTC 59.5k: ETF selling and basis unwind keep it heavy, 59.2k floor still holds; no trigger. ZEC -9%, NEAR -6%, TRUMP -11% on the day; no 2:1 setup at a valid level."
  ]
 }
