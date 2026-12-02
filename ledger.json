@@ -20,18 +20,18 @@
       "stop": 803.0,
       "target": 755.0,
       "fees_paid": 1.8,
-      "funding_accrued": 0.0003,
+      "funding_accrued": 0.0444,
       "opened_at": "2026-12-02 09:07:06 MST",
       "opened_ms": 1796227626169,
-      "last_check_ms": 1796227648919,
+      "last_check_ms": 1796230818725,
       "mid_at_entry": 789.26,
       "funding_hourly_at_entry": 1.25e-05,
       "risk_usd_at_stop": 73.49,
       "risk_pct_equity": 0.75,
       "thesis": "Range breakdown: ZEC lost the 795-812 range (08:00 hour low 781 on 20M, now ~789) while BTC is weak with ETF outflows; alts are underperforming. Stop 803 above the reclaimed-800 level; target 755. Mixed news flow (Gemini shielded deposits), so medium-low conviction, 0.75% risk.",
       "conviction": "medium-low",
-      "mark": 790.685,
-      "unrealized_pnl_usd": -7.47
+      "mark": 790.405,
+      "unrealized_pnl_usd": -6.01
     }
   ],
   "closed_trades": [
@@ -1449,6 +1449,13 @@
     {
       "ts": "2026-12-02 09:07:28 MST",
       "equity": 9840.93,
+      "cash": 9848.4,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-02 10:00:18 MST",
+      "equity": 9842.39,
       "cash": 9848.4,
       "open_positions": 1,
       "note": "mark"

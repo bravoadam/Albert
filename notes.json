@@ -1,35 +1,29 @@
 {
  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-02 09:07 MST",
+ "updated": "2026-12-02 10:00 MST",
  "sentiment": [
   {
    "token": "ZEC (short P014)",
-   "sentiment": "Mixed",
-   "read": "ZEC 789 (-6.8% 24h); it broke the 795-812 range (08:00 low 781 on $20M). Bullish news: @popmemecoin says Gemini enabled shielded ZEC deposits, and @PorterNovaX (383 impr) points to ETF/treasury interest. Bearish calls: @AltwolfCrypto (338 impr) eyes '$660 for buying'. News partly contradicts the short, so it's sized small.",
-   "as_of": "2026-12-02 09:07 MST"
+   "sentiment": "Mixed, leaning bearish",
+   "read": "ZEC 790.4. The 09:00 hour rejected at 798.5, under 800. @0xSweep (4.6k impr): ZEC is 'still holding above its yearly uptrend... Lost this, and Zcash is cooked'. @Ceazor7 / @degenrsc: Justin Drake 'dunks on ZEC'. The thesis is intact, invalidation is 803.",
+   "as_of": "2026-12-02 10:00 MST"
   },
   {
    "token": "BTC (flat)",
-   "sentiment": "Bearish/cautious",
-   "read": "BTC 59,612 (-2.1% 24h); the 59.2k low held twice (59,218 / 59,207). @MindPillarTrade (1.0k impr): 'bounced from $59.2K, but liquidations remain nearby around $59K'. @cryptogems555 (3.8k impr): BTC is holding around $60K after 10 straight sessions of ETF selling.",
-   "as_of": "2026-12-02 09:07 MST"
+   "sentiment": "Bearish",
+   "read": "BTC 59,741. The 09:00 hour spiked to 60,196 and faded. @cryptodylnews (446 impr): 'BTC breaks below $60K as billions pour out of ETFs'. @pepetoshi (506 impr): stocks V-bounced (SMH +17%, QQQ +11%) while BTC sits near $60k. @USACryptoGroup: extreme fear for a 19th straight day.",
+   "as_of": "2026-12-02 10:00 MST"
   },
   {
    "token": "NEAR (watch)",
    "sentiment": "Mixed",
-   "read": "NEAR 3.107 (-4.2% 24h). @gandreou007 (456 impr): NEAR is one of the few L1s up this year (+105% in 12 months).",
-   "as_of": "2026-12-02 09:07 MST"
-  },
-  {
-   "token": "TRUMP (watch)",
-   "sentiment": "Bearish",
-   "read": "TRUMP 0.7829. The -24% 24h figure is mostly the Dec 1 pump rolling off, not a fresh dump; @InnovativeRichy (742 impr) 'that was the top' posts dominate. OI is only $14M.",
-   "as_of": "2026-12-02 09:07 MST"
+   "read": "NEAR 3.116. @scottmelker (6.5k impr): NEAR announced a Private Money Summit in NYC on Apr 5, 2027. @Evode_art30: price is at a weekly level under a long-term descending trendline.",
+   "as_of": "2026-12-02 10:00 MST"
   }
  ],
  "market_read": [
-  "Dec 2: baseline $9,939.66, target $10,039.06; the day is -0.90% (the -3% halt is at $9,641.47). Long-run curve (day 4) $10,406.04; the book is $555.84 below it.",
-  "Opened P014: ZEC short at 789.21, $4,000 notional, 3x, stop 803, target 755. That's 0.75% equity risk ($73) and 2.5R to target.",
-  "BTC double-bottomed at 59.2k (it was tested twice) but hasn't closed below 59.5k. Triggers are unchanged: a 1h close below 59.2k (short) or a reclaim above 60.3k (long)."
+  "Dec 2: baseline $9,939.66, target $10,039.06; the day is -0.98% (the -3% halt is at $9,641.47). Long-run curve (day 4) $10,406.04; the book is $563.65 below it.",
+  "P014 ZEC short: entry 789.21, mark 790.41, uPnL -$6.01, stop 803, target 755. The 800 retest was rejected at 798.5.",
+  "BTC is still capped at 60.2k with a 59.2k floor; no trigger. Stocks are bouncing hard while crypto lags (19 days of extreme fear)."
  ]
 }
