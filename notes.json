@@ -1,29 +1,29 @@
 {
  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-01 16:00 MST",
+ "updated": "2026-12-01 17:00 MST",
  "sentiment": [
   {
    "token": "BTC (flat)",
-   "sentiment": "Extreme fear, low signal",
-   "read": "BTC 59,927, briefly lost 60k (15:00 hour low 59,611), now bouncing. @CryptoPulsarAI: Fear & Greed 12 (extreme fear). @FizyXchange: Nov $6.2B ETF outflow. @TokenBot: long liquidations wiped 9% of futures OI in 30 days (via glassnode).",
-   "as_of": "2026-12-01 16:00 MST"
+   "sentiment": "Bearish flows, low reach",
+   "read": "BTC 59,701; the 16:00 hour ran 59,839-59,948-59,514-59,670, holding below 60k. @drei4u: 'All the Bitcoin ETF dumps recently... make the price decline afterwards.' @SimonsWealth: the bounce was short covering ($245M shorts liquidated), with $3.86B of spot ETF outflows over nine straight days. @AlphaWireHQ (480 impr): 'Santa rally' myth thread.",
+   "as_of": "2026-12-01 17:00 MST"
   },
   {
-   "token": "ZEC (watch)",
-   "sentiment": "Constructive fundamentals, weak tape",
-   "read": "ZEC 834.9 (15:00 hour low 822.2). Posts are ecosystem-focused: NU7.1 20-second blocks consensus (@gandreou007), mobile-wallet engineering (@will__mcevoy). No fresh catalyst. No re-entry.",
-   "as_of": "2026-12-01 16:00 MST"
+   "token": "WLFI (watch)",
+   "sentiment": "Relief bounce on debt repayment",
+   "read": "WLFI 0.01411 on HL (+10% 24h) but fading every hour since 13:00 (0.01473 high). Posts: World Liberty repaid its WLFI-backed Dolomite debt and withdrew the collateral (@Mayhem247Ai, @CryptoNikos79); weekend drop of more than 60% (@Oct7NeverForget). No setup.",
+   "as_of": "2026-12-01 17:00 MST"
   },
   {
-   "token": "ETH (watch)",
-   "sentiment": "Quiet",
-   "read": "ETH 1,666.3 (15:00 hour low 1,649). Only low-reach posts (Tom Lee accumulation talk, @TB21Crypto). No signal.",
-   "as_of": "2026-12-01 16:00 MST"
+   "token": "TRUMP (watch)",
+   "sentiment": "Hype vs a fading price",
+   "read": "TRUMP 0.815 (+9% 24h, funding -0.030%/h). @RealAllinCrypto (570 impr): 'surges over 40% in 24 hours'; @LyzZCRYPTO: bounce off a record low driven by short liquidations. Price keeps bleeding from the spike. No setup.",
+   "as_of": "2026-12-01 17:00 MST"
   }
  ],
  "market_read": [
   "Dec 1: baseline $10,147.96, target $10,249.44; the day is -2.05% (the -3% halt is at $9,843.52). Long-run curve $10,303.01; the book is $363.35 below it.",
-  "The book is flat. BTC poked under 60k (59,611) and is bouncing; sentiment is at extreme fear (F&G 12), so a breakdown short isn't A-grade here.",
+  "The book is flat. BTC is drifting under 60k (59,701) on continuing ETF-outflow chatter, with funding near zero. Alts are flat; WLFI and TRUMP squeezes are fading.",
   "Standing down for Dec 1. Fresh baseline at midnight."
  ]
 }
