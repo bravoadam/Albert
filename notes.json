@@ -1,23 +1,23 @@
 {
  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-02 14:06 MST",
+ "updated": "2026-12-02 15:06 MST",
  "sentiment": [
   {
-   "token": "BTC (flat, watch range edges)",
+   "token": "BTC (flat, watch 59.2k)",
    "sentiment": "Bearish",
-   "read": "RANGE/CHOP 59.2k-60.2k (mid 59.7k), 4h highs stepping down. BTC 59,489. @Kev_Capital_TA (2.4k impr): 10 straight days of ETF outflows, holdings lowest since May 2025. @freeearningidea: short-liq clusters at 60.5-62k, thinner bands near 58.5k. @scottmelker frames loan safety around a 50% crash.",
-   "as_of": "2026-12-02 14:06 MST"
+   "read": "RANGE/CHOP with bearish lean: 14:00 swept to 58,953 and closed 59,146 under the 59.2k range low; now 59,318, back inside. @QmoCrypto (2.9k impr): stocks +$500B while BTC falls, 'it's a trap'. @Kev_Capital_TA (2.8k impr): 10 straight days of ETF outflows. @tradingdiff: ~$1.2B of leverage left BTC since yesterday with few liquidations.",
+   "as_of": "2026-12-02 15:06 MST"
   },
   {
-   "token": "ZEC (watch)",
+   "token": "ETH (watch)",
    "sentiment": "Mixed",
-   "read": "ZEC 792.7 (-6.8% 24h), chop at 782-796. @lil_disruptor: Justin Drake says Zcash could be a first target if AI breaks cryptography. @gandreou007 (744 impr): privacy-narrative leader. @nearstatsorg: $499K ZEC->BTC whale swap.",
-   "as_of": "2026-12-02 14:06 MST"
+   "read": "RANGE/CHOP 1,655-1,698, swept 1,647.7 and reclaimed; 1,661.8. @MarzellCrypto (1.0k impr): ETH longs getting crowded. @Cryptoceek: whales accumulated ~$35M ETH near 1,666.",
+   "as_of": "2026-12-02 15:06 MST"
   }
  ],
  "market_read": [
-  "Regime 14:06 MST: BTC RANGE/CHOP 59.2k-60.2k with a mild 4h down-lean; ETH range 1,655-1,698; volume thin. Only fade edges on rejection candles; no first-poke breakouts.",
+  "Regime 15:06 MST: BTC RANGE/CHOP with a bearish lean; the 14:00 poke below 59.2k (low 58,953) is unconfirmed and being reclaimed. Range 59.2k-60.2k, mid 59.7k. ETH range 1,655-1,698. ZEC trending down intraday.",
   "Dec 2: baseline $9,939.66, target $10,039.06; equity $9,823.56, the day is -1.17% (-3% halt at $9,641.47). Long-run curve (day 4) $10,406.04; the book is $582.48 below it.",
-  "Flat. Two losers today, so only A-grade setups at 0.5% risk; none present."
+  "Flat. Two losers today, so only A-grade at 0.5% risk. Watch a 59.2k retest-and-hold long fade, or a confirmed second close below 59.2k for a short."
  ]
 }
