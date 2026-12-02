@@ -1,29 +1,29 @@
 {
  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-01 18:00 MST",
+ "updated": "2026-12-01 19:00 MST",
  "sentiment": [
   {
    "token": "BTC (flat)",
-   "sentiment": "Range-bound, strained flows",
-   "read": "BTC 59,801; the 17:00 hour ran 59,670-59,862-59,549-59,837, holding a 59.5-60k range. @tradingdiff (518 impr): BTC 'heads back toward the middle of the range'. @CryptoHamsterIO: the rebound met a market 'still strained by ETF outflows'. Funding is flat.",
-   "as_of": "2026-12-01 18:00 MST"
+   "sentiment": "Range-bound, low signal",
+   "read": "BTC 59,666; the 18:00 hour ran 59,838-59,850-59,596-59,663 on lighter volume, inside the 59.5-60k range. @tradingdiff (690 impr): BTC 'heads back toward the middle of the range'. @CryptoHamsterIO: the rebound is 'still strained by ETF outflows'.",
+   "as_of": "2026-12-01 19:00 MST"
   },
   {
    "token": "WLFI (watch)",
-   "sentiment": "Bullish news, thin tape",
-   "read": "WLFI 0.01496 (+14.7% 24h, funding -0.022%/h). @Dolomite_io (985 impr) confirms World Liberty fully repaid its WLFI-backed loan and withdrew all WLFI; the market is now reduce-only. Still below the 0.0153 range high, on ~$0.1M of hourly HL volume, so no entry.",
-   "as_of": "2026-12-01 18:00 MST"
+   "sentiment": "Bullish news, failed breakout",
+   "read": "WLFI 0.01487 (+7.7% 24h, funding -0.027%/h). The 18:00 hour tagged 0.01523 and was rejected below the 0.0153 range high. @Dolomite_io (3.3k impr) confirms the loan repayment and WLFI withdrawal; @signalshotai notes the exit 'leaves thin liquidity behind'. No entry.",
+   "as_of": "2026-12-01 19:00 MST"
   },
   {
-   "token": "TRUMP (watch)",
-   "sentiment": "Hype vs a fading price",
-   "read": "TRUMP 0.840 (+12.9% 24h, funding -0.042%/h, shorts crowded). @RealAllinCrypto (1.6k impr): 'surges over 40% in 24 hours'. HL is well below the 0.95 high and making lower highs. No setup.",
-   "as_of": "2026-12-01 18:00 MST"
+   "token": "ZEC (watch)",
+   "sentiment": "Bullish posts, weak tape",
+   "read": "ZEC 805.9 (-2.4% 24h), the weakest major and still bleeding. Posts are bullish or fundamental (@_imagyn 622 impr on market cap; @gandreou007: the Zinder indexer makes wallet restores 8x faster). Price contradicts the posts. No trade on a stand-down day.",
+   "as_of": "2026-12-01 19:00 MST"
   }
  ],
  "market_read": [
   "Dec 1: baseline $10,147.96, target $10,249.44; the day is -2.05% (the -3% halt is at $9,843.52). Long-run curve $10,303.01; the book is $363.35 below it.",
-  "The book is flat. BTC is ranging at 59.5-60k with flat funding. WLFI and TRUMP have bullish news and negative funding but thin or fading tape.",
+  "The book is flat. BTC is ranging at 59.5-60k on fading volume. The WLFI breakout attempt failed at 0.0152, and ZEC keeps bleeding to 806.",
   "Standing down for Dec 1. Fresh baseline at midnight."
  ]
 }
