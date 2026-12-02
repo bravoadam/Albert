@@ -2,9 +2,38 @@
   "book": "Adam mock crypto paper-trading book (PAPER ONLY)",
   "base_currency": "USDT",
   "starting_equity": 10000.0,
-  "cash": 9850.1957,
+  "cash": 9848.3957,
   "created_at": "2026-11-28 02:22:36 MST",
-  "open_positions": [],
+  "open_positions": [
+    {
+      "id": "P014",
+      "venue": "Hyperliquid perp",
+      "instrument": "ZEC-PERP",
+      "coin": "ZEC",
+      "side": "short",
+      "size": 5.068353,
+      "entry": 789.2110522048177,
+      "notional_usd": 4000.0,
+      "leverage": 3.0,
+      "margin_usd": 1333.33,
+      "est_liq_px": 1012.82085,
+      "stop": 803.0,
+      "target": 755.0,
+      "fees_paid": 1.8,
+      "funding_accrued": 0.0003,
+      "opened_at": "2026-12-02 09:07:06 MST",
+      "opened_ms": 1796227626169,
+      "last_check_ms": 1796227648919,
+      "mid_at_entry": 789.26,
+      "funding_hourly_at_entry": 1.25e-05,
+      "risk_usd_at_stop": 73.49,
+      "risk_pct_equity": 0.75,
+      "thesis": "Range breakdown: ZEC lost the 795-812 range (08:00 hour low 781 on 20M, now ~789) while BTC is weak with ETF outflows; alts are underperforming. Stop 803 above the reclaimed-800 level; target 755. Mixed news flow (Gemini shielded deposits), so medium-low conviction, 0.75% risk.",
+      "conviction": "medium-low",
+      "mark": 790.685,
+      "unrealized_pnl_usd": -7.47
+    }
+  ],
   "closed_trades": [
     {
       "id": "P003",
@@ -1401,6 +1430,27 @@
       "equity": 9850.2,
       "cash": 9850.2,
       "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-02 09:06:36 MST",
+      "equity": 9850.2,
+      "cash": 9850.2,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-02 09:06:57 MST",
+      "equity": 9850.2,
+      "cash": 9850.2,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-02 09:07:28 MST",
+      "equity": 9840.93,
+      "cash": 9848.4,
+      "open_positions": 1,
       "note": "mark"
     }
   ],
