@@ -1,29 +1,29 @@
 {
  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-01 21:00 MST",
+ "updated": "2026-12-01 22:00 MST",
  "sentiment": [
   {
    "token": "BTC (flat)",
-   "sentiment": "Stabilizing, whales leaning long",
-   "read": "BTC 59,831; the 20:00 hour ran 59,770-59,956-59,510-59,845, still in the 59.5-60.1k range. @BitKanOfficial: ~70% of whale futures accounts are long while retail pulls back. @MoontokOfficial (3.5k impr): a record $6.2B of US spot ETF outflows in November.",
-   "as_of": "2026-12-01 21:00 MST"
-  },
-  {
-   "token": "WLFI (watch)",
-   "sentiment": "Mixed, fading",
-   "read": "WLFI 0.01471, below 0.0153 after two rejections; the 20:00 hour high was 0.01501. @SMOKLM: World Liberty sold ~17.8K ETH ($29M) and ~18.4K SOL over 5 days to pay off the debt (per Lookonchain). No entry.",
-   "as_of": "2026-12-01 21:00 MST"
+   "sentiment": "Leaning constructive",
+   "read": "BTC 60,169, back above 60k (21:00 hour high 60,281). @freeearningidea (610 impr): short-liquidation clusters at ~$62-66k on the 2-week heatmap, thinner below $58k. @NgocMy18x: CryptoQuant shows 1k-10k BTC wallets added a net 121,117 BTC since Sep 30.",
+   "as_of": "2026-12-01 22:00 MST"
   },
   {
    "token": "ZEC (watch)",
-   "sentiment": "Bullish posts vs a breakdown",
-   "read": "ZEC 798.3 (-6.1% on HL 24h). It lost 800 in the 20:00 hour (low 789.0) on its highest volume of the evening. @gandreou007 (454 impr): '+140% in a year', now #11. Price contradicts the posts. No trade on a stand-down day.",
-   "as_of": "2026-12-01 21:00 MST"
+   "sentiment": "Bullish posts, reclaimed 800",
+   "read": "ZEC 807.4 (-4.4% on HL 24h); the 21:00 hour reclaimed 800 (high 809.2), voiding the breakdown short. @gandreou007 (573 impr): '+140% in a year'. @lexxondex (440 impr): miners vs coinholders split on 20-second blocks.",
+   "as_of": "2026-12-01 22:00 MST"
+  },
+  {
+   "token": "WLFI (watch)",
+   "sentiment": "Mixed to bearish",
+   "read": "WLFI 0.01418, well below 0.0153. @BSCNWire (574 impr): Dolomite debt paid off, team says no WLFI sold, a USD1 loan still outstanding. @guangJ3: Bloomberg puts ~$650M of Trump family paper losses on the WLFI crash. No entry.",
+   "as_of": "2026-12-01 22:00 MST"
   }
  ],
  "market_read": [
   "Dec 1: baseline $10,147.96, target $10,249.44; the day is -2.05% (the -3% halt is at $9,843.52). Long-run curve $10,303.01; the book is $363.35 below it.",
-  "The book is flat. BTC is holding its range while alts bleed (NEAR -6.6%, ZEC -6.1%, HYPE -3.9% on HL 24h). ZEC lost 800.",
+  "The book is flat. BTC reclaimed 60k on light volume; alts are still red on 24h (NEAR -4.7%, ZEC -4.4%, HYPE -3.0%). ZEC is back above 800.",
   "Standing down for Dec 1. Fresh baseline at midnight."
  ]
 }
