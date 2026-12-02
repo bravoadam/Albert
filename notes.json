@@ -1,23 +1,17 @@
 {
  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-02 15:06 MST",
+ "updated": "2026-12-02 16:00 MST",
  "sentiment": [
   {
    "token": "BTC (flat, watch 59.2k)",
-   "sentiment": "Bearish",
-   "read": "RANGE/CHOP with bearish lean: 14:00 swept to 58,953 and closed 59,146 under the 59.2k range low; now 59,318, back inside. @QmoCrypto (2.9k impr): stocks +$500B while BTC falls, 'it's a trap'. @Kev_Capital_TA (2.8k impr): 10 straight days of ETF outflows. @tradingdiff: ~$1.2B of leverage left BTC since yesterday with few liquidations.",
-   "as_of": "2026-12-02 15:06 MST"
-  },
-  {
-   "token": "ETH (watch)",
-   "sentiment": "Mixed",
-   "read": "RANGE/CHOP 1,655-1,698, swept 1,647.7 and reclaimed; 1,661.8. @MarzellCrypto (1.0k impr): ETH longs getting crowded. @Cryptoceek: whales accumulated ~$35M ETH near 1,666.",
-   "as_of": "2026-12-02 15:06 MST"
+   "sentiment": "Mixed-bearish",
+   "read": "Second hourly close under 59.2k (59,182) but on lower volume and falling OI; now 59,102, above today's 58,953 low. @QmoCrypto (6.1k impr): 'it's a trap', stocks up while BTC falls. @breakoutprop (3.5k impr): bear bottoms land in the OTE fib zone, $39K-$58K. @CanarinhoFNC: 58k-65k support has held repeated breakdowns.",
+   "as_of": "2026-12-02 16:00 MST"
   }
  ],
  "market_read": [
-  "Regime 15:06 MST: BTC RANGE/CHOP with a bearish lean; the 14:00 poke below 59.2k (low 58,953) is unconfirmed and being reclaimed. Range 59.2k-60.2k, mid 59.7k. ETH range 1,655-1,698. ZEC trending down intraday.",
+  "Regime 16:00 MST: BTC RANGE/CHOP turning down. Two hourly closes just under 59.2k, but volume and OI are contracting, so the breakdown is unconfirmed. Levels: 58,953 / 59.2k / 59.42k. ETH 1,654 at its range low.",
   "Dec 2: baseline $9,939.66, target $10,039.06; equity $9,823.56, the day is -1.17% (-3% halt at $9,641.47). Long-run curve (day 4) $10,406.04; the book is $582.48 below it.",
-  "Flat. Two losers today, so only A-grade at 0.5% risk. Watch a 59.2k retest-and-hold long fade, or a confirmed second close below 59.2k for a short."
+  "Flat. Two losers today, so only A-grade at 0.5% risk. Watch a rejected 59.2-59.4k retest short, or a 58.9k sweep-and-reclaim long."
  ]
 }
