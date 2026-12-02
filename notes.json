@@ -1,29 +1,35 @@
 {
  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-02 07:03 MST",
+ "updated": "2026-12-02 07:59 MST",
  "sentiment": [
   {
    "token": "BTC (flat)",
-   "sentiment": "Bearish/fearful",
-   "read": "BTC 59,778 (-1.4% 24h); the 06:00 hour faded to 59,759. @JamesDula82 (652 impr): Fear & Greed is at 12 after eight straight weekly losses. @DailyWeb3Maven: the spot ETF outflow streak has reached 10 days as the rebound fades.",
-   "as_of": "2026-12-02 07:03 MST"
+   "sentiment": "Bearish",
+   "read": "BTC 59,608 (-2.4% 24h). The US-open hour swept to 59,218 on $246M and recovered to ~59,590. @gofallingknife (463 impr): 'crypto is in real danger here in the next few months'. @WhaleViewChart (259 impr): CoinShares sees a $60k-90k range through 2027 until inflation cools.",
+   "as_of": "2026-12-02 07:59 MST"
   },
   {
    "token": "ZEC (watch)",
-   "sentiment": "Quiet",
-   "read": "ZEC 805.4 (-4.7% 24h), rangebound 802-809 on about $3M/h. No notable posts this hour; top post had only 117 impressions.",
-   "as_of": "2026-12-02 07:03 MST"
+   "sentiment": "Fearful",
+   "read": "ZEC 800.3 (-6.1% 24h); the 07:00 hour dipped to 795.6 on $19M. @zcashfear: Zcash Fear & Greed is 39 (Fear), down 2. @RogueInfra: trading near the daily low.",
+   "as_of": "2026-12-02 07:59 MST"
   },
   {
    "token": "NEAR (watch)",
-   "sentiment": "Quiet/bearish structure",
-   "read": "NEAR 3.105 (-3.9% 24h), OI flat at $121M. No NEAR-specific news this hour; it's still at the daily H&S neckline retest flagged earlier.",
-   "as_of": "2026-12-02 07:03 MST"
+   "sentiment": "No signal",
+   "read": "NEAR 3.125 (-3.8% 24h); it held up through the BTC sweep. The search returned no NEAR-specific posts this hour.",
+   "as_of": "2026-12-02 07:59 MST"
+  },
+  {
+   "token": "TRUMP (watch)",
+   "sentiment": "Fading pump",
+   "read": "TRUMP 0.7957 (-8.5% 24h). @Lcxxx_Lee: the coin jumped ~51% on Dec 1 to $1.04 after being down 99%. It's fading now; HL OI is only $14M with negative funding.",
+   "as_of": "2026-12-02 07:59 MST"
   }
  ],
  "market_read": [
   "Dec 2: baseline $9,939.66, target $10,039.06; the day is -0.90% (the -3% halt is at $9,641.47). Long-run curve (day 4) $10,406.04; the book is $555.84 below it.",
-  "The book is flat. BTC is at 59.8k, mid-range, with US cash open at 07:30 MST ahead. Triggers are unchanged: a held reclaim above 60.3k (long) or a 1h close below 59.5k (short).",
-  "Extreme fear (F&G 12) and a 10-day ETF outflow streak; alts are still weaker than BTC."
+  "The book is flat. The US open swept BTC below 59.5k to 59,218 on heavy volume ($246M), but the hour is closing back near 59.6k, so there's no confirmed breakdown. Short trigger: a 1h close below 59.5k; long trigger: a held reclaim above 60.3k.",
+  "Alts are still weaker; TRUMP is fading its Dec 1 +51% pump."
  ]
 }
