@@ -1,1339 +1,1382 @@
 {
- "book": "Adam mock crypto paper-trading book (PAPER ONLY)",
- "base_currency": "USDT",
- "starting_equity": 10000.0,
- "cash": 9939.6603,
- "created_at": "2026-11-28 02:22:36 MST",
- "open_positions": [],
- "closed_trades": [
-  {
-   "id": "P003",
-   "venue": "Hyperliquid perp",
-   "instrument": "WLFI-PERP",
-   "coin": "WLFI",
-   "side": "short",
-   "size": 4995.3632147199,
-   "entry": 0.021351,
-   "notional_usd": 320.0,
-   "leverage": 2.0,
-   "margin_usd": 160.0,
-   "est_liq_px": 0.029891,
-   "stop": 0.0262,
-   "target": 0.015,
-   "fees_paid": 0.144,
-   "funding_accrued": -0.1983,
-   "opened_at": "2026-11-28 02:23:00 MST",
-   "opened_ms": 1795857780927,
-   "last_check_ms": 1795889122471,
-   "mid_at_entry": 0.021357,
-   "funding_hourly_at_entry": 0.0001275904,
-   "risk_usd_at_stop": 72.96,
-   "risk_pct_equity": 0.73,
-   "thesis": "Broken token: -50% on treasury ETH fire-sale + Dolomite deleveraging, USD1 depeg to 0.94 on Binance, Dolomite USD1 market ~100% utilized; longs paying ~0.3%/day funding to shorts. Small size because post-crash bounces are violent; stop above post-crash consolidation, target toward ~0.015 (near day low / Dolomite liq zone ~0.0118).",
-   "conviction": "low-medium (lottery-sized)",
-   "mark": 0.016062,
-   "unrealized_pnl_usd": 79.07,
-   "exit": 0.016136,
-   "closed_at": "2026-11-28 11:06:00 MST",
-   "exit_reason": "Partial 1/3: +1R reached (0.0161 vs 0.0165 trigger), 0.0150 target near, funding -0.033%/h now adverse to shorts; lock profit",
-   "exit_fee": 0.0363,
-   "realized_pnl_usd": 25.9
-  },
-  {
-   "id": "P005",
-   "venue": "Hyperliquid perp",
-   "instrument": "XMR-PERP",
-   "coin": "XMR",
-   "side": "long",
-   "size": 2.29573,
-   "entry": 435.5912521525073,
-   "notional_usd": 1000.0,
-   "leverage": 3.0,
-   "margin_usd": 333.33,
-   "est_liq_px": 333.953293,
-   "stop": 413.0,
-   "target": 465.0,
-   "fees_paid": 0.45,
-   "funding_accrued": 1.3683,
-   "opened_at": "2026-11-28 12:02:20 MST",
-   "opened_ms": 1795892540020,
-   "last_check_ms": 1795899781335,
-   "mid_at_entry": 435.38,
-   "funding_hourly_at_entry": -0.0012776624,
-   "risk_usd_at_stop": 52.76,
-   "risk_pct_equity": 0.53,
-   "thesis": "Crowded-short squeeze: XMR +8.8% 24h despite KuCoin/XT delisting news; HL funding -0.126%/h (~3%/day paid TO longs) and perp premium -1.2% vs oracle = heavy shorts. Price holding 415-451 range, reclaimed 434 this hour. Stop below the 415 range floor (09-11 MST lows), target above 451 range high. Small size: delisting is a real bearish fundamental and funding can flip.",
-   "conviction": "low (squeeze/funding carry)",
-   "mark": 420.425,
-   "unrealized_pnl_usd": -33.45,
-   "exit": 420.98540901478606,
-   "closed_at": "2026-11-28 14:03:19 MST",
-   "exit_reason": "Thesis broke: lost 415 range floor intrahour (low 413.89), squeeze fuel faded (premium -1.2% -> -0.5%, funding -0.126% -> -0.067%/h), more CEX delistings (MEXC). Cut before 413 stop per 12:58 plan.",
-   "exit_fee": 0.4349,
-   "realized_pnl_usd": -33.05
-  },
-  {
-   "id": "P003",
-   "venue": "Hyperliquid perp",
-   "instrument": "WLFI-PERP",
-   "coin": "WLFI",
-   "side": "short",
-   "size": 9992.225188,
-   "entry": 0.021351,
-   "notional_usd": 213.34,
-   "leverage": 2.0,
-   "margin_usd": 106.67,
-   "est_liq_px": 0.029891,
-   "stop": 0.0185,
-   "target": 0.015,
-   "fees_paid": 0.0960048,
-   "funding_accrued": -0.2796,
-   "opened_at": "2026-11-28 02:23:00 MST",
-   "opened_ms": 1795857780927,
-   "last_check_ms": 1795914167837,
-   "mid_at_entry": 0.021357,
-   "funding_hourly_at_entry": 0.0001275904,
-   "risk_usd_at_stop": 72.96,
-   "risk_pct_equity": 0.73,
-   "thesis": "Broken token: -50% on treasury ETH fire-sale + Dolomite deleveraging, USD1 depeg to 0.94 on Binance, Dolomite USD1 market ~100% utilized; longs paying ~0.3%/day funding to shorts. Small size because post-crash bounces are violent; stop above post-crash consolidation, target toward ~0.015 (near day low / Dolomite liq zone ~0.0118).",
-   "conviction": "low-medium (lottery-sized)",
-   "mark": 0.016579,
-   "unrealized_pnl_usd": 47.4,
-   "exit": 0.015,
-   "closed_at": "2026-11-28 18:02:47 MST",
-   "exit_reason": "TARGET hit (range since last check 0.014956-0.016765)",
-   "exit_fee": 0.0674,
-   "realized_pnl_usd": 63.02
-  },
-  {
-   "id": "P001",
-   "venue": "Hyperliquid perp",
-   "instrument": "ETH-PERP",
-   "coin": "ETH",
-   "side": "short",
-   "size": 2.0,
-   "entry": 1650.0,
-   "notional_usd": 3300.0,
-   "leverage": 4.0,
-   "margin_usd": 825.0,
-   "est_liq_px": 2029.5,
-   "stop": 1638.0,
-   "target": 1540.0,
-   "fees_paid": 1.485,
-   "funding_accrued": 0.7546,
-   "opened_at": "2026-11-28 02:22:57 MST",
-   "opened_ms": 1795857777071,
-   "last_check_ms": 1795953683516,
-   "mid_at_entry": 1650.05,
-   "funding_hourly_at_entry": 5.472e-06,
-   "risk_usd_at_stop": -17.76,
-   "risk_pct_equity": 1.27,
-   "thesis": "Weakest major: -4.7% 24h vs BTC -3.5%, lower highs on 4h (1762->1754->1728->1686), below 20d SMA 1804; ETH ETF outflows; World Liberty treasury dumped 12.1k ETH and still holds 2k ETH withdrawn from Dolomite (overhang). Stop above 4h lower-high zone; target 60d low area.",
-   "conviction": "medium-high",
-   "mark": 1614.75,
-   "unrealized_pnl_usd": 71.24,
-   "adjustments": [
+  "book": "Adam mock crypto paper-trading book (PAPER ONLY)",
+  "base_currency": "USDT",
+  "starting_equity": 10000.0,
+  "cash": 9935.8803,
+  "created_at": "2026-11-28 02:22:36 MST",
+  "open_positions": [
     {
-     "ts": "2026-11-29 02:04 MST",
-     "field": "stop",
-     "from": 1712.0,
-     "to": 1662.0,
-     "reason": "Trail after breakdown: ETH 1h low 1,611.5; stop above the 1,655 breakdown-candle high, cuts risk to ~0.3%"
-    },
-    {
-     "ts": "2026-11-29 03:58 MST",
-     "field": "stop",
-     "from": 1662.0,
-     "to": 1638.0,
-     "reason": "Trail: ETH made lower low 1,603; stop above the 1,629 lower-high + buffer, locks a small profit"
+      "id": "P013",
+      "venue": "Hyperliquid perp",
+      "instrument": "BTC-PERP",
+      "coin": "BTC",
+      "side": "long",
+      "size": 0.138914,
+      "entry": 60469.256927339025,
+      "notional_usd": 8400.0,
+      "leverage": 5.0,
+      "margin_usd": 1680.0,
+      "est_liq_px": 49131.271253,
+      "stop": 59940.0,
+      "target": 61700.0,
+      "fees_paid": 3.78,
+      "funding_accrued": -0.0003,
+      "opened_at": "2026-12-02 01:05:22 MST",
+      "opened_ms": 1796198722977,
+      "last_check_ms": 1796198733668,
+      "mid_at_entry": 60465.5,
+      "funding_hourly_at_entry": 1.25e-05,
+      "risk_usd_at_stop": 81.08,
+      "risk_pct_equity": 0.82,
+      "thesis": "Range breakout: BTC cleared the 59.5-60.3k overnight range in the 01:00 MST hour (high 60,743) with ETH leading on ~8x normal hourly volume; funding flat (+0.0013%/h), X heatmap chatter puts short-liq clusters at 62-66k. Stop back inside the range below 60k; target 61.7k ahead of the 62k cluster. Counter-trend risk: heavy IBIT outflows, extreme fear, so low-medium size (0.75% risk).",
+      "conviction": "low-medium",
+      "mark": 60465.5,
+      "unrealized_pnl_usd": -0.52
     }
-   ],
-   "exit": 1639.638,
-   "closed_at": "2026-11-29 05:01:23 MST",
-   "exit_reason": "STOP hit (range since last check 1613.5-1639.6)",
-   "exit_fee": 1.4757,
-   "realized_pnl_usd": 18.52
-  },
-  {
-   "id": "P002",
-   "venue": "Hyperliquid perp",
-   "instrument": "HYPE-PERP",
-   "coin": "HYPE",
-   "side": "long",
-   "size": 30.740612,
-   "entry": 63.434,
-   "notional_usd": 1950.0,
-   "leverage": 3.0,
-   "margin_usd": 650.0,
-   "est_liq_px": 45.461033,
-   "stop": 65.75,
-   "target": 70.0,
-   "fees_paid": 0.8775,
-   "funding_accrued": -0.494,
-   "opened_at": "2026-11-28 02:22:59 MST",
-   "opened_ms": 1795857779187,
-   "last_check_ms": 1795982320962,
-   "mid_at_entry": 63.4475,
-   "funding_hourly_at_entry": 6.692e-06,
-   "risk_usd_at_stop": 0.0,
-   "risk_pct_equity": 0.0,
-   "thesis": "Relative-strength long / beta hedge vs ETH short: HYPE was a top gainer Nov 27 (+8.5%), holding 59.4-60 4h lows while ETH made new lows; largest OI alt on HL, funding near flat. Stop below 4h swing low 59.39; target back into prior 66-70 range.",
-   "conviction": "medium",
-   "mark": 66.0205,
-   "unrealized_pnl_usd": 79.04,
-   "adjustments": [
+  ],
+  "closed_trades": [
     {
-     "at": "2026-11-29 06:03 MST",
-     "field": "stop",
-     "from": 59.3,
-     "to": 60.6,
-     "reason": "Tightened below the 03:00 MST swing low 60.875; keeps 2.3:1 to 70 target, cuts risk ~$129 -> ~$90"
+      "id": "P003",
+      "venue": "Hyperliquid perp",
+      "instrument": "WLFI-PERP",
+      "coin": "WLFI",
+      "side": "short",
+      "size": 4995.3632147199,
+      "entry": 0.021351,
+      "notional_usd": 320.0,
+      "leverage": 2.0,
+      "margin_usd": 160.0,
+      "est_liq_px": 0.029891,
+      "stop": 0.0262,
+      "target": 0.015,
+      "fees_paid": 0.144,
+      "funding_accrued": -0.1983,
+      "opened_at": "2026-11-28 02:23:00 MST",
+      "opened_ms": 1795857780927,
+      "last_check_ms": 1795889122471,
+      "mid_at_entry": 0.021357,
+      "funding_hourly_at_entry": 0.0001275904,
+      "risk_usd_at_stop": 72.96,
+      "risk_pct_equity": 0.73,
+      "thesis": "Broken token: -50% on treasury ETH fire-sale + Dolomite deleveraging, USD1 depeg to 0.94 on Binance, Dolomite USD1 market ~100% utilized; longs paying ~0.3%/day funding to shorts. Small size because post-crash bounces are violent; stop above post-crash consolidation, target toward ~0.015 (near day low / Dolomite liq zone ~0.0118).",
+      "conviction": "low-medium (lottery-sized)",
+      "mark": 0.016062,
+      "unrealized_pnl_usd": 79.07,
+      "exit": 0.016136,
+      "closed_at": "2026-11-28 11:06:00 MST",
+      "exit_reason": "Partial 1/3: +1R reached (0.0161 vs 0.0165 trigger), 0.0150 target near, funding -0.033%/h now adverse to shorts; lock profit",
+      "exit_fee": 0.0363,
+      "realized_pnl_usd": 25.9
     },
     {
-     "at": "2026-11-29 08:02 MST",
-     "field": "stop",
-     "from": 60.6,
-     "to": 62.3,
-     "reason": "Trailed below the 05:00 MST higher low 62.369 after four higher hourly lows; risk ~$38"
+      "id": "P005",
+      "venue": "Hyperliquid perp",
+      "instrument": "XMR-PERP",
+      "coin": "XMR",
+      "side": "long",
+      "size": 2.29573,
+      "entry": 435.5912521525073,
+      "notional_usd": 1000.0,
+      "leverage": 3.0,
+      "margin_usd": 333.33,
+      "est_liq_px": 333.953293,
+      "stop": 413.0,
+      "target": 465.0,
+      "fees_paid": 0.45,
+      "funding_accrued": 1.3683,
+      "opened_at": "2026-11-28 12:02:20 MST",
+      "opened_ms": 1795892540020,
+      "last_check_ms": 1795899781335,
+      "mid_at_entry": 435.38,
+      "funding_hourly_at_entry": -0.0012776624,
+      "risk_usd_at_stop": 52.76,
+      "risk_pct_equity": 0.53,
+      "thesis": "Crowded-short squeeze: XMR +8.8% 24h despite KuCoin/XT delisting news; HL funding -0.126%/h (~3%/day paid TO longs) and perp premium -1.2% vs oracle = heavy shorts. Price holding 415-451 range, reclaimed 434 this hour. Stop below the 415 range floor (09-11 MST lows), target above 451 range high. Small size: delisting is a real bearish fundamental and funding can flip.",
+      "conviction": "low (squeeze/funding carry)",
+      "mark": 420.425,
+      "unrealized_pnl_usd": -33.45,
+      "exit": 420.98540901478606,
+      "closed_at": "2026-11-28 14:03:19 MST",
+      "exit_reason": "Thesis broke: lost 415 range floor intrahour (low 413.89), squeeze fuel faded (premium -1.2% -> -0.5%, funding -0.126% -> -0.067%/h), more CEX delistings (MEXC). Cut before 413 stop per 12:58 plan.",
+      "exit_fee": 0.4349,
+      "realized_pnl_usd": -33.05
     },
     {
-     "at": "2026-11-29 09:07 MST",
-     "field": "stop",
-     "from": 62.3,
-     "to": 63.35,
-     "reason": "Trailed below the 07:00 MST hourly low 63.418 (higher-low staircase 62.37/62.87/63.42/64.09); stop ~breakeven, protects the day near +0.8%"
+      "id": "P003",
+      "venue": "Hyperliquid perp",
+      "instrument": "WLFI-PERP",
+      "coin": "WLFI",
+      "side": "short",
+      "size": 9992.225188,
+      "entry": 0.021351,
+      "notional_usd": 213.34,
+      "leverage": 2.0,
+      "margin_usd": 106.67,
+      "est_liq_px": 0.029891,
+      "stop": 0.0185,
+      "target": 0.015,
+      "fees_paid": 0.0960048,
+      "funding_accrued": -0.2796,
+      "opened_at": "2026-11-28 02:23:00 MST",
+      "opened_ms": 1795857780927,
+      "last_check_ms": 1795914167837,
+      "mid_at_entry": 0.021357,
+      "funding_hourly_at_entry": 0.0001275904,
+      "risk_usd_at_stop": 72.96,
+      "risk_pct_equity": 0.73,
+      "thesis": "Broken token: -50% on treasury ETH fire-sale + Dolomite deleveraging, USD1 depeg to 0.94 on Binance, Dolomite USD1 market ~100% utilized; longs paying ~0.3%/day funding to shorts. Small size because post-crash bounces are violent; stop above post-crash consolidation, target toward ~0.015 (near day low / Dolomite liq zone ~0.0118).",
+      "conviction": "low-medium (lottery-sized)",
+      "mark": 0.016579,
+      "unrealized_pnl_usd": 47.4,
+      "exit": 0.015,
+      "closed_at": "2026-11-28 18:02:47 MST",
+      "exit_reason": "TARGET hit (range since last check 0.014956-0.016765)",
+      "exit_fee": 0.0674,
+      "realized_pnl_usd": 63.02
     },
     {
-     "at": "2026-11-29 10:03 MST",
-     "field": "stop",
-     "from": 63.35,
-     "to": 64.05,
-     "reason": "Trailed below the 08:00 MST hourly low 64.092 (higher lows 63.42/64.09/64.72); locks ~+$16 with the day at +0.98%"
+      "id": "P001",
+      "venue": "Hyperliquid perp",
+      "instrument": "ETH-PERP",
+      "coin": "ETH",
+      "side": "short",
+      "size": 2.0,
+      "entry": 1650.0,
+      "notional_usd": 3300.0,
+      "leverage": 4.0,
+      "margin_usd": 825.0,
+      "est_liq_px": 2029.5,
+      "stop": 1638.0,
+      "target": 1540.0,
+      "fees_paid": 1.485,
+      "funding_accrued": 0.7546,
+      "opened_at": "2026-11-28 02:22:57 MST",
+      "opened_ms": 1795857777071,
+      "last_check_ms": 1795953683516,
+      "mid_at_entry": 1650.05,
+      "funding_hourly_at_entry": 5.472e-06,
+      "risk_usd_at_stop": -17.76,
+      "risk_pct_equity": 1.27,
+      "thesis": "Weakest major: -4.7% 24h vs BTC -3.5%, lower highs on 4h (1762->1754->1728->1686), below 20d SMA 1804; ETH ETF outflows; World Liberty treasury dumped 12.1k ETH and still holds 2k ETH withdrawn from Dolomite (overhang). Stop above 4h lower-high zone; target 60d low area.",
+      "conviction": "medium-high",
+      "mark": 1614.75,
+      "unrealized_pnl_usd": 71.24,
+      "adjustments": [
+        {
+          "ts": "2026-11-29 02:04 MST",
+          "field": "stop",
+          "from": 1712.0,
+          "to": 1662.0,
+          "reason": "Trail after breakdown: ETH 1h low 1,611.5; stop above the 1,655 breakdown-candle high, cuts risk to ~0.3%"
+        },
+        {
+          "ts": "2026-11-29 03:58 MST",
+          "field": "stop",
+          "from": 1662.0,
+          "to": 1638.0,
+          "reason": "Trail: ETH made lower low 1,603; stop above the 1,629 lower-high + buffer, locks a small profit"
+        }
+      ],
+      "exit": 1639.638,
+      "closed_at": "2026-11-29 05:01:23 MST",
+      "exit_reason": "STOP hit (range since last check 1613.5-1639.6)",
+      "exit_fee": 1.4757,
+      "realized_pnl_usd": 18.52
     },
     {
-     "at": "2026-11-29 11:03 MST",
-     "field": "stop",
-     "from": 64.05,
-     "to": 65.1,
-     "reason": "Day hit +1% target (+1.14%); protect mode. Trailed below the 10:00 MST hourly low 65.129; locks ~+$48"
+      "id": "P002",
+      "venue": "Hyperliquid perp",
+      "instrument": "HYPE-PERP",
+      "coin": "HYPE",
+      "side": "long",
+      "size": 30.740612,
+      "entry": 63.434,
+      "notional_usd": 1950.0,
+      "leverage": 3.0,
+      "margin_usd": 650.0,
+      "est_liq_px": 45.461033,
+      "stop": 65.75,
+      "target": 70.0,
+      "fees_paid": 0.8775,
+      "funding_accrued": -0.494,
+      "opened_at": "2026-11-28 02:22:59 MST",
+      "opened_ms": 1795857779187,
+      "last_check_ms": 1795982320962,
+      "mid_at_entry": 63.4475,
+      "funding_hourly_at_entry": 6.692e-06,
+      "risk_usd_at_stop": 0.0,
+      "risk_pct_equity": 0.0,
+      "thesis": "Relative-strength long / beta hedge vs ETH short: HYPE was a top gainer Nov 27 (+8.5%), holding 59.4-60 4h lows while ETH made new lows; largest OI alt on HL, funding near flat. Stop below 4h swing low 59.39; target back into prior 66-70 range.",
+      "conviction": "medium",
+      "mark": 66.0205,
+      "unrealized_pnl_usd": 79.04,
+      "adjustments": [
+        {
+          "at": "2026-11-29 06:03 MST",
+          "field": "stop",
+          "from": 59.3,
+          "to": 60.6,
+          "reason": "Tightened below the 03:00 MST swing low 60.875; keeps 2.3:1 to 70 target, cuts risk ~$129 -> ~$90"
+        },
+        {
+          "at": "2026-11-29 08:02 MST",
+          "field": "stop",
+          "from": 60.6,
+          "to": 62.3,
+          "reason": "Trailed below the 05:00 MST higher low 62.369 after four higher hourly lows; risk ~$38"
+        },
+        {
+          "at": "2026-11-29 09:07 MST",
+          "field": "stop",
+          "from": 62.3,
+          "to": 63.35,
+          "reason": "Trailed below the 07:00 MST hourly low 63.418 (higher-low staircase 62.37/62.87/63.42/64.09); stop ~breakeven, protects the day near +0.8%"
+        },
+        {
+          "at": "2026-11-29 10:03 MST",
+          "field": "stop",
+          "from": 63.35,
+          "to": 64.05,
+          "reason": "Trailed below the 08:00 MST hourly low 64.092 (higher lows 63.42/64.09/64.72); locks ~+$16 with the day at +0.98%"
+        },
+        {
+          "at": "2026-11-29 11:03 MST",
+          "field": "stop",
+          "from": 64.05,
+          "to": 65.1,
+          "reason": "Day hit +1% target (+1.14%); protect mode. Trailed below the 10:00 MST hourly low 65.129; locks ~+$48"
+        },
+        {
+          "at": "2026-11-29 11:59 MST",
+          "field": "stop",
+          "from": 65.1,
+          "to": 65.75,
+          "reason": "Protect mode (day +1.14%); trailed below 11:00 MST hourly low 65.808 after @OnchainLens flagged a whale moving 19.89K HYPE to Robinhood (likely sell). Locks ~+$68"
+        }
+      ],
+      "exit": 65.68425,
+      "closed_at": "2026-11-29 12:58:40 MST",
+      "exit_reason": "STOP hit (range since last check 65.532-66.319)",
+      "exit_fee": 0.9086,
+      "realized_pnl_usd": 66.89
     },
     {
-     "at": "2026-11-29 11:59 MST",
-     "field": "stop",
-     "from": 65.1,
-     "to": 65.75,
-     "reason": "Protect mode (day +1.14%); trailed below 11:00 MST hourly low 65.808 after @OnchainLens flagged a whale moving 19.89K HYPE to Robinhood (likely sell). Locks ~+$68"
+      "id": "P006",
+      "venue": "Hyperliquid perp",
+      "instrument": "HYPE-PERP",
+      "coin": "HYPE",
+      "side": "short",
+      "size": 15.868016039699999,
+      "entry": 65.114,
+      "notional_usd": 3100.0,
+      "leverage": 3.0,
+      "margin_usd": 1033.33,
+      "est_liq_px": 83.562967,
+      "stop": 65.6,
+      "target": 62.1,
+      "fees_paid": 1.395,
+      "funding_accrued": 0.0454,
+      "opened_at": "2026-11-30 04:58:01 MST",
+      "opened_ms": 1796039881742,
+      "last_check_ms": 1796051293192,
+      "mid_at_entry": 65.1345,
+      "funding_hourly_at_entry": 1.25e-05,
+      "risk_usd_at_stop": 27.67,
+      "risk_pct_equity": 0.7,
+      "thesis": "Breakdown of overnight 66.0-67.8 range (04:00 hour low 65.05 on the highest volume of the night). X: @Drallio says Wintermute grew its HYPE short from 67.8k to 100.5k HYPE; team-unlock narrative into Dec 6 (@HypedLaunches/Delphi); the Franklin Templeton ETF add tomorrow is a sell-the-news risk. Stop above the breakdown-hour high 66.46; target 62.1 near prevDay 62.7. ~2:1. Risk ~0.75% (low-medium conviction: fights the ETF-add flow).",
+      "conviction": "low-medium",
+      "mark": 64.044,
+      "unrealized_pnl_usd": 50.99,
+      "stop_history": [
+        {
+          "ts": "2026-11-30 07:02 MST",
+          "from": 66.55,
+          "to": 65.6,
+          "why": "trail above 06:00 lower high 65.26"
+        }
+      ],
+      "exit": 63.98,
+      "closed_at": "2026-11-30 08:08:38 MST",
+      "exit_reason": "Partial 1/3: +1R (63.68) tagged in the 07:00 hour (low 63.54); banking into Franklin EZPZ add risk Dec 1",
+      "exit_fee": 0.4569,
+      "realized_pnl_usd": 17.09
+    },
+    {
+      "id": "P006",
+      "venue": "Hyperliquid perp",
+      "instrument": "HYPE-PERP",
+      "coin": "HYPE",
+      "side": "short",
+      "size": 31.740793,
+      "entry": 65.114,
+      "notional_usd": 2066.77,
+      "leverage": 3.0,
+      "margin_usd": 688.92,
+      "est_liq_px": 83.562967,
+      "stop": 65.1,
+      "target": 62.1,
+      "fees_paid": 0.9300465000000001,
+      "funding_accrued": -0.0125,
+      "opened_at": "2026-11-30 04:58:01 MST",
+      "opened_ms": 1796039881742,
+      "last_check_ms": 1796057840386,
+      "mid_at_entry": 65.1345,
+      "funding_hourly_at_entry": 1.25e-05,
+      "risk_usd_at_stop": 2.55,
+      "risk_pct_equity": 0.7,
+      "thesis": "Breakdown of overnight 66.0-67.8 range (04:00 hour low 65.05 on the highest volume of the night). X: @Drallio says Wintermute grew its HYPE short from 67.8k to 100.5k HYPE; team-unlock narrative into Dec 6 (@HypedLaunches/Delphi); the Franklin Templeton ETF add tomorrow is a sell-the-news risk. Stop above the breakdown-hour high 66.46; target 62.1 near prevDay 62.7. ~2:1. Risk ~0.75% (low-medium conviction: fights the ETF-add flow).",
+      "conviction": "low-medium",
+      "mark": 64.694,
+      "unrealized_pnl_usd": 13.37,
+      "stop_history": [
+        {
+          "ts": "2026-11-30 07:02 MST",
+          "from": 66.55,
+          "to": 65.6,
+          "why": "trail above 06:00 lower high 65.26"
+        },
+        {
+          "ts": "2026-11-30 08:10 MST",
+          "from": 65.6,
+          "to": 65.1,
+          "why": "+1R tagged; stop to ~breakeven just above 07:00 lower high 65.00"
+        }
+      ],
+      "exit": 65.16509999999998,
+      "closed_at": "2026-11-30 09:57:20 MST",
+      "exit_reason": "STOP hit (range since last check 64.257-65.272)",
+      "exit_fee": 0.9308,
+      "realized_pnl_usd": -3.5
+    },
+    {
+      "id": "P008",
+      "venue": "Hyperliquid perp",
+      "instrument": "BTC-PERP",
+      "coin": "BTC",
+      "side": "short",
+      "size": 0.128713,
+      "entry": 58269.0,
+      "notional_usd": 7500.0,
+      "leverage": 5.0,
+      "margin_usd": 1500.0,
+      "est_liq_px": 69194.4375,
+      "stop": 58920.0,
+      "target": 56960.0,
+      "fees_paid": 3.375,
+      "funding_accrued": 0.2843,
+      "opened_at": "2026-11-30 12:03:42 MST",
+      "opened_ms": 1796065422815,
+      "last_check_ms": 1796076277112,
+      "mid_at_entry": 58270.5,
+      "funding_hourly_at_entry": 4.9385e-06,
+      "risk_usd_at_stop": 90.54,
+      "risk_pct_equity": 0.89,
+      "thesis": "Range breakdown: BTC 11:00 MST hour closed 58,261, below the 58.4-59.5k range floor (trigger set at 09:57). Decoupling lower vs rallying equities (SPX +1%, NDX +1.5%, @TiltMacro / @Jua__Team); X tone bearish (@_m2money next leg down, @DreadPirateDale 55-56k support test). Stop 58,920 above the broken 58.8-58.9k floor/10:00 open; target 57,000 (~2:1, top of the 57-57.5k demand zone per @MasudSharif0). Risk ~1% equity, medium conviction (breakdown volume only moderate).",
+      "conviction": "medium",
+      "mark": 58608.5,
+      "unrealized_pnl_usd": -43.51,
+      "exit": 58978.91999999999,
+      "closed_at": "2026-11-30 15:04:37 MST",
+      "exit_reason": "STOP hit (range since last check 58532.0-59164.0)",
+      "exit_fee": 3.4161,
+      "realized_pnl_usd": -97.88
+    },
+    {
+      "id": "P009",
+      "venue": "Hyperliquid perp",
+      "instrument": "BTC-PERP",
+      "coin": "BTC",
+      "side": "long",
+      "size": 0.110789,
+      "entry": 59572.692740440965,
+      "notional_usd": 6600.0,
+      "leverage": 5.0,
+      "margin_usd": 1320.0,
+      "est_liq_px": 48402.812852,
+      "stop": 59150.0,
+      "target": 60450.0,
+      "fees_paid": 2.97,
+      "funding_accrued": -0.2466,
+      "opened_at": "2026-11-30 16:59:13 MST",
+      "opened_ms": 1796083153382,
+      "last_check_ms": 1796093892126,
+      "mid_at_entry": 59569.5,
+      "funding_hourly_at_entry": 1.25e-05,
+      "risk_usd_at_stop": 52.77,
+      "risk_pct_equity": 0.52,
+      "thesis": "BTC range breakout: hourly close above 59.5k after a failed breakdown/bear trap at 57.8k; ETH/alts firming. Small size: mixed sentiment (Trump Media plans to sell unencumbered BTC, ETF outflows) and 59.9k resistance.",
+      "conviction": "low-medium",
+      "mark": 59451.5,
+      "unrealized_pnl_usd": -13.59,
+      "exit": 60450.0,
+      "closed_at": "2026-11-30 19:58:12 MST",
+      "exit_reason": "TARGET hit (range since last check 59335.0-60516.0)",
+      "exit_fee": 3.0137,
+      "realized_pnl_usd": 90.97
+    },
+    {
+      "id": "P010",
+      "venue": "Hyperliquid perp",
+      "instrument": "BTC-PERP",
+      "coin": "BTC",
+      "side": "long",
+      "size": 0.119819,
+      "entry": 60925.05891093131,
+      "notional_usd": 7300.0,
+      "leverage": 5.0,
+      "margin_usd": 1460.0,
+      "est_liq_px": 49501.610365,
+      "stop": 60750.0,
+      "target": 62100.0,
+      "fees_paid": 3.285,
+      "funding_accrued": -0.3943,
+      "opened_at": "2026-12-01 02:01:43 MST",
+      "opened_ms": 1796115703976,
+      "last_check_ms": 1796133891395,
+      "mid_at_entry": 60894.5,
+      "funding_hourly_at_entry": 1.25e-05,
+      "risk_usd_at_stop": 34.82,
+      "risk_pct_equity": 0.34,
+      "thesis": "Hourly close above the 60.75k trigger (01:00 MST closed 60,873, vol 3.0k vs 985 prior) breaking the multi-day 60.2-60.75k range. Short-liquidation clusters at 62-66k (X heatmap posts). Stop 60,390 under the 00:00/01:00 hourly lows; target 62,100 under the 11-27 62.2k high; first hurdle 61.0-61.1k. Headwinds: 10-day ETF outflow streak, MSTR dropped from MSCI, US ISM today. B-grade, 0.75% risk.",
+      "conviction": "medium-low (B)",
+      "mark": 61145.5,
+      "unrealized_pnl_usd": 26.04,
+      "adjustments": [
+        {
+          "ts": "2026-12-01 04:05 MST",
+          "action": "stop tightened",
+          "from": 60390.0,
+          "to": 60750,
+          "reason": "03:00 hour closed 61,312 above the 61.0-61.3k hurdle; trail under the 02:00 hourly low 60,765"
+        }
+      ],
+      "exit": 60689.25,
+      "closed_at": "2026-12-01 07:04:51 MST",
+      "exit_reason": "STOP hit (range since last check 60329.0-61206.0)",
+      "exit_fee": 3.2723,
+      "realized_pnl_usd": -35.21
+    },
+    {
+      "id": "P011",
+      "venue": "Hyperliquid perp",
+      "instrument": "HYPE-PERP",
+      "coin": "HYPE",
+      "side": "long",
+      "size": 48.733355,
+      "entry": 69.76741026018503,
+      "notional_usd": 3400.0,
+      "leverage": 3.0,
+      "margin_usd": 1133.33,
+      "est_liq_px": 49.999977,
+      "stop": 68.4,
+      "target": 73.0,
+      "fees_paid": 1.53,
+      "funding_accrued": -0.0828,
+      "opened_at": "2026-12-01 08:58:29 MST",
+      "opened_ms": 1796140709883,
+      "last_check_ms": 1796147831061,
+      "mid_at_entry": 69.7935,
+      "funding_hourly_at_entry": 1.25e-05,
+      "risk_usd_at_stop": 69.7,
+      "risk_pct_equity": 0.69,
+      "thesis": "Planned dip-buy: HYPE flushed to 68.72 into the 68.5-69 support zone after the Fidelity Hyperliquid Fund (Delaware trust, per The Block) headline, held, and reclaimed 69.8. Structure: higher lows since the 56 double bottom; 07:00 1.2M-vol wick to 72.13 shows supply there. Stop 68.4 below the flush low; target 73.0 (just above 72.13, below the 75 key level). ISM 55.4 beat (benign). Headwinds: BTC whale 750 BTC short, ETF outflows. B-grade, ~0.75% risk.",
+      "conviction": "medium-low (B)",
+      "mark": 68.6165,
+      "unrealized_pnl_usd": -56.13,
+      "exit": 68.33160000000001,
+      "closed_at": "2026-12-01 10:57:11 MST",
+      "exit_reason": "STOP hit (range since last check 68.301-69.228)",
+      "exit_fee": 1.4985,
+      "realized_pnl_usd": -73.08
+    },
+    {
+      "id": "P012",
+      "venue": "Hyperliquid perp",
+      "instrument": "ZEC-PERP",
+      "coin": "ZEC",
+      "side": "long",
+      "size": 3.645551,
+      "entry": 877.7822096828891,
+      "notional_usd": 3200.0,
+      "leverage": 3.0,
+      "margin_usd": 1066.67,
+      "est_liq_px": 629.07725,
+      "stop": 852.0,
+      "target": 930.0,
+      "fees_paid": 1.44,
+      "funding_accrued": -0.0754,
+      "opened_at": "2026-12-01 12:04:56 MST",
+      "opened_ms": 1796151896906,
+      "last_check_ms": 1796158842398,
+      "mid_at_entry": 877.37,
+      "funding_hourly_at_entry": 1.25e-05,
+      "risk_usd_at_stop": 96.87,
+      "risk_pct_equity": 0.96,
+      "thesis": "Planned watch-list trigger fired: the 11:00 MST hour closed 867.9 above the 865.7 high on 32.1k volume (2x the 10:00 hour), breaking ZEC's multi-hour 832-866 range. Strongest relative strength on the board (+13.6% day, +19.5% week); X: @ApolloTradingHQ bull-flag breakout, 900 target. Stop 852 under the 11:00 breakout-hour low 853.4; target 930 (~2.1R); plan a partial into the 900 round number and a move to breakeven at +1R. Headwinds: extended day, macro risk-off (10Y above 5%, ETF outflows). B-grade, ~1% risk.",
+      "conviction": "medium (B)",
+      "mark": 864.845,
+      "unrealized_pnl_usd": -47.2,
+      "exit": 851.148,
+      "closed_at": "2026-12-01 14:00:42 MST",
+      "exit_reason": "STOP hit (range since last check 848.95-875.0)",
+      "exit_fee": 1.3963,
+      "realized_pnl_usd": -100.01
     }
-   ],
-   "exit": 65.68425,
-   "closed_at": "2026-11-29 12:58:40 MST",
-   "exit_reason": "STOP hit (range since last check 65.532-66.319)",
-   "exit_fee": 0.9086,
-   "realized_pnl_usd": 66.89
-  },
-  {
-   "id": "P006",
-   "venue": "Hyperliquid perp",
-   "instrument": "HYPE-PERP",
-   "coin": "HYPE",
-   "side": "short",
-   "size": 15.868016039699999,
-   "entry": 65.114,
-   "notional_usd": 3100.0,
-   "leverage": 3.0,
-   "margin_usd": 1033.33,
-   "est_liq_px": 83.562967,
-   "stop": 65.6,
-   "target": 62.1,
-   "fees_paid": 1.395,
-   "funding_accrued": 0.0454,
-   "opened_at": "2026-11-30 04:58:01 MST",
-   "opened_ms": 1796039881742,
-   "last_check_ms": 1796051293192,
-   "mid_at_entry": 65.1345,
-   "funding_hourly_at_entry": 1.25e-05,
-   "risk_usd_at_stop": 27.67,
-   "risk_pct_equity": 0.7,
-   "thesis": "Breakdown of overnight 66.0-67.8 range (04:00 hour low 65.05 on the highest volume of the night). X: @Drallio says Wintermute grew its HYPE short from 67.8k to 100.5k HYPE; team-unlock narrative into Dec 6 (@HypedLaunches/Delphi); the Franklin Templeton ETF add tomorrow is a sell-the-news risk. Stop above the breakdown-hour high 66.46; target 62.1 near prevDay 62.7. ~2:1. Risk ~0.75% (low-medium conviction: fights the ETF-add flow).",
-   "conviction": "low-medium",
-   "mark": 64.044,
-   "unrealized_pnl_usd": 50.99,
-   "stop_history": [
+  ],
+  "equity_history": [
     {
-     "ts": "2026-11-30 07:02 MST",
-     "from": 66.55,
-     "to": 65.6,
-     "why": "trail above 06:00 lower high 65.26"
-    }
-   ],
-   "exit": 63.98,
-   "closed_at": "2026-11-30 08:08:38 MST",
-   "exit_reason": "Partial 1/3: +1R (63.68) tagged in the 07:00 hour (low 63.54); banking into Franklin EZPZ add risk Dec 1",
-   "exit_fee": 0.4569,
-   "realized_pnl_usd": 17.09
-  },
-  {
-   "id": "P006",
-   "venue": "Hyperliquid perp",
-   "instrument": "HYPE-PERP",
-   "coin": "HYPE",
-   "side": "short",
-   "size": 31.740793,
-   "entry": 65.114,
-   "notional_usd": 2066.77,
-   "leverage": 3.0,
-   "margin_usd": 688.92,
-   "est_liq_px": 83.562967,
-   "stop": 65.1,
-   "target": 62.1,
-   "fees_paid": 0.9300465000000001,
-   "funding_accrued": -0.0125,
-   "opened_at": "2026-11-30 04:58:01 MST",
-   "opened_ms": 1796039881742,
-   "last_check_ms": 1796057840386,
-   "mid_at_entry": 65.1345,
-   "funding_hourly_at_entry": 1.25e-05,
-   "risk_usd_at_stop": 2.55,
-   "risk_pct_equity": 0.7,
-   "thesis": "Breakdown of overnight 66.0-67.8 range (04:00 hour low 65.05 on the highest volume of the night). X: @Drallio says Wintermute grew its HYPE short from 67.8k to 100.5k HYPE; team-unlock narrative into Dec 6 (@HypedLaunches/Delphi); the Franklin Templeton ETF add tomorrow is a sell-the-news risk. Stop above the breakdown-hour high 66.46; target 62.1 near prevDay 62.7. ~2:1. Risk ~0.75% (low-medium conviction: fights the ETF-add flow).",
-   "conviction": "low-medium",
-   "mark": 64.694,
-   "unrealized_pnl_usd": 13.37,
-   "stop_history": [
-    {
-     "ts": "2026-11-30 07:02 MST",
-     "from": 66.55,
-     "to": 65.6,
-     "why": "trail above 06:00 lower high 65.26"
+      "ts": "2026-11-28 02:22:36 MST",
+      "equity": 10000.0,
+      "cash": 10000.0,
+      "open_positions": 0,
+      "note": "book opened"
     },
     {
-     "ts": "2026-11-30 08:10 MST",
-     "from": 65.6,
-     "to": 65.1,
-     "why": "+1R tagged; stop to ~breakeven just above 07:00 lower high 65.00"
-    }
-   ],
-   "exit": 65.16509999999998,
-   "closed_at": "2026-11-30 09:57:20 MST",
-   "exit_reason": "STOP hit (range since last check 64.257-65.272)",
-   "exit_fee": 0.9308,
-   "realized_pnl_usd": -3.5
-  },
-  {
-   "id": "P008",
-   "venue": "Hyperliquid perp",
-   "instrument": "BTC-PERP",
-   "coin": "BTC",
-   "side": "short",
-   "size": 0.128713,
-   "entry": 58269.0,
-   "notional_usd": 7500.0,
-   "leverage": 5.0,
-   "margin_usd": 1500.0,
-   "est_liq_px": 69194.4375,
-   "stop": 58920.0,
-   "target": 56960.0,
-   "fees_paid": 3.375,
-   "funding_accrued": 0.2843,
-   "opened_at": "2026-11-30 12:03:42 MST",
-   "opened_ms": 1796065422815,
-   "last_check_ms": 1796076277112,
-   "mid_at_entry": 58270.5,
-   "funding_hourly_at_entry": 4.9385e-06,
-   "risk_usd_at_stop": 90.54,
-   "risk_pct_equity": 0.89,
-   "thesis": "Range breakdown: BTC 11:00 MST hour closed 58,261, below the 58.4-59.5k range floor (trigger set at 09:57). Decoupling lower vs rallying equities (SPX +1%, NDX +1.5%, @TiltMacro / @Jua__Team); X tone bearish (@_m2money next leg down, @DreadPirateDale 55-56k support test). Stop 58,920 above the broken 58.8-58.9k floor/10:00 open; target 57,000 (~2:1, top of the 57-57.5k demand zone per @MasudSharif0). Risk ~1% equity, medium conviction (breakdown volume only moderate).",
-   "conviction": "medium",
-   "mark": 58608.5,
-   "unrealized_pnl_usd": -43.51,
-   "exit": 58978.91999999999,
-   "closed_at": "2026-11-30 15:04:37 MST",
-   "exit_reason": "STOP hit (range since last check 58532.0-59164.0)",
-   "exit_fee": 3.4161,
-   "realized_pnl_usd": -97.88
-  },
-  {
-   "id": "P009",
-   "venue": "Hyperliquid perp",
-   "instrument": "BTC-PERP",
-   "coin": "BTC",
-   "side": "long",
-   "size": 0.110789,
-   "entry": 59572.692740440965,
-   "notional_usd": 6600.0,
-   "leverage": 5.0,
-   "margin_usd": 1320.0,
-   "est_liq_px": 48402.812852,
-   "stop": 59150.0,
-   "target": 60450.0,
-   "fees_paid": 2.97,
-   "funding_accrued": -0.2466,
-   "opened_at": "2026-11-30 16:59:13 MST",
-   "opened_ms": 1796083153382,
-   "last_check_ms": 1796093892126,
-   "mid_at_entry": 59569.5,
-   "funding_hourly_at_entry": 1.25e-05,
-   "risk_usd_at_stop": 52.77,
-   "risk_pct_equity": 0.52,
-   "thesis": "BTC range breakout: hourly close above 59.5k after a failed breakdown/bear trap at 57.8k; ETH/alts firming. Small size: mixed sentiment (Trump Media plans to sell unencumbered BTC, ETF outflows) and 59.9k resistance.",
-   "conviction": "low-medium",
-   "mark": 59451.5,
-   "unrealized_pnl_usd": -13.59,
-   "exit": 60450.0,
-   "closed_at": "2026-11-30 19:58:12 MST",
-   "exit_reason": "TARGET hit (range since last check 59335.0-60516.0)",
-   "exit_fee": 3.0137,
-   "realized_pnl_usd": 90.97
-  },
-  {
-   "id": "P010",
-   "venue": "Hyperliquid perp",
-   "instrument": "BTC-PERP",
-   "coin": "BTC",
-   "side": "long",
-   "size": 0.119819,
-   "entry": 60925.05891093131,
-   "notional_usd": 7300.0,
-   "leverage": 5.0,
-   "margin_usd": 1460.0,
-   "est_liq_px": 49501.610365,
-   "stop": 60750.0,
-   "target": 62100.0,
-   "fees_paid": 3.285,
-   "funding_accrued": -0.3943,
-   "opened_at": "2026-12-01 02:01:43 MST",
-   "opened_ms": 1796115703976,
-   "last_check_ms": 1796133891395,
-   "mid_at_entry": 60894.5,
-   "funding_hourly_at_entry": 1.25e-05,
-   "risk_usd_at_stop": 34.82,
-   "risk_pct_equity": 0.34,
-   "thesis": "Hourly close above the 60.75k trigger (01:00 MST closed 60,873, vol 3.0k vs 985 prior) breaking the multi-day 60.2-60.75k range. Short-liquidation clusters at 62-66k (X heatmap posts). Stop 60,390 under the 00:00/01:00 hourly lows; target 62,100 under the 11-27 62.2k high; first hurdle 61.0-61.1k. Headwinds: 10-day ETF outflow streak, MSTR dropped from MSCI, US ISM today. B-grade, 0.75% risk.",
-   "conviction": "medium-low (B)",
-   "mark": 61145.5,
-   "unrealized_pnl_usd": 26.04,
-   "adjustments": [
+      "ts": "2026-11-28 02:23:11 MST",
+      "equity": 9997.29,
+      "cash": 9997.49,
+      "open_positions": 3,
+      "note": "mark"
+    },
     {
-     "ts": "2026-12-01 04:05 MST",
-     "action": "stop tightened",
-     "from": 60390.0,
-     "to": 60750,
-     "reason": "03:00 hour closed 61,312 above the 61.0-61.3k hurdle; trail under the 02:00 hourly low 60,765"
+      "ts": "2026-11-28 02:28:37 MST",
+      "equity": 10004.62,
+      "cash": 9997.49,
+      "open_positions": 3,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 02:30:20 MST",
+      "equity": 10004.69,
+      "cash": 9997.49,
+      "open_positions": 3,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 02:31:40 MST",
+      "equity": 10002.17,
+      "cash": 9997.49,
+      "open_positions": 3,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 02:57:40 MST",
+      "equity": 10011.71,
+      "cash": 9997.49,
+      "open_positions": 3,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 02:57:48 MST",
+      "equity": 10012.17,
+      "cash": 9997.49,
+      "open_positions": 3,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 03:58:47 MST",
+      "equity": 10015.64,
+      "cash": 9997.49,
+      "open_positions": 3,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 05:06:07 MST",
+      "equity": 10000.54,
+      "cash": 9997.49,
+      "open_positions": 3,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 06:06:43 MST",
+      "equity": 10003.66,
+      "cash": 9997.49,
+      "open_positions": 3,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 07:05:09 MST",
+      "equity": 10014.62,
+      "cash": 9997.49,
+      "open_positions": 3,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 07:59:16 MST",
+      "equity": 10024.06,
+      "cash": 9997.49,
+      "open_positions": 3,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 09:07:16 MST",
+      "equity": 10030.47,
+      "cash": 9997.49,
+      "open_positions": 3,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 10:07:15 MST",
+      "equity": 10031.46,
+      "cash": 9997.49,
+      "open_positions": 3,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 11:05:22 MST",
+      "equity": 10043.76,
+      "cash": 9997.49,
+      "open_positions": 3,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 11:06:03 MST",
+      "equity": 10042.48,
+      "cash": 10023.44,
+      "open_positions": 3,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 12:01:48 MST",
+      "equity": 10040.17,
+      "cash": 10023.44,
+      "open_positions": 3,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 12:02:43 MST",
+      "equity": 10038.3,
+      "cash": 10022.99,
+      "open_positions": 4,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 12:57:57 MST",
+      "equity": 10015.3,
+      "cash": 10022.99,
+      "open_positions": 4,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 14:03:01 MST",
+      "equity": 10012.63,
+      "cash": 10022.99,
+      "open_positions": 4,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 14:03:23 MST",
+      "equity": 10013.39,
+      "cash": 9990.39,
+      "open_positions": 3,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 15:06:39 MST",
+      "equity": 10021.34,
+      "cash": 9990.39,
+      "open_positions": 3,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 15:58:43 MST",
+      "equity": 10017.89,
+      "cash": 9990.39,
+      "open_positions": 3,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 17:04:01 MST",
+      "equity": 10023.02,
+      "cash": 9990.39,
+      "open_positions": 3,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 18:02:47 MST",
+      "equity": 10038.94,
+      "cash": 10053.51,
+      "open_positions": 2,
+      "note": "P003 WLFI TARGET @ 0.015 pnl $63.02"
+    },
+    {
+      "ts": "2026-11-28 19:07:11 MST",
+      "equity": 10032.66,
+      "cash": 10053.51,
+      "open_positions": 2,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 20:05:18 MST",
+      "equity": 10038.52,
+      "cash": 10053.51,
+      "open_positions": 2,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 21:05:08 MST",
+      "equity": 10034.67,
+      "cash": 10053.51,
+      "open_positions": 2,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 21:59:36 MST",
+      "equity": 10030.37,
+      "cash": 10053.51,
+      "open_positions": 2,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-28 22:59:39 MST",
+      "equity": 10045.72,
+      "cash": 10053.51,
+      "open_positions": 2,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 00:06:50 MST",
+      "equity": 10038.06,
+      "cash": 10053.51,
+      "open_positions": 2,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 01:05:15 MST",
+      "equity": 10042.6,
+      "cash": 10053.51,
+      "open_positions": 2,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 02:03:38 MST",
+      "equity": 10059.72,
+      "cash": 10053.51,
+      "open_positions": 2,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 02:58:20 MST",
+      "equity": 10060.24,
+      "cash": 10053.51,
+      "open_positions": 2,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 03:57:57 MST",
+      "equity": 10061.6,
+      "cash": 10053.51,
+      "open_positions": 2,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 05:01:24 MST",
+      "equity": 10047.96,
+      "cash": 10073.51,
+      "open_positions": 1,
+      "note": "P001 ETH STOP @ 1639.64 pnl $18.52"
+    },
+    {
+      "ts": "2026-11-29 05:01:34 MST",
+      "equity": 10048.55,
+      "cash": 10073.51,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 06:03:50 MST",
+      "equity": 10060.48,
+      "cash": 10073.51,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 06:04:50 MST",
+      "equity": 10059.96,
+      "cash": 10073.51,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 07:04:40 MST",
+      "equity": 10074.63,
+      "cash": 10073.51,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 08:02:22 MST",
+      "equity": 10095.78,
+      "cash": 10073.51,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 09:07:02 MST",
+      "equity": 10119.49,
+      "cash": 10073.51,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 09:07:09 MST",
+      "equity": 10119.16,
+      "cash": 10073.51,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 10:03:33 MST",
+      "equity": 10136.34,
+      "cash": 10073.51,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 11:03:17 MST",
+      "equity": 10152.55,
+      "cash": 10073.51,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 11:59:47 MST",
+      "equity": 10152.55,
+      "cash": 10073.51,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 12:58:40 MST",
+      "equity": 10141.28,
+      "cash": 10141.28,
+      "open_positions": 0,
+      "note": "P002 HYPE STOP @ 65.6843 pnl $66.89"
+    },
+    {
+      "ts": "2026-11-29 14:03:33 MST",
+      "equity": 10141.28,
+      "cash": 10141.28,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 14:03:42 MST",
+      "equity": 10141.28,
+      "cash": 10141.28,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 14:59:52 MST",
+      "equity": 10141.28,
+      "cash": 10141.28,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 16:04:56 MST",
+      "equity": 10141.28,
+      "cash": 10141.28,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 17:01:47 MST",
+      "equity": 10141.28,
+      "cash": 10141.28,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 18:05:56 MST",
+      "equity": 10141.28,
+      "cash": 10141.28,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 18:58:28 MST",
+      "equity": 10141.28,
+      "cash": 10141.28,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 20:01:15 MST",
+      "equity": 10141.28,
+      "cash": 10141.28,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 21:06:07 MST",
+      "equity": 10141.28,
+      "cash": 10141.28,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 22:05:16 MST",
+      "equity": 10141.28,
+      "cash": 10141.28,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 23:04:42 MST",
+      "equity": 10141.28,
+      "cash": 10141.28,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-29 23:59:27 MST",
+      "equity": 10141.28,
+      "cash": 10141.28,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 00:59:34 MST",
+      "equity": 10141.28,
+      "cash": 10141.28,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 01:57:43 MST",
+      "equity": 10141.28,
+      "cash": 10141.28,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 03:05:34 MST",
+      "equity": 10141.28,
+      "cash": 10141.28,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 04:03:39 MST",
+      "equity": 10141.28,
+      "cash": 10141.28,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 04:57:32 MST",
+      "equity": 10141.28,
+      "cash": 10141.28,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 04:58:25 MST",
+      "equity": 10139.82,
+      "cash": 10139.89,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 06:01:14 MST",
+      "equity": 10137.1,
+      "cash": 10139.89,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 07:02:28 MST",
+      "equity": 10182.67,
+      "cash": 10139.89,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 08:07:54 MST",
+      "equity": 10189.45,
+      "cash": 10139.89,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 08:08:13 MST",
+      "equity": 10190.87,
+      "cash": 10139.89,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 08:08:40 MST",
+      "equity": 10193.31,
+      "cash": 10157.44,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 09:04:30 MST",
+      "equity": 10170.81,
+      "cash": 10157.44,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 09:57:20 MST",
+      "equity": 10154.87,
+      "cash": 10154.87,
+      "open_positions": 0,
+      "note": "P006 HYPE STOP @ 65.1651 pnl $-3.5"
+    },
+    {
+      "ts": "2026-11-30 11:07:04 MST",
+      "equity": 10154.87,
+      "cash": 10154.87,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 12:03:26 MST",
+      "equity": 10154.87,
+      "cash": 10154.87,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 12:03:46 MST",
+      "equity": 10151.31,
+      "cash": 10151.5,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 13:03:21 MST",
+      "equity": 10168.13,
+      "cash": 10151.5,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 14:04:16 MST",
+      "equity": 10107.99,
+      "cash": 10151.5,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 15:04:37 MST",
+      "equity": 10056.99,
+      "cash": 10056.99,
+      "open_positions": 0,
+      "note": "P008 BTC STOP @ 58978.9 pnl $-97.88"
+    },
+    {
+      "ts": "2026-11-30 15:59:30 MST",
+      "equity": 10056.99,
+      "cash": 10056.99,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 16:59:00 MST",
+      "equity": 10056.99,
+      "cash": 10056.99,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 16:59:32 MST",
+      "equity": 10054.33,
+      "cash": 10054.02,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 17:58:26 MST",
+      "equity": 10043.73,
+      "cash": 10054.02,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 18:57:54 MST",
+      "equity": 10040.43,
+      "cash": 10054.02,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 19:58:12 MST",
+      "equity": 10147.96,
+      "cash": 10147.96,
+      "open_positions": 0,
+      "note": "P009 BTC TARGET @ 60450 pnl $90.97"
+    },
+    {
+      "ts": "2026-11-30 21:04:53 MST",
+      "equity": 10147.96,
+      "cash": 10147.96,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 21:58:57 MST",
+      "equity": 10147.96,
+      "cash": 10147.96,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-11-30 23:01:22 MST",
+      "equity": 10147.96,
+      "cash": 10147.96,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 00:02:49 MST",
+      "equity": 10147.96,
+      "cash": 10147.96,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 01:04:04 MST",
+      "equity": 10147.96,
+      "cash": 10147.96,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 02:01:11 MST",
+      "equity": 10147.96,
+      "cash": 10147.96,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 03:01:36 MST",
+      "equity": 10147.27,
+      "cash": 10144.67,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 04:04:43 MST",
+      "equity": 10198.1,
+      "cash": 10144.67,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 05:01:37 MST",
+      "equity": 10180.4,
+      "cash": 10144.67,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 06:05:10 MST",
+      "equity": 10170.59,
+      "cash": 10144.67,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 06:05:17 MST",
+      "equity": 10170.71,
+      "cash": 10144.67,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 07:04:51 MST",
+      "equity": 10112.75,
+      "cash": 10112.75,
+      "open_positions": 0,
+      "note": "P010 BTC STOP @ 60689.2 pnl $-35.21"
+    },
+    {
+      "ts": "2026-12-01 08:01:42 MST",
+      "equity": 10112.75,
+      "cash": 10112.75,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 08:58:16 MST",
+      "equity": 10112.75,
+      "cash": 10112.75,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 08:58:37 MST",
+      "equity": 10110.84,
+      "cash": 10111.22,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 10:01:15 MST",
+      "equity": 10055.09,
+      "cash": 10111.22,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 10:57:11 MST",
+      "equity": 10039.67,
+      "cash": 10039.67,
+      "open_positions": 0,
+      "note": "P011 HYPE STOP @ 68.3316 pnl $-73.08"
+    },
+    {
+      "ts": "2026-12-01 10:57:27 MST",
+      "equity": 10039.67,
+      "cash": 10039.67,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 12:04:36 MST",
+      "equity": 10039.67,
+      "cash": 10039.67,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 12:05:04 MST",
+      "equity": 10036.73,
+      "cash": 10038.23,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 13:00:20 MST",
+      "equity": 9991.03,
+      "cash": 10038.23,
+      "open_positions": 1,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 14:00:42 MST",
+      "equity": 9939.66,
+      "cash": 9939.66,
+      "open_positions": 0,
+      "note": "P012 ZEC STOP @ 851.148 pnl $-100.01"
+    },
+    {
+      "ts": "2026-12-01 15:01:14 MST",
+      "equity": 9939.66,
+      "cash": 9939.66,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 16:02:31 MST",
+      "equity": 9939.66,
+      "cash": 9939.66,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 17:06:54 MST",
+      "equity": 9939.66,
+      "cash": 9939.66,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 18:05:09 MST",
+      "equity": 9939.66,
+      "cash": 9939.66,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 18:58:44 MST",
+      "equity": 9939.66,
+      "cash": 9939.66,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 20:06:31 MST",
+      "equity": 9939.66,
+      "cash": 9939.66,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 21:01:30 MST",
+      "equity": 9939.66,
+      "cash": 9939.66,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 22:01:40 MST",
+      "equity": 9939.66,
+      "cash": 9939.66,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-01 23:00:10 MST",
+      "equity": 9939.66,
+      "cash": 9939.66,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-02 00:03:07 MST",
+      "equity": 9939.66,
+      "cash": 9939.66,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-02 01:04:44 MST",
+      "equity": 9939.66,
+      "cash": 9939.66,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-02 01:05:33 MST",
+      "equity": 9935.36,
+      "cash": 9935.88,
+      "open_positions": 1,
+      "note": "mark"
     }
-   ],
-   "exit": 60689.25,
-   "closed_at": "2026-12-01 07:04:51 MST",
-   "exit_reason": "STOP hit (range since last check 60329.0-61206.0)",
-   "exit_fee": 3.2723,
-   "realized_pnl_usd": -35.21
+  ],
+  "risk_summary_at_open": {
+    "total_risk_to_stops_usd": 328.77,
+    "gross_notional_usd": 5570.0,
+    "margin_used_usd": 1635.0,
+    "net_delta_usd": -1670.0
   },
-  {
-   "id": "P011",
-   "venue": "Hyperliquid perp",
-   "instrument": "HYPE-PERP",
-   "coin": "HYPE",
-   "side": "long",
-   "size": 48.733355,
-   "entry": 69.76741026018503,
-   "notional_usd": 3400.0,
-   "leverage": 3.0,
-   "margin_usd": 1133.33,
-   "est_liq_px": 49.999977,
-   "stop": 68.4,
-   "target": 73.0,
-   "fees_paid": 1.53,
-   "funding_accrued": -0.0828,
-   "opened_at": "2026-12-01 08:58:29 MST",
-   "opened_ms": 1796140709883,
-   "last_check_ms": 1796147831061,
-   "mid_at_entry": 69.7935,
-   "funding_hourly_at_entry": 1.25e-05,
-   "risk_usd_at_stop": 69.7,
-   "risk_pct_equity": 0.69,
-   "thesis": "Planned dip-buy: HYPE flushed to 68.72 into the 68.5-69 support zone after the Fidelity Hyperliquid Fund (Delaware trust, per The Block) headline, held, and reclaimed 69.8. Structure: higher lows since the 56 double bottom; 07:00 1.2M-vol wick to 72.13 shows supply there. Stop 68.4 below the flush low; target 73.0 (just above 72.13, below the 75 key level). ISM 55.4 beat (benign). Headwinds: BTC whale 750 BTC short, ETF outflows. B-grade, ~0.75% risk.",
-   "conviction": "medium-low (B)",
-   "mark": 68.6165,
-   "unrealized_pnl_usd": -56.13,
-   "exit": 68.33160000000001,
-   "closed_at": "2026-12-01 10:57:11 MST",
-   "exit_reason": "STOP hit (range since last check 68.301-69.228)",
-   "exit_fee": 1.4985,
-   "realized_pnl_usd": -73.08
-  },
-  {
-   "id": "P012",
-   "venue": "Hyperliquid perp",
-   "instrument": "ZEC-PERP",
-   "coin": "ZEC",
-   "side": "long",
-   "size": 3.645551,
-   "entry": 877.7822096828891,
-   "notional_usd": 3200.0,
-   "leverage": 3.0,
-   "margin_usd": 1066.67,
-   "est_liq_px": 629.07725,
-   "stop": 852.0,
-   "target": 930.0,
-   "fees_paid": 1.44,
-   "funding_accrued": -0.0754,
-   "opened_at": "2026-12-01 12:04:56 MST",
-   "opened_ms": 1796151896906,
-   "last_check_ms": 1796158842398,
-   "mid_at_entry": 877.37,
-   "funding_hourly_at_entry": 1.25e-05,
-   "risk_usd_at_stop": 96.87,
-   "risk_pct_equity": 0.96,
-   "thesis": "Planned watch-list trigger fired: the 11:00 MST hour closed 867.9 above the 865.7 high on 32.1k volume (2x the 10:00 hour), breaking ZEC's multi-hour 832-866 range. Strongest relative strength on the board (+13.6% day, +19.5% week); X: @ApolloTradingHQ bull-flag breakout, 900 target. Stop 852 under the 11:00 breakout-hour low 853.4; target 930 (~2.1R); plan a partial into the 900 round number and a move to breakeven at +1R. Headwinds: extended day, macro risk-off (10Y above 5%, ETF outflows). B-grade, ~1% risk.",
-   "conviction": "medium (B)",
-   "mark": 864.845,
-   "unrealized_pnl_usd": -47.2,
-   "exit": 851.148,
-   "closed_at": "2026-12-01 14:00:42 MST",
-   "exit_reason": "STOP hit (range since last check 848.95-875.0)",
-   "exit_fee": 1.3963,
-   "realized_pnl_usd": -100.01
+  "daily_baselines": {
+    "2026-11-28": {
+      "equity": 10000.0,
+      "note": "Book opened 02:20 MST on Nov 28 (after midnight), so day-1 baseline = starting equity $10,000; target $10,100"
+    },
+    "2026-11-29": {
+      "equity": 10038.06,
+      "note": "Equity at first mark of the day, 00:06:50 MST (closest to local midnight); target $10,138.44"
+    },
+    "2026-11-30": {
+      "equity": 10141.28,
+      "note": "Equity at first mark of the day, 00:59:34 MST (book flat, unchanged since midnight); target $10,242.69"
+    },
+    "2026-12-01": {
+      "equity": 10147.96,
+      "note": "Equity at first mark of the day, 00:02:49 MST (book flat, unchanged since midnight); target $10,249.44"
+    },
+    "2026-12-02": {
+      "equity": 9939.66,
+      "note": "Equity at first mark of the day, 00:03:07 MST (book flat, unchanged since midnight); target $10,039.06"
+    }
   }
- ],
- "equity_history": [
-  {
-   "ts": "2026-11-28 02:22:36 MST",
-   "equity": 10000.0,
-   "cash": 10000.0,
-   "open_positions": 0,
-   "note": "book opened"
-  },
-  {
-   "ts": "2026-11-28 02:23:11 MST",
-   "equity": 9997.29,
-   "cash": 9997.49,
-   "open_positions": 3,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 02:28:37 MST",
-   "equity": 10004.62,
-   "cash": 9997.49,
-   "open_positions": 3,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 02:30:20 MST",
-   "equity": 10004.69,
-   "cash": 9997.49,
-   "open_positions": 3,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 02:31:40 MST",
-   "equity": 10002.17,
-   "cash": 9997.49,
-   "open_positions": 3,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 02:57:40 MST",
-   "equity": 10011.71,
-   "cash": 9997.49,
-   "open_positions": 3,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 02:57:48 MST",
-   "equity": 10012.17,
-   "cash": 9997.49,
-   "open_positions": 3,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 03:58:47 MST",
-   "equity": 10015.64,
-   "cash": 9997.49,
-   "open_positions": 3,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 05:06:07 MST",
-   "equity": 10000.54,
-   "cash": 9997.49,
-   "open_positions": 3,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 06:06:43 MST",
-   "equity": 10003.66,
-   "cash": 9997.49,
-   "open_positions": 3,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 07:05:09 MST",
-   "equity": 10014.62,
-   "cash": 9997.49,
-   "open_positions": 3,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 07:59:16 MST",
-   "equity": 10024.06,
-   "cash": 9997.49,
-   "open_positions": 3,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 09:07:16 MST",
-   "equity": 10030.47,
-   "cash": 9997.49,
-   "open_positions": 3,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 10:07:15 MST",
-   "equity": 10031.46,
-   "cash": 9997.49,
-   "open_positions": 3,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 11:05:22 MST",
-   "equity": 10043.76,
-   "cash": 9997.49,
-   "open_positions": 3,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 11:06:03 MST",
-   "equity": 10042.48,
-   "cash": 10023.44,
-   "open_positions": 3,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 12:01:48 MST",
-   "equity": 10040.17,
-   "cash": 10023.44,
-   "open_positions": 3,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 12:02:43 MST",
-   "equity": 10038.3,
-   "cash": 10022.99,
-   "open_positions": 4,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 12:57:57 MST",
-   "equity": 10015.3,
-   "cash": 10022.99,
-   "open_positions": 4,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 14:03:01 MST",
-   "equity": 10012.63,
-   "cash": 10022.99,
-   "open_positions": 4,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 14:03:23 MST",
-   "equity": 10013.39,
-   "cash": 9990.39,
-   "open_positions": 3,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 15:06:39 MST",
-   "equity": 10021.34,
-   "cash": 9990.39,
-   "open_positions": 3,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 15:58:43 MST",
-   "equity": 10017.89,
-   "cash": 9990.39,
-   "open_positions": 3,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 17:04:01 MST",
-   "equity": 10023.02,
-   "cash": 9990.39,
-   "open_positions": 3,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 18:02:47 MST",
-   "equity": 10038.94,
-   "cash": 10053.51,
-   "open_positions": 2,
-   "note": "P003 WLFI TARGET @ 0.015 pnl $63.02"
-  },
-  {
-   "ts": "2026-11-28 19:07:11 MST",
-   "equity": 10032.66,
-   "cash": 10053.51,
-   "open_positions": 2,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 20:05:18 MST",
-   "equity": 10038.52,
-   "cash": 10053.51,
-   "open_positions": 2,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 21:05:08 MST",
-   "equity": 10034.67,
-   "cash": 10053.51,
-   "open_positions": 2,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 21:59:36 MST",
-   "equity": 10030.37,
-   "cash": 10053.51,
-   "open_positions": 2,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-28 22:59:39 MST",
-   "equity": 10045.72,
-   "cash": 10053.51,
-   "open_positions": 2,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 00:06:50 MST",
-   "equity": 10038.06,
-   "cash": 10053.51,
-   "open_positions": 2,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 01:05:15 MST",
-   "equity": 10042.6,
-   "cash": 10053.51,
-   "open_positions": 2,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 02:03:38 MST",
-   "equity": 10059.72,
-   "cash": 10053.51,
-   "open_positions": 2,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 02:58:20 MST",
-   "equity": 10060.24,
-   "cash": 10053.51,
-   "open_positions": 2,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 03:57:57 MST",
-   "equity": 10061.6,
-   "cash": 10053.51,
-   "open_positions": 2,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 05:01:24 MST",
-   "equity": 10047.96,
-   "cash": 10073.51,
-   "open_positions": 1,
-   "note": "P001 ETH STOP @ 1639.64 pnl $18.52"
-  },
-  {
-   "ts": "2026-11-29 05:01:34 MST",
-   "equity": 10048.55,
-   "cash": 10073.51,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 06:03:50 MST",
-   "equity": 10060.48,
-   "cash": 10073.51,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 06:04:50 MST",
-   "equity": 10059.96,
-   "cash": 10073.51,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 07:04:40 MST",
-   "equity": 10074.63,
-   "cash": 10073.51,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 08:02:22 MST",
-   "equity": 10095.78,
-   "cash": 10073.51,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 09:07:02 MST",
-   "equity": 10119.49,
-   "cash": 10073.51,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 09:07:09 MST",
-   "equity": 10119.16,
-   "cash": 10073.51,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 10:03:33 MST",
-   "equity": 10136.34,
-   "cash": 10073.51,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 11:03:17 MST",
-   "equity": 10152.55,
-   "cash": 10073.51,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 11:59:47 MST",
-   "equity": 10152.55,
-   "cash": 10073.51,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 12:58:40 MST",
-   "equity": 10141.28,
-   "cash": 10141.28,
-   "open_positions": 0,
-   "note": "P002 HYPE STOP @ 65.6843 pnl $66.89"
-  },
-  {
-   "ts": "2026-11-29 14:03:33 MST",
-   "equity": 10141.28,
-   "cash": 10141.28,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 14:03:42 MST",
-   "equity": 10141.28,
-   "cash": 10141.28,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 14:59:52 MST",
-   "equity": 10141.28,
-   "cash": 10141.28,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 16:04:56 MST",
-   "equity": 10141.28,
-   "cash": 10141.28,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 17:01:47 MST",
-   "equity": 10141.28,
-   "cash": 10141.28,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 18:05:56 MST",
-   "equity": 10141.28,
-   "cash": 10141.28,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 18:58:28 MST",
-   "equity": 10141.28,
-   "cash": 10141.28,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 20:01:15 MST",
-   "equity": 10141.28,
-   "cash": 10141.28,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 21:06:07 MST",
-   "equity": 10141.28,
-   "cash": 10141.28,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 22:05:16 MST",
-   "equity": 10141.28,
-   "cash": 10141.28,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 23:04:42 MST",
-   "equity": 10141.28,
-   "cash": 10141.28,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-29 23:59:27 MST",
-   "equity": 10141.28,
-   "cash": 10141.28,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 00:59:34 MST",
-   "equity": 10141.28,
-   "cash": 10141.28,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 01:57:43 MST",
-   "equity": 10141.28,
-   "cash": 10141.28,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 03:05:34 MST",
-   "equity": 10141.28,
-   "cash": 10141.28,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 04:03:39 MST",
-   "equity": 10141.28,
-   "cash": 10141.28,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 04:57:32 MST",
-   "equity": 10141.28,
-   "cash": 10141.28,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 04:58:25 MST",
-   "equity": 10139.82,
-   "cash": 10139.89,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 06:01:14 MST",
-   "equity": 10137.1,
-   "cash": 10139.89,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 07:02:28 MST",
-   "equity": 10182.67,
-   "cash": 10139.89,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 08:07:54 MST",
-   "equity": 10189.45,
-   "cash": 10139.89,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 08:08:13 MST",
-   "equity": 10190.87,
-   "cash": 10139.89,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 08:08:40 MST",
-   "equity": 10193.31,
-   "cash": 10157.44,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 09:04:30 MST",
-   "equity": 10170.81,
-   "cash": 10157.44,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 09:57:20 MST",
-   "equity": 10154.87,
-   "cash": 10154.87,
-   "open_positions": 0,
-   "note": "P006 HYPE STOP @ 65.1651 pnl $-3.5"
-  },
-  {
-   "ts": "2026-11-30 11:07:04 MST",
-   "equity": 10154.87,
-   "cash": 10154.87,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 12:03:26 MST",
-   "equity": 10154.87,
-   "cash": 10154.87,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 12:03:46 MST",
-   "equity": 10151.31,
-   "cash": 10151.5,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 13:03:21 MST",
-   "equity": 10168.13,
-   "cash": 10151.5,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 14:04:16 MST",
-   "equity": 10107.99,
-   "cash": 10151.5,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 15:04:37 MST",
-   "equity": 10056.99,
-   "cash": 10056.99,
-   "open_positions": 0,
-   "note": "P008 BTC STOP @ 58978.9 pnl $-97.88"
-  },
-  {
-   "ts": "2026-11-30 15:59:30 MST",
-   "equity": 10056.99,
-   "cash": 10056.99,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 16:59:00 MST",
-   "equity": 10056.99,
-   "cash": 10056.99,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 16:59:32 MST",
-   "equity": 10054.33,
-   "cash": 10054.02,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 17:58:26 MST",
-   "equity": 10043.73,
-   "cash": 10054.02,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 18:57:54 MST",
-   "equity": 10040.43,
-   "cash": 10054.02,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 19:58:12 MST",
-   "equity": 10147.96,
-   "cash": 10147.96,
-   "open_positions": 0,
-   "note": "P009 BTC TARGET @ 60450 pnl $90.97"
-  },
-  {
-   "ts": "2026-11-30 21:04:53 MST",
-   "equity": 10147.96,
-   "cash": 10147.96,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 21:58:57 MST",
-   "equity": 10147.96,
-   "cash": 10147.96,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-11-30 23:01:22 MST",
-   "equity": 10147.96,
-   "cash": 10147.96,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 00:02:49 MST",
-   "equity": 10147.96,
-   "cash": 10147.96,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 01:04:04 MST",
-   "equity": 10147.96,
-   "cash": 10147.96,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 02:01:11 MST",
-   "equity": 10147.96,
-   "cash": 10147.96,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 03:01:36 MST",
-   "equity": 10147.27,
-   "cash": 10144.67,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 04:04:43 MST",
-   "equity": 10198.1,
-   "cash": 10144.67,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 05:01:37 MST",
-   "equity": 10180.4,
-   "cash": 10144.67,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 06:05:10 MST",
-   "equity": 10170.59,
-   "cash": 10144.67,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 06:05:17 MST",
-   "equity": 10170.71,
-   "cash": 10144.67,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 07:04:51 MST",
-   "equity": 10112.75,
-   "cash": 10112.75,
-   "open_positions": 0,
-   "note": "P010 BTC STOP @ 60689.2 pnl $-35.21"
-  },
-  {
-   "ts": "2026-12-01 08:01:42 MST",
-   "equity": 10112.75,
-   "cash": 10112.75,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 08:58:16 MST",
-   "equity": 10112.75,
-   "cash": 10112.75,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 08:58:37 MST",
-   "equity": 10110.84,
-   "cash": 10111.22,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 10:01:15 MST",
-   "equity": 10055.09,
-   "cash": 10111.22,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 10:57:11 MST",
-   "equity": 10039.67,
-   "cash": 10039.67,
-   "open_positions": 0,
-   "note": "P011 HYPE STOP @ 68.3316 pnl $-73.08"
-  },
-  {
-   "ts": "2026-12-01 10:57:27 MST",
-   "equity": 10039.67,
-   "cash": 10039.67,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 12:04:36 MST",
-   "equity": 10039.67,
-   "cash": 10039.67,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 12:05:04 MST",
-   "equity": 10036.73,
-   "cash": 10038.23,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 13:00:20 MST",
-   "equity": 9991.03,
-   "cash": 10038.23,
-   "open_positions": 1,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 14:00:42 MST",
-   "equity": 9939.66,
-   "cash": 9939.66,
-   "open_positions": 0,
-   "note": "P012 ZEC STOP @ 851.148 pnl $-100.01"
-  },
-  {
-   "ts": "2026-12-01 15:01:14 MST",
-   "equity": 9939.66,
-   "cash": 9939.66,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 16:02:31 MST",
-   "equity": 9939.66,
-   "cash": 9939.66,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 17:06:54 MST",
-   "equity": 9939.66,
-   "cash": 9939.66,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 18:05:09 MST",
-   "equity": 9939.66,
-   "cash": 9939.66,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 18:58:44 MST",
-   "equity": 9939.66,
-   "cash": 9939.66,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 20:06:31 MST",
-   "equity": 9939.66,
-   "cash": 9939.66,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 21:01:30 MST",
-   "equity": 9939.66,
-   "cash": 9939.66,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 22:01:40 MST",
-   "equity": 9939.66,
-   "cash": 9939.66,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-01 23:00:10 MST",
-   "equity": 9939.66,
-   "cash": 9939.66,
-   "open_positions": 0,
-   "note": "mark"
-  },
-  {
-   "ts": "2026-12-02 00:03:07 MST",
-   "equity": 9939.66,
-   "cash": 9939.66,
-   "open_positions": 0,
-   "note": "mark"
-  }
- ],
- "risk_summary_at_open": {
-  "total_risk_to_stops_usd": 328.77,
-  "gross_notional_usd": 5570.0,
-  "margin_used_usd": 1635.0,
-  "net_delta_usd": -1670.0
- },
- "daily_baselines": {
-  "2026-11-28": {
-   "equity": 10000.0,
-   "note": "Book opened 02:20 MST on Nov 28 (after midnight), so day-1 baseline = starting equity $10,000; target $10,100"
-  },
-  "2026-11-29": {
-   "equity": 10038.06,
-   "note": "Equity at first mark of the day, 00:06:50 MST (closest to local midnight); target $10,138.44"
-  },
-  "2026-11-30": {
-   "equity": 10141.28,
-   "note": "Equity at first mark of the day, 00:59:34 MST (book flat, unchanged since midnight); target $10,242.69"
-  },
-  "2026-12-01": {
-   "equity": 10147.96,
-   "note": "Equity at first mark of the day, 00:02:49 MST (book flat, unchanged since midnight); target $10,249.44"
-  },
-  "2026-12-02": {
-   "equity": 9939.66,
-   "note": "Equity at first mark of the day, 00:03:07 MST (book flat, unchanged since midnight); target $10,039.06"
-  }
- }
 }

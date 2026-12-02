@@ -1,29 +1,29 @@
 {
- "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-02 00:00 MST",
- "sentiment": [
-  {
-   "token": "BTC (flat)",
-   "sentiment": "Bearish",
-   "read": "BTC 59,836, range 59.7-60.3k. @JackStr42679640 (1.8k impr): 'THE WHALES KEEP DUMPING #BITCOIN'. @CaffeSatoshi: IBIT -$398.4M on Dec 1 (~$1.64B over five sessions) 'yet Bitcoin is holding around $59,600'.",
-   "as_of": "2026-12-02 00:00 MST"
-  },
-  {
-   "token": "ZEC (watch)",
-   "sentiment": "Mixed",
-   "read": "ZEC 799.9 (-5.2% on HL 24h), pinned at 800 on thin volume. @cryptowithgopal (261 impr): a possible 1H triple bottom, support $660-680, neckline ~$920. Short only on a failed 800-810 retest with volume.",
-   "as_of": "2026-12-02 00:00 MST"
-  },
-  {
-   "token": "WLFI (watch)",
-   "sentiment": "Bearish",
-   "read": "WLFI 0.014292. @CCBBTC: ~70% drop in a week may trigger congressional investigations. @LIQPRODIGY: no more WLFI as collateral; one $7.43M USD1 loan left. No entry.",
-   "as_of": "2026-12-02 00:00 MST"
-  }
- ],
- "market_read": [
-  "Dec 2: baseline $9,939.66, target $10,039.06; the day is +0.00% (the -3% halt is at $9,641.47). Long-run curve (day 4) $10,406.04; the book is $466.38 below it.",
-  "The book is flat. BTC is range-bound below 60k while ETF outflows continue; alts are red on 24h (NEAR -5.3%, ZEC -5.2%).",
-  "Watching for a ZEC short on a failed 800-810 retest, and for BTC range breaks. A-grade setups only, sized from the framework."
- ]
+  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
+  "updated": "2026-12-02 01:05 MST",
+  "sentiment": [
+    {
+      "token": "BTC (long P013)",
+      "sentiment": "Mixed",
+      "read": "BTC 60,483, breaking out of the 59.5-60.3k range. @MandoCT (20.8k impr): hedge funds slashed BTC shorts, 'don't read that as an automatic buy signal'. @freeearningidea: short-liq clusters at $62k-$66k. @CaffeSatoshi: IBIT -$398.4M on Dec 1 (~$1.64B over 5 sessions).",
+      "as_of": "2026-12-02 01:05 MST"
+    },
+    {
+      "token": "ZEC (watch)",
+      "sentiment": "Mildly bullish",
+      "read": "ZEC 811.5, reclaimed 800 on thin volume. @cryptodotnews (1.5k impr): Zcash Foundation released Zebra 7.2.0 with security fixes. The short setup is shelved.",
+      "as_of": "2026-12-02 01:05 MST"
+    },
+    {
+      "token": "WLFI (watch)",
+      "sentiment": "Bearish",
+      "read": "WLFI 0.014335 (+6.7%). @BeaconDesk / @The_NewsCrypto: the OCC will examine World Liberty's USD1 after the depeg to $0.94; Dolomite debt was repaid. OI is $8M, too thin to trade.",
+      "as_of": "2026-12-02 01:05 MST"
+    }
+  ],
+  "market_read": [
+    "Dec 2: baseline $9,939.66, target $10,039.06; the day is -0.04% (the -3% halt is at $9,641.47). Long-run curve (day 4) $10,406.04; the book is $470.68 below it.",
+    "BTC broke out of its overnight 59.5-60.3k range (high 60,743), with ETH leading on ~8x normal hourly volume. A tactical long (P013, 0.82% risk) targets 61.7k, below the 62k short-liq cluster.",
+    "The macro backdrop is still heavy: IBIT outflows (~$1.64B over 5 sessions) and extreme fear. The stop goes to breakeven at +1R."
+  ]
 }
