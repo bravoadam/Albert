@@ -1,29 +1,29 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-02 01:59 MST",
+  "updated": "2026-12-02 03:05 MST",
   "sentiment": [
     {
       "token": "BTC (flat)",
-      "sentiment": "Mixed/Bearish",
-      "read": "BTC 60,054; the breakout to 60,743 failed and P013 was stopped at 59,880. @Lcxxx_Lee: 'Sixty thousand lasted less than a day'. @freeearningidea (802 impr): short-liq clusters $62-66k, thin below $58k.",
-      "as_of": "2026-12-02 01:59 MST"
+      "sentiment": "Bearish",
+      "read": "BTC 59,683, drifting toward the 59.5k range low. @raintures (1.4k impr): US spot ETFs hold 1.203M BTC, 'lowest balance since May 2025'. @BiconomyCom: record $6.2B November ETF outflows. @yuki_eliot: spot buyers absorbing near $60k.",
+      "as_of": "2026-12-02 03:05 MST"
     },
     {
       "token": "ZEC (watch)",
-      "sentiment": "Mildly bullish",
-      "read": "ZEC 805.9, chopping at 802-816. @CryptoNewsHntrs: Zebra 7.2.0 with 3 security fixes, node operators urged to upgrade.",
-      "as_of": "2026-12-02 01:59 MST"
+      "sentiment": "Mixed",
+      "read": "ZEC 798.5, back below 800 on thin volume. @crypto_banter (2.9k impr): the ecosystem backs 20-second blocks for NU 7.1. @The_NewsCrypto: the Zinder indexer is live.",
+      "as_of": "2026-12-02 03:05 MST"
     },
     {
-      "token": "WLFI (watch)",
-      "sentiment": "Bearish",
-      "read": "WLFI 0.014132 (+5.7%). @crypto_banter (4.8k impr): the OCC will examine World Liberty's USD1 after the depeg. Relief bounce on $8M OI, too thin to trade.",
-      "as_of": "2026-12-02 01:59 MST"
+      "token": "NEAR (watch)",
+      "sentiment": "Neutral",
+      "read": "NEAR 3.069 (-7.1% 24h). No bearish catalyst found on X; @_0xBenjamin: NEAR DeFi TVL above $150M, +10% on the week. Looks beta-driven.",
+      "as_of": "2026-12-02 03:05 MST"
     }
   ],
   "market_read": [
     "Dec 2: baseline $9,939.66, target $10,039.06; the day is -0.90% (the -3% halt is at $9,641.47). Long-run curve (day 4) $10,406.04; the book is $555.84 below it.",
-    "P013 BTC long was stopped at 59,880 (-$89.46): the 60.7k breakout reversed within the hour.",
-    "The book is flat. BTC is back in its 59.5-60.3k chop, so: no revenge trades. Wait for a held reclaim above 60.3k on volume, or a breakdown below 59.5k."
+    "The book is flat. BTC is fading back to the bottom of its 59.5-60.3k range after the failed 60.7k breakout. A short only on a 1h close below 59.5k with volume.",
+    "ETF flows are still heavy (record $6.2B November outflows); alts are weak (NEAR -7%, ZEC -5%, HYPE -5%)."
   ]
 }

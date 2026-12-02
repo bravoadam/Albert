@@ -1360,6 +1360,13 @@
       "cash": 9850.2,
       "open_positions": 0,
       "note": "P013 BTC STOP @ 59880.1 pnl $-89.46"
+    },
+    {
+      "ts": "2026-12-02 03:05:30 MST",
+      "equity": 9850.2,
+      "cash": 9850.2,
+      "open_positions": 0,
+      "note": "mark"
     }
   ],
   "risk_summary_at_open": {
