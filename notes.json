@@ -1,17 +1,17 @@
 {
  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-02 23:01 MST",
+ "updated": "2026-12-02 23:58 MST",
  "sentiment": [
   {
    "token": "BTC (flat, post-cascade)",
-   "sentiment": "Bearish, capitulation chatter",
-   "read": "56,844 after a long-liquidation cascade: the 22:00 hour fell 58,751 -> 56,779 and closed on the low on 14,686 BTC (~7x avg). OI eased $2.18B -> $2.16B (longs flushed); funding -0.0024%/h. @AshCrypto (35k impr): -$1,700 in 60 min, $200M in longs liquidated. @BullTheoryio (7.9k impr): $160M longs liquidated in the past hour. X News: daily RSI is on a record 21-day streak below 30; one report says a $190M ETF inflow ended the 10-day outflow streak (unconfirmed vs other reports).",
-   "as_of": "2026-12-02 23:01 MST"
+   "sentiment": "Bearish, split on a bottom",
+   "read": "56,961. The 23:00 hour swept to 56,038, bounced to 57,635 (tagging the 57.6k resistance zone) and faded to ~56.97k on 20.9k BTC, the biggest hour of the move. OI jumped $2.16B -> $2.33B and funding flipped back positive (+0.001%/h): fresh positioning, longs adding into the dip. @TiffanyFong (4.8k impr): '$56K Bitcoin'. @StoxaPulse (1.3k impr): calls 55k next, then 43k. @cryptowithgopal: falling-wedge support 55-56k. @Crypto_Potato: links the drop to US agencies warning about AI-discovered cryptography threats and says $250M+ was liquidated in an hour (not independently verified).",
+   "as_of": "2026-12-02 23:58 MST"
   }
  ],
  "market_read": [
-  "Regime 23:01 MST: BTC HIGH-VOLATILITY EVENT inside TRENDING DOWN. Breakdown confirmed (2nd hourly close below 58,760, 7x volume); 23:00 hour so far is consolidating 56,645-56,914. Broken range low 58,760 is now resistance; the cascade started from ~58.0-58.6k. ETH 1,586 (-5%), HYPE -8.4%, ZEC -7.6%, SOL -6.2%.",
-  "Dec 2: baseline $9,939.66, target $10,039.06; equity $9,823.56, the day closes about -1.17% (-3% halt at $9,641.47). Long-run curve (day 4) $10,406.04; the book is $582.48 below it. New baseline at midnight.",
-  "Flat: no shorting the low of a 7x-volume flush. Plan: let it settle, then short a bounce into 57.6-58.0k that rejects (stop above the bounce high / ~58.3k, target 56.6k then 55.5k, reduced 0.5% risk). No counter-trend longs."
+  "Regime 23:58 MST: BTC TRENDING DOWN, still HIGH-VOLATILITY. 23:00 hour range 56,038-57,635 (2.8%) on record volume; the bounce was rejected at the 57.6k resistance zone, but price is now mid-hour (56.96k). Resistance 57.6-58.0k, then 58.76k; support 56.0k, then 55-55.5k. OI +$165M with positive funding: longs are adding against the trend (fuel for another leg down if 56k breaks).",
+  "Dec 2 closes: baseline $9,939.66, target $10,039.06; equity $9,823.56, the day is -1.17%. Long-run curve (day 4) $10,406.04; the book is $582.48 below it. Dec 3 baseline is set at the next mark (book flat, $9,823.56).",
+  "Flat: a short from 56.96k with a stop above 57.65k only gets ~1.2:1 to 56.0k. Plan: short a retest of 57.4-57.6k that rejects (stop ~57.9k, target 56.1k then 55.5k, 0.5% risk), or a confirmed hourly close below 56.0k followed by a failed retest. No counter-trend longs."
  ]
 }
