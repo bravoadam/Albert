@@ -2,9 +2,39 @@
   "book": "Adam mock crypto paper-trading book (PAPER ONLY)",
   "base_currency": "USDT",
   "starting_equity": 10000.0,
-  "cash": 9823.557,
+  "cash": 9822.882,
   "created_at": "2026-11-28 02:22:36 MST",
-  "open_positions": [],
+  "open_positions": [
+    {
+      "id": "P015",
+      "venue": "Hyperliquid perp",
+      "instrument": "BTC-PERP",
+      "coin": "BTC",
+      "side": "short",
+      "size": 0.029159,
+      "entry": 51442.506,
+      "notional_usd": 1500.0,
+      "leverage": 5.0,
+      "margin_usd": 300.0,
+      "est_liq_px": 61087.975875,
+      "stop": 52650.0,
+      "target": 49700.0,
+      "fees_paid": 0.675,
+      "funding_accrued": 0.0001,
+      "opened_at": "2026-12-03 06:00:19 MST",
+      "opened_ms": 1796302819214,
+      "last_check_ms": 1796302879130,
+      "mid_at_entry": 51494.0,
+      "funding_hourly_at_entry": 1.25e-05,
+      "risk_usd_at_stop": 36.56,
+      "risk_pct_equity": 0.295,
+      "thesis": "[O007 stop_entry @ 51750.0] Re-arm of O003 (same levels, later expiry): continuation short on a break below the 51,889 event low in a TRENDING DOWN regime; stop back inside, target 49.7k below the round 50k. ~0.3% risk.",
+      "order_id": "O007",
+      "opened_by": "pending order O007",
+      "mark": 51411.5,
+      "unrealized_pnl_usd": 0.9
+    }
+  ],
   "closed_trades": [
     {
       "id": "P003",
@@ -1608,6 +1638,20 @@
       "cash": 9823.56,
       "open_positions": 0,
       "note": "mark"
+    },
+    {
+      "ts": "2026-12-03 06:00:17 MST",
+      "equity": 9823.56,
+      "cash": 9823.56,
+      "open_positions": 0,
+      "note": "mark"
+    },
+    {
+      "ts": "2026-12-03 06:01:19 MST",
+      "equity": 9823.79,
+      "cash": 9822.88,
+      "open_positions": 1,
+      "note": "mark"
     }
   ],
   "risk_summary_at_open": {
@@ -1775,11 +1819,13 @@
       "expires": "2026-12-03 08:01:44 MST",
       "expires_ms": 1796310104263,
       "reasoning": "Regime TRENDING DOWN (grinding): the 04:00 hour made a lower high at 53,187 and closed 52,482, below the 52.8k support, on below-average volume (7.8k BTC) with flat OI 2.18B, so not a key-level-break entry. Fade a retest of the broken 52.8-53.0k support; stop above the 53,187 lower high; target 51.95k ahead of the 51,889 low. ~0.5% risk.",
-      "status": "armed",
+      "status": "cancelled",
       "risk_usd": 48.59,
       "risk_pct_equity": 0.495,
       "rr": 3.33,
-      "live_at_placement": 52441.5
+      "live_at_placement": 52441.5,
+      "closed_at": "2026-12-03 06:01:15 MST",
+      "status_note": "Replaced: BTC broke the 51,889 low; the fade level moves down to a retest of 51.9-52.0k"
     },
     {
       "id": "O007",
@@ -1797,11 +1843,37 @@
       "expires": "2026-12-03 08:01:45 MST",
       "expires_ms": 1796310105373,
       "reasoning": "Re-arm of O003 (same levels, later expiry): continuation short on a break below the 51,889 event low in a TRENDING DOWN regime; stop back inside, target 49.7k below the round 50k. ~0.3% risk.",
-      "status": "armed",
+      "status": "filled",
       "risk_usd": 28.96,
       "risk_pct_equity": 0.295,
       "rr": 2.1,
-      "live_at_placement": 52441.5
+      "live_at_placement": 52441.5,
+      "closed_at": "2026-12-03 06:00:19 MST",
+      "fill_px": 51442.506,
+      "position_id": "P015",
+      "status_note": "filled as P015"
+    },
+    {
+      "id": "O008",
+      "created": "2026-12-03 06:01:17 MST",
+      "created_ms": 1796302877016,
+      "venue": "Hyperliquid perp",
+      "coin": "BTC",
+      "side": "short",
+      "type": "limit",
+      "trigger": 52000.0,
+      "notional_usd": 3650.0,
+      "leverage": 5.0,
+      "stop": 52650.0,
+      "target": 50500.0,
+      "expires": "2026-12-03 09:01:17 MST",
+      "expires_ms": 1796313677016,
+      "reasoning": "Add-on per the key-level rule: the 05:00 hour broke the 51,889 event low on 21.4k BTC (~2.5x avg) and closed 51,411. Short a retest of the broken 51.9-52.0k level that holds; stop above the 52,573 05:15 spike high (same as P015), target 50.5k ahead of the 50,823 low. ~0.5% risk.",
+      "status": "armed",
+      "risk_usd": 48.91,
+      "risk_pct_equity": 0.498,
+      "rr": 2.31,
+      "live_at_placement": 51417.5
     }
   ]
 }
