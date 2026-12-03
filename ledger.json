@@ -1695,6 +1695,13 @@
       "cash": 9723.88,
       "open_positions": 0,
       "note": "mark"
+    },
+    {
+      "ts": "2026-12-03 08:02:09 MST",
+      "equity": 9723.88,
+      "cash": 9723.88,
+      "open_positions": 0,
+      "note": "mark"
     }
   ],
   "risk_summary_at_open": {
@@ -1921,6 +1928,30 @@
       "fill_px": 52000.0,
       "position_id": "P016",
       "status_note": "filled as P016"
+    },
+    {
+      "id": "O009",
+      "created": "2026-12-03 08:03:10 MST",
+      "created_ms": 1796310190830,
+      "venue": "Hyperliquid perp",
+      "coin": "BTC",
+      "side": "short",
+      "type": "limit",
+      "trigger": 53650.0,
+      "notional_usd": 4000.0,
+      "leverage": 5.0,
+      "stop": 54200.0,
+      "target": 52200.0,
+      "expires": "2026-12-03 11:03:10 MST",
+      "expires_ms": 1796320990830,
+      "reasoning": "Regime BTC: RANGE/CHOP inside an HTF downtrend (LH 56.5k->54.0k). Range 50,823-53,849 after the failed 05:00 breakdown/squeeze. The 07:00 hour wicked to 53,849 and closed 52,789 (long upper-wick rejection under the 53.9-54.0k resistance, 28.7k BTC). Fade a retest of the range high: limit short 53,650, stop 54,200 above the 53,992/53,849 highs and 54k, target 52,200 (mid-range/52k support). Trend-aligned edge fade, ~0.5% risk, the day's 3rd and last allowed trade. X: fearful but bounce-buyers and a short-liq cluster 53-60k flagged (squeeze risk), hence the stop above 54k.",
+      "status": "armed",
+      "risk_usd": 44.61,
+      "risk_pct_equity": 0.459,
+      "rr": 2.64,
+      "live_at_placement": 52595.5
     }
-  ]
+  ],
+  "last_checked_ms": 1796310180000,
+  "last_checked": "2026-12-03 08:03:00 MST"
 }
