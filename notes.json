@@ -1,17 +1,17 @@
 {
  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-02 16:00 MST",
+ "updated": "2026-12-02 16:57 MST",
  "sentiment": [
   {
-   "token": "BTC (flat, watch 59.2k)",
-   "sentiment": "Mixed-bearish",
-   "read": "Second hourly close under 59.2k (59,182) but on lower volume and falling OI; now 59,102, above today's 58,953 low. @QmoCrypto (6.1k impr): 'it's a trap', stocks up while BTC falls. @breakoutprop (3.5k impr): bear bottoms land in the OTE fib zone, $39K-$58K. @CanarinhoFNC: 58k-65k support has held repeated breakdowns.",
-   "as_of": "2026-12-02 16:00 MST"
+   "token": "BTC (flat, short-the-pullback watch)",
+   "sentiment": "Bearish",
+   "read": "Breakdown confirmed: third hourly close under 59.2k, new low 58,760, volume and OI expanding; 58,878. @Cryptocratico: 10y yield >5%, ETF outflows 10 straight sessions. @CanarinhoFNC (1.2k impr): 6-year 58k-65k support has held repeated breakdowns. @finsends: re-distribution vs. accumulation debate.",
+   "as_of": "2026-12-02 16:57 MST"
   }
  ],
  "market_read": [
-  "Regime 16:00 MST: BTC RANGE/CHOP turning down. Two hourly closes just under 59.2k, but volume and OI are contracting, so the breakdown is unconfirmed. Levels: 58,953 / 59.2k / 59.42k. ETH 1,654 at its range low.",
+  "Regime 16:57 MST: BTC TRENDING DOWN intraday. Range low 59.2k broke with expanding volume and OI; low 58,760. Resistance 59.2k / 59.42k; support 58.76k then 58k. ETH broke to 1,636.",
   "Dec 2: baseline $9,939.66, target $10,039.06; equity $9,823.56, the day is -1.17% (-3% halt at $9,641.47). Long-run curve (day 4) $10,406.04; the book is $582.48 below it.",
-  "Flat. Two losers today, so only A-grade at 0.5% risk. Watch a rejected 59.2-59.4k retest short, or a 58.9k sweep-and-reclaim long."
+  "Flat: no chasing at the lows. Plan is to short a rejected pullback to 59.1-59.2k (stop >59.45k, target 58.4k/58.0k, 0.5% risk)."
  ]
 }
