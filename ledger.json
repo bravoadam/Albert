@@ -2,39 +2,9 @@
   "book": "Adam mock crypto paper-trading book (PAPER ONLY)",
   "base_currency": "USDT",
   "starting_equity": 10000.0,
-  "cash": 9767.9292,
+  "cash": 9747.0783,
   "created_at": "2026-11-28 02:22:36 MST",
-  "open_positions": [
-    {
-      "id": "P020",
-      "venue": "Hyperliquid perp",
-      "instrument": "HYPE-PERP",
-      "coin": "HYPE",
-      "side": "short",
-      "size": 23.267776,
-      "entry": 66.1,
-      "notional_usd": 1538.0,
-      "leverage": 5.0,
-      "margin_usd": 307.6,
-      "est_liq_px": 76.015,
-      "stop": 66.9,
-      "target": 61.7,
-      "fees_paid": 0.6921,
-      "funding_accrued": 0.0111,
-      "opened_at": "2026-12-03 14:23:00 MST",
-      "opened_ms": 1796332980000,
-      "last_check_ms": 1796335140286,
-      "mid_at_entry": 65.727,
-      "funding_hourly_at_entry": 1.25e-05,
-      "risk_usd_at_stop": 20.0,
-      "risk_pct_equity": 0.207,
-      "thesis": "[O013 limit @ 66.1] Range-edge mean reversion (Adam t23u): short HYPE near the 66.43 range high. Stop 66.90 just outside. Target mid 61.70 (range 57-66.4). Dec 3 cap lift.",
-      "order_id": "O013",
-      "opened_by": "pending order O013",
-      "mark": 65.272,
-      "unrealized_pnl_usd": 19.28
-    }
-  ],
+  "open_positions": [],
   "closed_trades": [
     {
       "id": "P003",
@@ -766,6 +736,41 @@
       "exit_reason": "STOP hit (1m candle 2026-12-03 14:23:00 MST h=1653.3 l=1643.2)",
       "exit_fee": 0.3636,
       "realized_pnl_usd": -12.82
+    },
+    {
+      "id": "P020",
+      "venue": "Hyperliquid perp",
+      "instrument": "HYPE-PERP",
+      "coin": "HYPE",
+      "side": "short",
+      "size": 23.267776,
+      "entry": 66.1,
+      "notional_usd": 1538.0,
+      "leverage": 5.0,
+      "margin_usd": 307.6,
+      "est_liq_px": 76.015,
+      "stop": 66.9,
+      "target": 61.7,
+      "fees_paid": 0.6921,
+      "funding_accrued": 0.0211,
+      "opened_at": "2026-12-03 14:23:00 MST",
+      "opened_ms": 1796332980000,
+      "last_check_ms": 1796337000000,
+      "mid_at_entry": 65.727,
+      "funding_hourly_at_entry": 1.25e-05,
+      "risk_usd_at_stop": 20.0,
+      "risk_pct_equity": 0.207,
+      "thesis": "[O013 limit @ 66.1] Range-edge mean reversion (Adam t23u): short HYPE near the 66.43 range high. Stop 66.90 just outside. Target mid 61.70 (range 57-66.4). Dec 3 cap lift.",
+      "order_id": "O013",
+      "opened_by": "pending order O013",
+      "mark": 65.272,
+      "unrealized_pnl_usd": 19.28,
+      "exit": 66.9669,
+      "closed_at": "2026-12-03 15:30:00 MST",
+      "closed_ms": 1796337000000,
+      "exit_reason": "STOP hit (1m candle 2026-12-03 15:30:00 MST h=67.01 l=66.327)",
+      "exit_fee": 0.7012,
+      "realized_pnl_usd": -21.54
     }
   ],
   "equity_history": [
@@ -1902,6 +1907,13 @@
       "cash": 9767.93,
       "open_positions": 1,
       "note": "gap 2696s backfill; O014 filled: P019 @ 1622 (2026-12-03 14:18:00 MST); P018 BTC TARGET @ 54400 pnl $106.21 (2026-12-03 14:23:00 MST); P019 ETH STOP @ 1646.64 pnl $-12.82 (2026-12-03 14:23:00 MST); O013 filled: P020 @ 66.1 (2026-12-03 14:23:00 MST)"
+    },
+    {
+      "ts": "2026-12-03 16:00:34 MST",
+      "equity": 9747.08,
+      "cash": 9747.08,
+      "open_positions": 0,
+      "note": "gap 3330s backfill; mark"
     }
   ],
   "risk_summary_at_open": {
@@ -2383,11 +2395,13 @@
       "expires": "2026-12-03 18:00:16 MST",
       "expires_ms": 1796346016345,
       "reasoning": "TRENDING UP pullback: ZEC 682->965 today; buy a pullback to the 890-905 breakout/consolidation shelf (12:00-13:00 lows 892/896), stop 878 under the shelf, target 960 retest of the 965 high.",
-      "status": "armed",
+      "status": "cancelled",
       "risk_usd": 24.76,
       "risk_pct_equity": 0.253,
       "rr": 2.42,
-      "live_at_placement": 936.77
+      "live_at_placement": 936.77,
+      "closed_at": "2026-12-03 16:01:07 MST",
+      "status_note": "ZEC trend moved up: new high 978.64, 15:00 low 934; 902 pullback no longer the nearest shelf. Replaced by O021."
     },
     {
       "id": "O020",
@@ -2410,8 +2424,52 @@
       "risk_pct_equity": 0.305,
       "rr": 2.11,
       "live_at_placement": 53787.5
+    },
+    {
+      "id": "O021",
+      "created": "2026-12-03 16:01:09 MST",
+      "created_ms": 1796338869218,
+      "venue": "Hyperliquid perp",
+      "coin": "ZEC",
+      "side": "long",
+      "type": "limit",
+      "trigger": 936.0,
+      "notional_usd": 1240.0,
+      "leverage": 3.0,
+      "stop": 918.0,
+      "target": 985.0,
+      "expires": "2026-12-03 19:01:09 MST",
+      "expires_ms": 1796349669217,
+      "reasoning": "TRENDING UP pullback: ZEC made a new high 978.64 (15:00), shelf 923-934 (14:00/15:00 lows). Buy 936, stop 918 under the shelf, target 985 above the high. Funding slightly negative (shorts paying).",
+      "status": "armed",
+      "risk_usd": 24.96,
+      "risk_pct_equity": 0.256,
+      "rr": 2.72,
+      "live_at_placement": 960.105
+    },
+    {
+      "id": "O022",
+      "created": "2026-12-03 16:01:10 MST",
+      "created_ms": 1796338870707,
+      "venue": "Hyperliquid perp",
+      "coin": "HYPE",
+      "side": "short",
+      "type": "limit",
+      "trigger": 66.95,
+      "notional_usd": 1700.0,
+      "leverage": 5.0,
+      "stop": 67.55,
+      "target": 65.3,
+      "expires": "2026-12-03 19:01:10 MST",
+      "expires_ms": 1796349670706,
+      "reasoning": "Range-top fade: HYPE range 57.00-67.01; 15:00 poked 67.01 (stopped P020) but closed 65.90 back inside on 0.81x volume. Short 66.95, stop 67.55 above the poke, target 65.30. RANGE/CHOP.",
+      "status": "armed",
+      "risk_usd": 16.77,
+      "risk_pct_equity": 0.172,
+      "rr": 2.75,
+      "live_at_placement": 65.9125
     }
   ],
-  "last_checked_ms": 1796335260000,
-  "last_checked": "2026-12-03 15:01:00 MST"
+  "last_checked_ms": 1796338860000,
+  "last_checked": "2026-12-03 16:01:00 MST"
 }

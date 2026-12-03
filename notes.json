@@ -1,43 +1,43 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-03 15:01 MST",
+  "updated": "2026-12-03 16:02 MST",
   "sentiment": [
     {
       "token": "BTC",
-      "sentiment": "fearful / squeeze-aware",
-      "read": "@freeearningidea (2.1k imp): short-liq leverage stacked above price; @Danny_Crypt12: $3.83B negative futures netflows below 51k; @8itcoiner: FUD liquidation hunt, squeeze next. Trade both edges.",
-      "as_of": "2026-12-03 15:01 MST"
+      "sentiment": "split / crowd short-leaning",
+      "read": "@QQQ275Soon (1.7k imp) wants to short the 54k bounce to 50k; @Zomorylshe (3.7k imp): liquidation hunt; @_yevr: JPMorgan says recovery could come. Fade 55k edge, buy dips.",
+      "as_of": "2026-12-03 16:02 MST"
     },
     {
       "token": "ETH",
-      "sentiment": "bullish relative strength",
-      "read": "@TrueGemHunter (1.2k imp): ETH/BTC +10% in a day to a 2-month high. Short only at the 1,660 range top, tight stop.",
-      "as_of": "2026-12-03 15:01 MST"
+      "sentiment": "bullish",
+      "read": "@TrueGemHunter (3.2k imp): ETH/BTC +10% to a 2-month high; @TerraHaberTr: BTC dominance falling.",
+      "as_of": "2026-12-03 16:02 MST"
     },
     {
       "token": "HYPE",
       "sentiment": "neutral",
-      "read": "@StalkHQ (2.2k imp) on top HL traders' positioning; no breaking news. Range-top short P020 neither confirmed nor broken.",
-      "as_of": "2026-12-03 15:01 MST"
+      "read": "@StalkHQ (2.7k imp) on top HL trader positioning; no breaking news. Range-top short re-armed at 66.95.",
+      "as_of": "2026-12-03 16:02 MST"
     },
     {
       "token": "SOL",
       "sentiment": "bearish-leaning",
-      "read": "@surfperps (4.9k imp): expects another leg down. Fade the 71.8 top, buy 66.5 support.",
-      "as_of": "2026-12-03 15:01 MST"
+      "read": "@surfperps (5.7k imp) calls for another leg down. Both edges armed.",
+      "as_of": "2026-12-03 16:02 MST"
     },
     {
       "token": "ZEC",
       "sentiment": "bullish",
-      "read": "Post-quantum narrative: @MacroBombastic (ZEC one of 3 majors up on quantum fear), @EarnCurve (quantum-resistant upgrade within weeks). Pullback long only.",
-      "as_of": "2026-12-03 15:01 MST"
+      "read": "@0xWhaleHL: breakout of 1-month average; @bowtiedplant_: only asset performing; top HYPE whales mostly not long ZEC (squeeze fuel). Pullback long armed.",
+      "as_of": "2026-12-03 16:02 MST"
     }
   ],
   "market_read": [
-    "Regime 15:00 MST: BTC RANGE/CHOP 50,823-55,055, live ~53,744 (higher low 51,138, 13:00-14:00 rally on ~1.8x vol, OI up to ~$2.48B). ETH RANGE/CHOP 1,565-1,664.5 (ETH/BTC strong). HYPE RANGE/CHOP 57.00-66.58. SOL RANGE/CHOP 62.34-71.77. ZEC TRENDING UP 683->965 (shelf 890-905). STRK +43% event, skipped.",
-    "Fills since 14:09: P018 BTC long hit target 54,400 (+$106.21); O014 ETH short filled 1,622 and stopped 1,646.64 (-$12.82); O013 HYPE short filled 66.10 -> P020 open.",
-    "Equity $9,787.21 (-0.37% on day vs baseline $9,823.56; +1% target $9,921.80; halt $9,528.85). 1%/day curve $10,510.10. Open+armed risk ~$198.9.",
-    "Adam override for Dec 3: cap lifted, trade both range edges. From Dec 4: 6 new trades/day."
+    "Regime 16:00 MST: BTC RANGE/CHOP 50,823-55,055, live ~53,560 (15:00 inside bar, 0.5x vol). ETH RANGE/CHOP 1,565-1,664.5, live ~1,630. HYPE RANGE/CHOP 57.00-67.01 (15:00 poke to 67.01 closed back inside). SOL RANGE/CHOP 62.34-71.48. ZEC TRENDING UP, new high 978.64, shelf 923-934.",
+    "Fill since 15:01: P020 HYPE short stopped 15:30 @ 66.97 (-$21.54) on the 67.01 wick. Book flat.",
+    "Equity $9,747.08 (-0.78% on day vs baseline $9,823.56; +1% target $9,921.80; halt $9,528.85). 1%/day curve $10,510.10. Armed risk ~$195.84.",
+    "New: O021 ZEC long limit 936 (trend pullback), O022 HYPE short limit 66.95 (range top). O019 cancelled. From Dec 4: 6 new trades/day."
   ],
   "armed_orders": [
     "O010",
@@ -47,7 +47,8 @@
     "O016",
     "O017",
     "O018",
-    "O019",
-    "O020"
+    "O020",
+    "O021",
+    "O022"
   ]
 }
