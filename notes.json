@@ -1,18 +1,18 @@
 {
  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-03 06:02 MST",
+ "updated": "2026-12-03 07:05 MST",
  "sentiment": [
   {
-   "token": "BTC (short P015 + add-on armed)",
-   "sentiment": "Fear / capitulation; bottom-callers emerging",
-   "read": "51,542 after breaking the 51,889 low to 50,823. @WhaleScan (9.9k impr): '$1,450,000,000 IN CRYPTO POSITIONS HAS BEEN LIQUIDATED IN THE LAST 24 HOURS!' @DragonCRYPTIQ26: 'may be searching for a local bottom around $50K\u2013$51K\u2026 watching $54.7K\u2013$55.9K for a possible liquidity sweep.' @AstroparkSeason: 'spot is bidding\u2026 bounce to 53k-54.4k while 50.8k holds.' The trend supports the short; squeeze risk is building.",
-   "as_of": "2026-12-03 06:02 MST"
+   "token": "BTC (flat; 2 shorts stopped out)",
+   "sentiment": "Fearful, but short-heavy positioning; bounce squeezed shorts",
+   "read": "52,736. The 50,823 low held, and BTC reclaimed 52k with OI +$370M. @MarchandCorne: '24h liquidations: $1.76B Longs: $1.61B. Shorts: $156M.' @bpaynews: 'traders opened more bets, not fewer.' @priitzzy: 'Is the bottom in?\u2026 the low has been swept.'",
+   "as_of": "2026-12-03 07:05 MST"
   }
  ],
  "market_read": [
-  "Regime 06:02 MST: BTC TRENDING DOWN, key-level break confirmed. The 05:00 hour broke 51,889, hit 50,823, and closed 51,411 on ~2.5x volume; OI flat 2.17B. Resistance 51.9-52.0k, then 52.57k; support 50.8k, then 50k.",
-  "Open: P015 BTC short $1,500 5x @ 51,442.5 (O007 filled late at 06:00 at the live price), stop 52,650, target 49,700. Armed: O008 BTC short limit @ 52,000, stop 52,650, target 50,500 (0.50% risk, expires 09:01). O006 cancelled.",
-  "Watcher issue: it didn't act on the 05:05 trigger cross (the process appears to have been paused); I restarted it at 06:01.",
-  "Dec 3: baseline $9,823.56, target $9,921.80; equity $9,823.79, the day is +0.00%. Long-run curve $10,510.10; the book is $686.31 below it."
+  "Regime 07:05 MST: BTC HIGH-VOL EVENT -> RANGE/CHOP (failed breakdown, squeeze). The 50,823 low held; reclaimed 51.9-52.0k; pressing 53.0k. OI 2.17B->2.54B. HTF still down. Range 50.8k-53.0k; resistance 53.9-54.0k.",
+  "Closed by the watcher at 07:03: P015 and P016 BTC shorts stopped @ 52,793 (stop 52,650), -$40.73 and -$58.94. The day is -1.01% with 2 losers. Flat, no armed orders.",
+  "Infra: the box is suspended between hourly runs, so the watcher only acts on wake, at live prices (late fills, stop slippage beyond the level). Pending orders are unreliable until that's fixed.",
+  "Dec 3: baseline $9,823.56, target $9,921.80; equity $9,723.88 (-1.01%). Long-run curve $10,510.10; the book is $786.22 below it."
  ]
 }
