@@ -1,11 +1,43 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-03 14:01 MST",
-  "sentiment": [],
-  "market_read": [
-    "Regime 14:01 MST: BTC RANGE/CHOP inside the 50.8k-55.1k range; the downtrend grind stalled. The 13:00 hour swept to 51,138 (it held above the 50.8k range low), ripped to 53,525 and closed 52,541 on 21.4k BTC (above average), with OI up $2.22B -> $2.41B, so new longs are adding. Resistance 53.5k, then 54.0k-55.1k; support 52.0k, then 51.1k and 50.8k.",
-    "No trades: Dec 3 has used 3 of 3 trades. No orders armed until the Dec 4 baseline. No positions, so no per-position X search.",
-    "Dec 3: baseline $9,823.56, target $9,921.80; equity $9,675.22 (-1.51%). Long-run curve $10,510.10; the book is $834.88 below it."
+  "updated": "2026-12-03 14:09 MST",
+  "sentiment": [
+    {
+      "token": "BTC",
+      "sentiment": "fearful / split",
+      "read": "Extreme-fear tape after the overnight flush to 50.8k (quantum-panic headlines, $1.5-1.86B liquidated). @WhaleTwits (8:43 AM MST, 16k imp) is calling a bull-trap roadmap 53k->49k->41k and warning not to buy bounces. @BlockDogg777 (9:18 AM, 6.3k imp) recapped the crash to 50,861 and $1.86B liquidated. @Angelofbitcoin (2:55 AM) called 52-53k a strong support and said he was accumulating. @Powderweb3 (5:35 AM) blamed NSA/post-quantum warnings and Elon 'Ur btc is safe (for now),' and said these levels may be long-term opportunities with high short-term vol. Positioning still leans cautious; this supports a range framework (buy dips, sell rips) more than chasing a short into the 13:00 bounce.",
+      "as_of": "2026-12-03 14:09 MST"
+    },
+    {
+      "token": "HYPE",
+      "sentiment": "shorts underwater / constructive",
+      "read": "@cryptoo_tor (9:56 AM MST, citing @how2onchain): after BTC's crash the average HYPE short on Hyperliquid is still underwater \u2014 5,269 shorts with average entry 62.55 vs HYPE then at 65.9. Fits not shorting HYPE mid-range; the short stays armed only at the 66.4 range high.",
+      "as_of": "2026-12-03 14:09 MST"
+    },
+    {
+      "token": "ZEC",
+      "sentiment": "bullish / relative-strength",
+      "read": "@TedHZhang (12:10 PM MST, 3.8k imp, 73k fol): BTC looks like a monthly head-and-shoulders while ZEC held its prior breakout and the 30/40-week and 10-month MAs. @hami8040 (9:56 AM) called a breakout above $900 and talked up a move toward $1,600 (already above $900 at ~925). @JackAdams66 said the weekly trend remains bullish. Earlier posts (@Mr_LeverageX, this morning) were stale from the 716-738 dip. No short at these highs.",
+      "as_of": "2026-12-03 14:09 MST"
+    },
+    {
+      "token": "ETH",
+      "sentiment": "follows BTC / range",
+      "read": "No standalone ETH catalyst in the search; ETH tracked the BTC 13:00 bounce (1,565->1,628) and faded to ~1,606. Treated as RANGE/CHOP with BTC. Short only armed at the 1,628 range high, not at mid-range.",
+      "as_of": "2026-12-03 14:09 MST"
+    }
   ],
-  "armed_orders": []
+  "market_read": [
+    "Adam override 14:02-14:03 MST: 3-trades/day cap lifted until Phoenix midnight; per-trade risk up to 1%; total open+armed risk capped at the room to the -3% halt ($9,528.85). Trade both edges of RANGE/CHOP (mean-reversion is today's priority).",
+    "Regime 14:09 MST: BTC RANGE/CHOP 50,823-55,055 (50.8k-55.1k), mid ~52.9k, live ~52,051. The 13:00 hour swept 51,138, ripped to 53,525, closed 52,541 on 21.4k BTC (vs 11.7k avg) with OI $2.22B->$2.41B; the 14:00 hour faded toward 52,050. Support 51,138 then 50,823; resistance 53,525 then 54.0k-55,055. HTF still down from 61k, but today's structure is a range. Did not short the bounce.",
+    "HYPE RANGE/CHOP 57.00-66.43, live ~63.68, mid 61.72. ETH RANGE/CHOP 1,480-1,628, live ~1,606, mid 1,554. SOL RANGE/CHOP 62.34-69.10, live ~68.00, near the high but no budget left to arm. ZEC TRENDING UP (682->946 since 05:00, holding 890-946, live ~925); not a range fade, no short, no pullback entry yet. STRK +44% is a HIGH-VOLATILITY EVENT, left alone.",
+    "Opened P018 BTC long $2,429 5x @ 52,075, stop 51,050, target 54,400, risk $50.00 (0.52%). Armed O010-O014 (both edges of BTC and HYPE, ETH short at range high), expire 18:09 MST. Total open+armed risk $146.00. Watcher healthy (pid 821773, candle-walk backfill). Equity $9,673.03 (-1.53% vs Dec 3 baseline $9,823.56; halt $9,528.85). Long-run 1%/day curve $10,510.10."
+  ],
+  "armed_orders": [
+    "O010",
+    "O011",
+    "O012",
+    "O013",
+    "O014"
+  ]
 }
