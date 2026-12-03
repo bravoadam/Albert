@@ -1,17 +1,17 @@
 {
  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-03 04:01 MST",
+ "updated": "2026-12-03 05:02 MST",
  "sentiment": [
   {
    "token": "BTC (flat, 2 short orders armed)",
-   "sentiment": "Bearish, fear-driven; bounce-sellers dominate",
-   "read": "52,915. The 03:00 bounce failed at 53,992 (lower high). @Mr_LeverageX (1.6k impr): 'BITCOIN JUST BOUNCED\u2026 I'M NOT BUYING IT\u2026 The old 2026 low at 55,130 is now the ceiling.' @seth_fin (5.1k impr): 'Bitcoin's curve hasn't been shown to be broken, but it hasn't been cleared either.' @0xReflection (11.9k impr): 'AI BROKE CRYPTO' explainer of the NSA/CISA advisory.",
-   "as_of": "2026-12-03 04:01 MST"
+   "sentiment": "Bearish, extreme fear / capitulation headlines",
+   "read": "52,489, grinding lower (lower high 53,187). @WhaleScan (2.1k impr): '$1,450,000,000 IN CRYPTO POSITIONS HAS BEEN LIQUIDATED IN THE LAST 24 HOURS!' @AirdropAlertAAD (2.4k impr): 'lowest price since September 2024.' @CryptoNobler (14.5k impr): the dump is 'NOT because of the quantum-resistant security'.",
+   "as_of": "2026-12-03 05:02 MST"
   }
  ],
  "market_read": [
-  "Regime 04:01 MST: BTC TRENDING DOWN (bear flag after the 02:00 flush). Lower high 53,992, closing ~52.9k on above-average volume; OI rebuilding 2.09B->2.18B, funding flat. Resistance 53.9-54.0k, then 55.0-55.9k; support 52.8k, 51,889, 50k.",
-  "Armed: O003 BTC short stop-entry @ 51,750, stop 52,650, target 49,700 (0.29% risk, expires 06:07); O005 BTC short limit @ 53,900, stop 54,350, target 52,000 (0.49% risk, expires 07:00). O004 (55k) cancelled. The watcher is running.",
+  "Regime 05:02 MST: BTC TRENDING DOWN (slow grind). The 04:00 hour made a lower high at 53,187 and closed 52,482, below 52.8k, on below-average volume with flat OI 2.18B, so not a key-level-break entry. Resistance 52.8-53.2k, then 53.9-54.0k; support 52.4k, 51,889, 50k.",
+  "Armed: O006 BTC short limit @ 52,950, stop 53,250, target 51,950 (0.50% risk); O007 BTC short stop-entry @ 51,750, stop 52,650, target 49,700 (0.29% risk). Both expire 08:01 MST. The watcher is running.",
   "Dec 3: baseline $9,823.56, target $9,921.80; equity $9,823.56, the day is 0.00%. Long-run curve $10,510.10; the book is $686.54 below it."
  ]
 }
