@@ -1587,6 +1587,13 @@
       "cash": 9823.56,
       "open_positions": 0,
       "note": "mark"
+    },
+    {
+      "ts": "2026-12-03 03:06:22 MST",
+      "equity": 9823.56,
+      "cash": 9823.56,
+      "open_positions": 0,
+      "note": "mark"
     }
   ],
   "risk_summary_at_open": {
@@ -1620,5 +1627,6 @@
       "equity": 9823.56,
       "note": "Equity at first mark of the day, 00:57:21 MST (book flat, unchanged since midnight); target $9,921.80"
     }
-  }
+  },
+  "pending_orders": []
 }
