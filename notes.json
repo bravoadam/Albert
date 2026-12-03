@@ -1,17 +1,17 @@
 {
-  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-03 03:11 MST",
-  "sentiment": [
-    {
-      "token": "BTC (flat, 2 short orders armed)",
-      "sentiment": "Bearish / panic, starting to split (quantum scare + long squeeze)",
-      "read": "53,591 after a flush to 51,889 (02:00 hour, 33.7k BTC, OI -$300M). @mazwhale: '$698.3 million in $BTC long positions were liquidated as price fell from $60,203 to a low of $53,456.' @MBxxvv (12.5k impr) and @satoxis (6.3k impr): BIP-360 co-author Hunter Beast says he is selling BTC. Pushback from @Marsmensch (1.8k impr): the quantum panic is 'OVERBLOWN'; the NSA advisory doesn't mention Bitcoin. Dip buyers are calling 52-53k support.",
-      "as_of": "2026-12-03 03:08 MST"
-    }
-  ],
-  "market_read": [
-    "Regime 03:08 MST: BTC TRENDING DOWN + HIGH-VOL EVENT (liquidation cascade). The 02:00 hour broke 55.8k and flushed to 51,889 on ~4x volume; OI fell 2.39B->2.09B; funding slightly negative. Bouncing at 53.6k on light volume. Resistance 54.6k, then 55.0-55.9k; support 52.8k, 51,889, 50k. ETH 1,536 (low 1,505).",
-    "Armed: O003 BTC short stop-entry @ 51,750, stop 52,650, target 49,700 (0.29% risk); O004 BTC short limit @ 55,000, stop 55,950, target 52,900 (0.50% risk). Both expire 06:07 MST. The watcher is running.",
-    "Dec 3: baseline $9,823.56, target $9,921.80; equity $9,823.56, the day is 0.00% (-3% halt at $9,528.85). Long-run curve (day 5) $10,510.10; the book is $686.54 below it."
-  ]
+ "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
+ "updated": "2026-12-03 04:01 MST",
+ "sentiment": [
+  {
+   "token": "BTC (flat, 2 short orders armed)",
+   "sentiment": "Bearish, fear-driven; bounce-sellers dominate",
+   "read": "52,915. The 03:00 bounce failed at 53,992 (lower high). @Mr_LeverageX (1.6k impr): 'BITCOIN JUST BOUNCED\u2026 I'M NOT BUYING IT\u2026 The old 2026 low at 55,130 is now the ceiling.' @seth_fin (5.1k impr): 'Bitcoin's curve hasn't been shown to be broken, but it hasn't been cleared either.' @0xReflection (11.9k impr): 'AI BROKE CRYPTO' explainer of the NSA/CISA advisory.",
+   "as_of": "2026-12-03 04:01 MST"
+  }
+ ],
+ "market_read": [
+  "Regime 04:01 MST: BTC TRENDING DOWN (bear flag after the 02:00 flush). Lower high 53,992, closing ~52.9k on above-average volume; OI rebuilding 2.09B->2.18B, funding flat. Resistance 53.9-54.0k, then 55.0-55.9k; support 52.8k, 51,889, 50k.",
+  "Armed: O003 BTC short stop-entry @ 51,750, stop 52,650, target 49,700 (0.29% risk, expires 06:07); O005 BTC short limit @ 53,900, stop 54,350, target 52,000 (0.49% risk, expires 07:00). O004 (55k) cancelled. The watcher is running.",
+  "Dec 3: baseline $9,823.56, target $9,921.80; equity $9,823.56, the day is 0.00%. Long-run curve $10,510.10; the book is $686.54 below it."
+ ]
 }

@@ -1594,6 +1594,13 @@
       "cash": 9823.56,
       "open_positions": 0,
       "note": "mark"
+    },
+    {
+      "ts": "2026-12-03 03:59:53 MST",
+      "equity": 9823.56,
+      "cash": 9823.56,
+      "open_positions": 0,
+      "note": "mark"
     }
   ],
   "risk_summary_at_open": {
@@ -1711,11 +1718,35 @@
       "expires": "2026-12-03 06:07:00 MST",
       "expires_ms": 1796303220000,
       "reasoning": "Fade a bounce into 55.0k, the prior breakdown level and 55.0-55.9k resistance, in a TRENDING DOWN regime. Stop above 55.95k; target 52.9k.",
-      "status": "armed",
+      "status": "cancelled",
       "risk_usd": 49.07,
       "risk_pct_equity": 0.499,
       "rr": 2.21,
-      "live_at_placement": 53908.0
+      "live_at_placement": 53908.0,
+      "closed_at": "2026-12-03 04:00:12 MST",
+      "status_note": "Replaced: the 03:00 bounce failed at 53,992 (new lower high), so 55k is unlikely before expiry; moved the fade down to the new lower high"
+    },
+    {
+      "id": "O005",
+      "created": "2026-12-03 04:00:13 MST",
+      "created_ms": 1796295613614,
+      "venue": "Hyperliquid perp",
+      "coin": "BTC",
+      "side": "short",
+      "type": "limit",
+      "trigger": 53900.0,
+      "notional_usd": 5200.0,
+      "leverage": 5.0,
+      "stop": 54350.0,
+      "target": 52000.0,
+      "expires": "2026-12-03 07:00:13 MST",
+      "expires_ms": 1796306413614,
+      "reasoning": "Regime TRENDING DOWN (bear flag after the 02:00 flush): the 03:00 relief bounce made a lower high at 53,992 and is closing 52.9k on 17.7k BTC (above average), with OI rebuilding 2.09B->2.18B. Fade a retest of 53.9-54.0k; stop above that high, target 52.0k above the 51.9k low. ~0.5% risk.",
+      "status": "armed",
+      "risk_usd": 48.09,
+      "risk_pct_equity": 0.49,
+      "rr": 4.22,
+      "live_at_placement": 52888.5
     }
   ]
 }
