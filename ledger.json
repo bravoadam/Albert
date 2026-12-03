@@ -2,7 +2,7 @@
   "book": "Adam mock crypto paper-trading book (PAPER ONLY)",
   "base_currency": "USDT",
   "starting_equity": 10000.0,
-  "cash": 9723.8786,
+  "cash": 9675.2228,
   "created_at": "2026-11-28 02:22:36 MST",
   "open_positions": [],
   "closed_trades": [
@@ -636,6 +636,39 @@
       "exit_reason": "STOP hit (watcher; range 51515.0-52988.0, live 52740.5)",
       "exit_fee": 1.6675,
       "realized_pnl_usd": -58.94
+    },
+    {
+      "id": "P017",
+      "venue": "Hyperliquid perp",
+      "instrument": "BTC-PERP",
+      "coin": "BTC",
+      "side": "short",
+      "size": 0.074557,
+      "entry": 53650.0,
+      "notional_usd": 4000.0,
+      "leverage": 5.0,
+      "margin_usd": 800.0,
+      "est_liq_px": 63709.375,
+      "stop": 54200.0,
+      "target": 52200.0,
+      "fees_paid": 1.8,
+      "funding_accrued": 0.0118,
+      "opened_at": "2026-12-03 08:18:00 MST",
+      "opened_ms": 1796311080000,
+      "last_check_ms": 1796311980000,
+      "mid_at_entry": 53885.0,
+      "funding_hourly_at_entry": 1.25e-05,
+      "risk_usd_at_stop": 44.61,
+      "risk_pct_equity": 0.459,
+      "thesis": "[O009 limit @ 53650.0] Regime BTC: RANGE/CHOP inside an HTF downtrend (LH 56.5k->54.0k). Range 50,823-53,849 after the failed 05:00 breakdown/squeeze. The 07:00 hour wicked to 53,849 and closed 52,789 (long upper-wick rejection under the 53.9-54.0k resistance, 28.7k BTC). Fade a retest of the range high: limit short 53,650, stop 54,200 above the 53,992/53,849 highs and 54k, target 52,200 (mid-range/52k support). Trend-aligned edge fade, ~0.5% risk, the day's 3rd and last allowed trade. X: fearful but bounce-buyers and a short-liq cluster 53-60k flagged (squeeze risk), hence the stop above 54k.",
+      "order_id": "O009",
+      "opened_by": "pending order O009",
+      "exit": 54254.2,
+      "closed_at": "2026-12-03 08:33:00 MST",
+      "closed_ms": 1796311980000,
+      "exit_reason": "STOP hit (1m candle 2026-12-03 08:33:00 MST h=54330.0 l=53930.0)",
+      "exit_fee": 1.8203,
+      "realized_pnl_usd": -48.66
     }
   ],
   "equity_history": [
@@ -1702,6 +1735,13 @@
       "cash": 9723.88,
       "open_positions": 0,
       "note": "mark"
+    },
+    {
+      "ts": "2026-12-03 08:57:41 MST",
+      "equity": 9675.22,
+      "cash": 9675.22,
+      "open_positions": 0,
+      "note": "mark"
     }
   ],
   "risk_summary_at_open": {
@@ -1945,13 +1985,19 @@
       "expires": "2026-12-03 11:03:10 MST",
       "expires_ms": 1796320990830,
       "reasoning": "Regime BTC: RANGE/CHOP inside an HTF downtrend (LH 56.5k->54.0k). Range 50,823-53,849 after the failed 05:00 breakdown/squeeze. The 07:00 hour wicked to 53,849 and closed 52,789 (long upper-wick rejection under the 53.9-54.0k resistance, 28.7k BTC). Fade a retest of the range high: limit short 53,650, stop 54,200 above the 53,992/53,849 highs and 54k, target 52,200 (mid-range/52k support). Trend-aligned edge fade, ~0.5% risk, the day's 3rd and last allowed trade. X: fearful but bounce-buyers and a short-liq cluster 53-60k flagged (squeeze risk), hence the stop above 54k.",
-      "status": "armed",
+      "status": "filled",
       "risk_usd": 44.61,
       "risk_pct_equity": 0.459,
       "rr": 2.64,
-      "live_at_placement": 52595.5
+      "live_at_placement": 52595.5,
+      "closed_at": "2026-12-03 08:18:00 MST",
+      "closed_ms": 1796311080000,
+      "fill_px": 53650.0,
+      "fill_ms": 1796311080000,
+      "position_id": "P017",
+      "status_note": "filled as P017"
     }
   ],
-  "last_checked_ms": 1796310180000,
-  "last_checked": "2026-12-03 08:03:00 MST"
+  "last_checked_ms": 1796313480000,
+  "last_checked": "2026-12-03 08:58:00 MST"
 }

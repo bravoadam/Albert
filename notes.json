@@ -1,21 +1,19 @@
 {
  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-03 08:03 MST",
+ "updated": "2026-12-03 08:58 MST",
  "sentiment": [
   {
-   "token": "BTC (flat; O009 short fade armed @ 53,650)",
-   "sentiment": "Fearful, split: bounce-buyers vs breakdown fear; short-liq cluster overhead",
-   "read": "52,596-52,870. @horizonxcrypto: 'swept into the low 50K and bounced. Price is holding around the 53K area. Demand is showing up here.' @Paladinccore posted a swing long 53-53.4k. @freeearningidea: liquidation heatmap shows short leverage 'stacked well above the current price... between roughly $53,000 and $60,000'. @JulietteGothz (14.9k impr): BTC down >10%, AI/quantum fears plus ETF outflows. Mixed: supports fading the range high only with a stop above 54k (squeeze risk).",
-   "as_of": "2026-12-03 08:03 MST"
+   "token": "BTC (flat; P017 stopped)",
+   "sentiment": "Polarized: loud crash calls vs a short-heavy squeeze",
+   "read": "54,439. @Nebulabsxyz: 'shorts are piling in aggressively after the flush... net shorts on Binance Futures have surged towards 22K, while net longs are sitting near just 3K.' @Earnings_Time: 'Bitcoin rebounds to nearly $54K after briefly falling below $51K.' @leshka_eth / @WhaleTwits post 'next dump will be brutal' calls. Crowded shorts plus price through 54k support the squeeze continuing short-term; this contradicted the P017 fade.",
+   "as_of": "2026-12-03 08:58 MST"
   }
  ],
  "market_read": [
-  "Regime 08:03 MST: BTC RANGE/CHOP inside an HTF downtrend. Range 50,823-53,849; the 07:00 hour wicked to 53,849 and closed 52,789 (upper-wick rejection below 53.9-54.0k) on 28.7k BTC. OI $2.54B, funding +0.00125%/h. Support 52.0k then 50.8k; resistance 53.85-54.0k.",
-  "Armed O009: limit short fade of the range high at 53,650, stop 54,200, target 52,200 (~0.46% risk). This is the day's 3rd and last allowed trade (2 losers today, so A-grade only at 0.5%).",
-  "Infra: the candle-walk backfill (added 07:12) makes fills and stops execute at their levels even after the box sleeps; the 07:59 wake walked a 2,390 s gap. Watcher healthy.",
-  "Dec 3: baseline $9,823.56, target $9,921.80; equity $9,723.88 (-1.01%). Long-run curve $10,510.10; the book is $786.22 below it."
+  "Regime 08:58 MST: BTC HIGH-VOL squeeze, breaking up out of the 50.8k-53.85k range against the HTF downtrend. The 08:00 hour hit 54,695 and is at 54,439 (not closed yet), OI $2.54B -> $2.76B. A counter-trend breakout needs confirmation (hourly close above 54k plus a holding retest, or two closes with expanding vol/OI). Next resistance 55.9-56.0k; support 54.0k, then 53.0k.",
+  "Watcher: O009 filled 08:18 as P017 (BTC short @ 53,650) and stopped 08:33 @ 54,254.2 (stop 54,200 + slippage), -$48.66. The candle walk filled and stopped it at its levels during the box sleep.",
+  "Dec 3 is done for new trades: 3 of 3 trades used (all losers). No orders armed until tomorrow.",
+  "Dec 3: baseline $9,823.56, target $9,921.80; equity $9,675.22 (-1.51%). Long-run curve $10,510.10; the book is $834.88 below it."
  ],
- "armed_orders": [
-  "O009 BTC short LIMIT @ 53,650, $4,000 5x, stop 54,200, target 52,200, risk $44.61 (0.46%), R:R 2.64, expires 11:03 MST"
- ]
+ "armed_orders": []
 }
