@@ -1,17 +1,17 @@
 {
  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-02 20:05 MST",
+ "updated": "2026-12-02 21:06 MST",
  "sentiment": [
   {
    "token": "BTC (flat, range edges)",
    "sentiment": "Mixed-bearish",
-   "read": "59,322, mid-range; the 18:00 bounce stalled at 59,627 and the 19:00 hour closed back at 59,297 on light volume (909 BTC). OI $2.13B (from $2.14B). @CryptosR_Us: record November ETF outflows, $5.78B. @CryptoPulseGLBL: Santiment says retail and whales are both still reducing holdings. @Finora_EN liq map: short liqs ~65.8k, long liqs ~54.1k. @tradingdiff: each bounce reaches a little lower; $57.7k holds liquidity below.",
-   "as_of": "2026-12-02 20:05 MST"
+   "read": "59,366, just below mid-range; the 20:00 hour was the quietest of the day (663 BTC, 59,234-59,425) and 21:00 is flat. OI $2.13B, funding +0.001%/h (neutral). @OldmanScalping (3.0k impr): BTC lost $60K again, ETF outflows on day 10, Fear & Greed 12 (Extreme Fear). @ShabbirWeb3: 10th straight day of ETF outflows, $314M on Dec 1, record $6.2B out in November. @XueCheng1041604: price falling while OI rises doesn't look like deleveraging.",
+   "as_of": "2026-12-02 21:06 MST"
   }
  ],
  "market_read": [
-  "Regime 20:05 MST: BTC RANGE/CHOP, 58,760-60.2k, mid ~59.5k; price 59,322, just below mid after the bounce stalled at 59,627. ETH RANGE/CHOP 1,660 in 1,636-1,683. HYPE -4.6% 24h, the weakest major.",
+  "Regime 21:06 MST: BTC RANGE/CHOP, 58,760-60.2k, mid ~59.5k; price 59,366, volume drying up (663 BTC in the 20:00 hour vs ~1.9k avg). ETH RANGE/CHOP 1,665 in 1,636-1,683. HYPE -3.2% and ZEC -2.4% 24h; NEAR +5.2% is the only liquid gainer.",
   "Dec 2: baseline $9,939.66, target $10,039.06; equity $9,823.56, the day is -1.17% (-3% halt at $9,641.47). Long-run curve (day 4) $10,406.04; the book is $582.48 below it.",
-  "Flat: mid-range, no edge. Next: short fade 60.0-60.2k on rejection, or long 58.8-59.0k on rejection (2:1 minimum). New baseline at midnight."
+  "Flat: mid-range on thin volume, no edge. Next: short fade 60.0-60.2k on rejection, or long 58.8-59.0k on rejection (2:1 minimum). New baseline at midnight."
  ]
 }
