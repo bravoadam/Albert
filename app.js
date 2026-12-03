@@ -144,6 +144,17 @@ function posCard(r) {
 function renderPositions(T) {
   $('positions').innerHTML = T.rows.length ? T.rows.map(posCard).join('') : '<div class="empty">No open positions (100% cash).</div>';
 }
+function renderPending() {
+  var O = (S.ledger.pending_orders || []).filter(function (o) { return o.status === 'armed'; });
+  if (!O.length) { $('pending').innerHTML = '<div class="empty">No armed orders. The watcher fills them intra-hour when a trigger is hit.</div>'; return; }
+  var h = '<div class="scroll"><table><tr><th>Order</th><th>Side</th><th>Type</th><th>Trigger</th><th>Live</th><th>Away</th><th>Size</th><th>Stop</th><th>Target</th><th>Risk</th><th>Expires</th></tr>';
+  O.forEach(function (o) {
+    var live = S.mids && num(S.mids[o.coin]), away = live ? (o.trigger / live - 1) * 100 : null;
+    h += '<tr><td>' + esc(o.id) + ' ' + esc(o.coin) + '</td><td>' + esc(o.side) + ' ' + esc(o.leverage) + 'x</td><td>' + esc(o.type === 'stop_entry' ? 'stop-entry' : 'limit') + '</td><td>' + px(o.trigger) + '</td><td>' + px(live) + '</td><td class="mut">' + (away == null ? '–' : pct(away)) + '</td><td>' + usd(num(o.notional_usd), 0) + '</td><td>' + px(o.stop) + '</td><td>' + px(o.target) + '</td><td>' + usd(num(o.risk_usd)) + ' (' + esc(o.risk_pct_equity) + '%)</td><td>' + esc(o.expires || '') + '</td></tr>' +
+      '<tr><td colspan="11" class="mut" style="white-space:normal;text-align:left;font-size:12px">' + esc(o.reasoning || '') + '</td></tr>';
+  });
+  $('pending').innerHTML = h + '</table></div>';
+}
 function renderClosed() {
   var C = (S.ledger.closed_trades || []).slice().reverse();
   if (!C.length) { $('closed').innerHTML = '<div class="empty">No closed trades yet.</div>'; return; }
@@ -203,7 +214,7 @@ function setupHover() {
 function render() {
   if (!S.ledger) return;
   var T = totals();
-  renderCards(T); renderAsOf(); renderStatus(); renderPositions(T); renderClosed(); renderChart(T);
+  renderCards(T); renderAsOf(); renderStatus(); renderPositions(T); renderPending(); renderClosed(); renderChart(T);
 }
 var lastStaticKey = '';
 function renderNotesOnce() { var k = JSON.stringify(S.notes); if (k !== lastStaticKey) { lastStaticKey = k; renderNotes(); } }
