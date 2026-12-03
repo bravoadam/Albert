@@ -1,17 +1,17 @@
 {
  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-02 18:06 MST",
+ "updated": "2026-12-02 19:04 MST",
  "sentiment": [
   {
    "token": "BTC (flat, range edges)",
-   "sentiment": "Mixed",
-   "read": "The 16:00 breakdown failed: 17:00 closed 59,236, back above 59.2k; now 59,319, OI $2.16B rising. @MktMates: BTC battling to hold $59k, $57k-$62k range. @priitzzy: liquidation map shows heavier shorts, price compressing. @AIoptionhacker: rising rates set up a liquidity flush.",
-   "as_of": "2026-12-02 18:06 MST"
+   "sentiment": "Mixed-bearish",
+   "read": "Recovering mid-range at 59,604 with rising hourly lows (58,760 -> 58,903 -> 59,094); OI easing, so likely short covering. @ArlierAnalytics: 10th straight day of ETF outflows, ~$4.2B total, puts dominate options. @Diditaihuttu: BTC ~22% below true market mean ($75.7k). @tradingdiff: each bounce reaches a little lower.",
+   "as_of": "2026-12-02 19:04 MST"
   }
  ],
  "market_read": [
-  "Regime 18:06 MST: BTC back to RANGE/CHOP after a failed breakdown (bear trap). Range 58,760-60.2k, mid ~59.5k. ETH range 1,636-1,680. Short-the-pullback plan cancelled.",
+  "Regime 19:04 MST: BTC RANGE/CHOP, 58,760-60.2k, now mid-range at 59.6k after the failed breakdown. ETH 1,669 in a 1,636-1,680 range.",
   "Dec 2: baseline $9,939.66, target $10,039.06; equity $9,823.56, the day is -1.17% (-3% halt at $9,641.47). Long-run curve (day 4) $10,406.04; the book is $582.48 below it.",
-  "Flat. Next: short fade at 60.0-60.2k on rejection, or long at 58.8-59.0k on a rejection wick (2:1 minimum)."
+  "Flat: mid-range, no edge. Next: short fade 60.0-60.2k on rejection, or long 58.8-59.0k on rejection (2:1 minimum)."
  ]
 }
