@@ -1,10 +1,10 @@
 {
  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-03 09:59 MST",
+ "updated": "2026-12-03 11:03 MST",
  "sentiment": [],
  "market_read": [
-  "Regime 09:59 MST: BTC squeeze stalling at resistance. The 08:00 hour closed 54,681, above 54k. The 09:00 hour poked 55,055 and faded to 54,019, back onto the 54.0k breakout level, on lower volume (10.7k BTC). OI fell $2.76B -> $2.61B, so shorts covered and the squeeze fuel is draining. HTF trend still down. Range 54.0k-55.1k for now; resistance 55.1k then 55.9-56.0k; support 54.0k, then 53.0k.",
-  "No trades: Dec 3 has used 3 of 3 trades (all losers). No orders armed until tomorrow. No positions, so no per-position X search this hour.",
+  "Regime 11:03 MST: BTC back to RANGE/CHOP inside an HTF downtrend. The squeeze failed: the 10:00 hour lost the 54.0k level and closed 52,794 (low 52,773) on 8.2k BTC, below average. OI fell $2.61B -> $2.45B, so longs are exiting rather than shorts adding. Range 50.8k-55.1k; 54.0k is resistance again; support 52.0k, then 50.8k.",
+  "No trades: Dec 3 has used 3 of 3 trades. No orders armed until the Dec 4 baseline. No positions, so no per-position X search.",
   "Dec 3: baseline $9,823.56, target $9,921.80; equity $9,675.22 (-1.51%). Long-run curve $10,510.10; the book is $834.88 below it."
  ],
  "armed_orders": []
