@@ -1,11 +1,11 @@
 {
- "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-03 11:03 MST",
- "sentiment": [],
- "market_read": [
-  "Regime 11:03 MST: BTC back to RANGE/CHOP inside an HTF downtrend. The squeeze failed: the 10:00 hour lost the 54.0k level and closed 52,794 (low 52,773) on 8.2k BTC, below average. OI fell $2.61B -> $2.45B, so longs are exiting rather than shorts adding. Range 50.8k-55.1k; 54.0k is resistance again; support 52.0k, then 50.8k.",
-  "No trades: Dec 3 has used 3 of 3 trades. No orders armed until the Dec 4 baseline. No positions, so no per-position X search.",
-  "Dec 3: baseline $9,823.56, target $9,921.80; equity $9,675.22 (-1.51%). Long-run curve $10,510.10; the book is $834.88 below it."
- ],
- "armed_orders": []
+  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
+  "updated": "2026-12-03 11:59 MST",
+  "sentiment": [],
+  "market_read": [
+    "Regime 11:59 MST: BTC TRENDING DOWN again inside the 50.8k-55.1k range. The 11:00 hour lost the 52.0k support and is at ~51,844 (low 51,460) on 14.5k BTC, about average volume; OI fell $2.45B -> $2.25B, so it is longs exiting rather than fresh shorts. Lower high at 55,055; resistance 52.0k then 54.0k; support 51.4k, then the 50.8k range low.",
+    "No trades: Dec 3 has used 3 of 3 trades. No orders armed until the Dec 4 baseline. No positions, so no per-position X search.",
+    "Dec 3: baseline $9,823.56, target $9,921.80; equity $9,675.22 (-1.51%). Long-run curve $10,510.10; the book is $834.88 below it."
+  ],
+  "armed_orders": []
 }
