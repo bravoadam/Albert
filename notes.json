@@ -1,17 +1,17 @@
 {
  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-02 22:05 MST",
+ "updated": "2026-12-02 23:01 MST",
  "sentiment": [
   {
-   "token": "BTC (flat, watching breakdown)",
-   "sentiment": "Bearish",
-   "read": "58,571 after the 21:00 hour broke the 58,760 range low and closed at 58,658 on 3,196 BTC (avg ~1.9k). OI up to $2.18B from $2.13B, and funding flipped negative (-0.0019%/h): fresh shorts are pressing. @nohopiumtrading (Verified Investing): BTC bear flag, eyes ~$50K and $37.5K. @YakshuMadaan: losing 58k should open 55k. @cryptoxlarg (5.1k impr): bottoms take months of consolidation.",
-   "as_of": "2026-12-02 22:05 MST"
+   "token": "BTC (flat, post-cascade)",
+   "sentiment": "Bearish, capitulation chatter",
+   "read": "56,844 after a long-liquidation cascade: the 22:00 hour fell 58,751 -> 56,779 and closed on the low on 14,686 BTC (~7x avg). OI eased $2.18B -> $2.16B (longs flushed); funding -0.0024%/h. @AshCrypto (35k impr): -$1,700 in 60 min, $200M in longs liquidated. @BullTheoryio (7.9k impr): $160M longs liquidated in the past hour. X News: daily RSI is on a record 21-day streak below 30; one report says a $190M ETF inflow ended the 10-day outflow streak (unconfirmed vs other reports).",
+   "as_of": "2026-12-02 23:01 MST"
   }
  ],
  "market_read": [
-  "Regime 22:05 MST: BTC RANGE/CHOP -> possible BREAKDOWN, not yet confirmed. The 21:00 hour closed at 58,658, below the 58,760 range low, on 1.7x average volume with OI rising; it's the first close outside the range. ETH lost 1,646 (1,641.6). HYPE -6.4% and ZEC -6.1% 24h; alt funding is turning negative.",
-  "Dec 2: baseline $9,939.66, target $10,039.06; equity $9,823.56, the day is -1.17% (-3% halt at $9,641.47). Long-run curve (day 4) $10,406.04; the book is $582.48 below it.",
-  "Flat; no first-poke shorts. Confirmation: a retest of 58.76k that rejects (short, stop >59.05k, target 58.0k then 57.7k), or a second hourly close below 58.7k with expanding volume and OI. A reclaim above 58.9k = failed breakdown, back to range."
+  "Regime 23:01 MST: BTC HIGH-VOLATILITY EVENT inside TRENDING DOWN. Breakdown confirmed (2nd hourly close below 58,760, 7x volume); 23:00 hour so far is consolidating 56,645-56,914. Broken range low 58,760 is now resistance; the cascade started from ~58.0-58.6k. ETH 1,586 (-5%), HYPE -8.4%, ZEC -7.6%, SOL -6.2%.",
+  "Dec 2: baseline $9,939.66, target $10,039.06; equity $9,823.56, the day closes about -1.17% (-3% halt at $9,641.47). Long-run curve (day 4) $10,406.04; the book is $582.48 below it. New baseline at midnight.",
+  "Flat: no shorting the low of a 7x-volume flush. Plan: let it settle, then short a bounce into 57.6-58.0k that rejects (stop above the bounce high / ~58.3k, target 56.6k then 55.5k, reduced 0.5% risk). No counter-trend longs."
  ]
 }
