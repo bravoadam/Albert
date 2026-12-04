@@ -2,7 +2,7 @@
   "book": "Adam mock crypto paper-trading book (PAPER ONLY)",
   "base_currency": "USDT",
   "starting_equity": 10000.0,
-  "cash": 9696.2735,
+  "cash": 9680.3775,
   "created_at": "2026-11-28 02:22:36 MST",
   "open_positions": [
     {
@@ -20,10 +20,10 @@
       "stop": 61.4,
       "target": 64.6,
       "fees_paid": 0.5175,
-      "funding_accrued": -0.1254,
+      "funding_accrued": -0.1397,
       "opened_at": "2026-12-03 21:58:00 MST",
       "opened_ms": 1796360280000,
-      "last_check_ms": 1796364298583,
+      "last_check_ms": 1796367855440,
       "mid_at_entry": 62.432,
       "funding_hourly_at_entry": 1.25e-05,
       "risk_usd_at_stop": 15.83,
@@ -31,8 +31,8 @@
       "thesis": "[O037 limit @ 62.2] Regime 20:05 MST: HYPE RANGE 61.93-67.01 (12h), ~63.9 after the 19:00 dip. Long near range low; stop below 61.93; target 64.6.",
       "order_id": "O037",
       "opened_by": "pending order O037",
-      "mark": 61.8485,
-      "unrealized_pnl_usd": -6.62
+      "mark": 62.6105,
+      "unrealized_pnl_usd": 7.45
     },
     {
       "id": "P024",
@@ -49,10 +49,10 @@
       "stop": 885.0,
       "target": 965.0,
       "fees_paid": 0.315,
-      "funding_accrued": -0.0085,
+      "funding_accrued": -0.0171,
       "opened_at": "2026-12-03 22:06:00 MST",
       "opened_ms": 1796360760000,
-      "last_check_ms": 1796364298583,
+      "last_check_ms": 1796367855440,
       "mid_at_entry": 905.43,
       "funding_hourly_at_entry": 1.25e-05,
       "risk_usd_at_stop": 16.1,
@@ -60,8 +60,8 @@
       "thesis": "[O039 limit @ 905.0] Regime 20:05 MST: ZEC TRENDING UP (+18.7% 24h, high 978.64) pulling back (19:00 low 922.6). Buy the pullback into the 896-910 breakout area (13:00 base); stop below 885; target 965. X tone bullish (Grayscale ETF inflows, Bonsai upgrade).",
       "order_id": "O039",
       "opened_by": "pending order O039",
-      "mark": 906.405,
-      "unrealized_pnl_usd": 1.08
+      "mark": 901.83,
+      "unrealized_pnl_usd": -2.47
     },
     {
       "id": "P026",
@@ -75,13 +75,13 @@
       "leverage": 5.0,
       "margin_usd": 274.0,
       "est_liq_px": 54.945,
-      "stop": 65.9,
+      "stop": 66.6,
       "target": 68.6,
       "fees_paid": 0.6165,
-      "funding_accrued": -0.002,
+      "funding_accrued": -0.0192,
       "opened_at": "2026-12-03 22:57:00 MST",
       "opened_ms": 1796363820000,
-      "last_check_ms": 1796364298583,
+      "last_check_ms": 1796367855440,
       "mid_at_entry": 66.667,
       "funding_hourly_at_entry": 1.25e-05,
       "risk_usd_at_stop": 15.63,
@@ -89,8 +89,72 @@
       "thesis": "[O035 limit @ 66.6] Regime 20:05 MST: SOL RANGE 66.21-70.91 (12h), ~68.3. Long near support; stop below 66.21 low; target 68.6.",
       "order_id": "O035",
       "opened_by": "pending order O035",
-      "mark": 67.0655,
-      "unrealized_pnl_usd": 9.57
+      "mark": 67.5535,
+      "unrealized_pnl_usd": 19.59,
+      "notes": [
+        "2026-12-04 00:10 MST stop -> breakeven 66.6 at +1.36R"
+      ]
+    },
+    {
+      "id": "P028",
+      "venue": "Hyperliquid perp",
+      "instrument": "ETH-PERP",
+      "coin": "ETH",
+      "side": "short",
+      "size": 0.733418,
+      "entry": 1568.0,
+      "notional_usd": 1150.0,
+      "leverage": 5.0,
+      "margin_usd": 230.0,
+      "est_liq_px": 1850.24,
+      "stop": 1568.0,
+      "target": 1525.0,
+      "fees_paid": 0.5175,
+      "funding_accrued": 0.0067,
+      "opened_at": "2026-12-03 23:35:00 MST",
+      "opened_ms": 1796366100000,
+      "last_check_ms": 1796367855440,
+      "mid_at_entry": 1567.6,
+      "funding_hourly_at_entry": 1.25e-05,
+      "risk_usd_at_stop": 13.5,
+      "risk_pct_equity": 0.139,
+      "thesis": "[O043 limit @ 1568.0] Regime 23:05 MST: ETH lost its 1,563 range low (22:00 low 1,543.6, stopped P025). Now TRENDING DOWN intraday below the old range. Short a retest of the broken 1,563-1,572 support; stop above 1,585 (back inside the range); target 1,525 below the 1,543.6 low.",
+      "order_id": "O043",
+      "opened_by": "pending order O043",
+      "mark": 1549.4,
+      "unrealized_pnl_usd": 13.65,
+      "notes": [
+        "2026-12-04 00:10 MST stop -> breakeven 1568 at +1.1R"
+      ]
+    },
+    {
+      "id": "P029",
+      "venue": "Hyperliquid perp",
+      "instrument": "BTC-PERP",
+      "coin": "BTC",
+      "side": "long",
+      "size": 0.034247,
+      "entry": 51100.0,
+      "notional_usd": 1750.0,
+      "leverage": 5.0,
+      "margin_usd": 350.0,
+      "est_liq_px": 41518.75,
+      "stop": 50700.0,
+      "target": 52600.0,
+      "fees_paid": 0.7875,
+      "funding_accrued": -0.0001,
+      "opened_at": "2026-12-04 00:03:00 MST",
+      "opened_ms": 1796367780000,
+      "last_check_ms": 1796367855440,
+      "mid_at_entry": 51205.0,
+      "funding_hourly_at_entry": 1.25e-05,
+      "risk_usd_at_stop": 15.27,
+      "risk_pct_equity": 0.157,
+      "thesis": "[O042 limit @ 51100.0] Regime 23:05 MST: BTC RANGE/CHOP 50,823-55,055, lower highs; 22:00 low 51,368. Re-arm long near range support above the 50,823 low; stop below range low; target 52.6k. Short-liq clusters 51.5-53.5k above (X liq map).",
+      "order_id": "O042",
+      "opened_by": "pending order O042",
+      "mark": 51251.5,
+      "unrealized_pnl_usd": 5.19
     }
   ],
   "closed_trades": [
@@ -965,6 +1029,39 @@
       "exit_reason": "STOP hit (1m candle 2026-12-03 22:55:00 MST h=1556.6 l=1546.7)",
       "exit_fee": 0.623,
       "realized_pnl_usd": -16.9
+    },
+    {
+      "id": "P027",
+      "venue": "Hyperliquid perp",
+      "instrument": "BTC-PERP",
+      "coin": "BTC",
+      "side": "short",
+      "size": 0.036574,
+      "entry": 51950.0,
+      "notional_usd": 1900.0,
+      "leverage": 5.0,
+      "margin_usd": 380.0,
+      "est_liq_px": 61690.625,
+      "stop": 52250.0,
+      "target": 51150.0,
+      "fees_paid": 0.855,
+      "funding_accrued": 0.008,
+      "opened_at": "2026-12-03 23:14:00 MST",
+      "opened_ms": 1796364840000,
+      "last_check_ms": 1796366100000,
+      "mid_at_entry": 52011.0,
+      "funding_hourly_at_entry": 1.25e-05,
+      "risk_usd_at_stop": 12.68,
+      "risk_pct_equity": 0.131,
+      "thesis": "[O041 limit @ 51950.0] Regime 21:59 MST: BTC RANGE/CHOP 50,823-55,055 with lower highs; 21:00 hour broke the 51,911 inner-range low to 51,645 on below-avg volume (4.1k vs ~11k BTC/h, so no key-level-break entry). Short a retest of the broken 51.9-52.0k level; stop above 52,250 (above 21:00 high 52,192); target 51,150 near the range low.",
+      "order_id": "O041",
+      "opened_by": "pending order O041",
+      "exit": 52302.24999999999,
+      "closed_at": "2026-12-03 23:35:00 MST",
+      "closed_ms": 1796366100000,
+      "exit_reason": "STOP hit (1m candle 2026-12-03 23:35:00 MST h=52300.0 l=52117.0)",
+      "exit_fee": 0.8608,
+      "realized_pnl_usd": -14.59
     }
   ],
   "equity_history": [
@@ -2171,6 +2268,13 @@
       "cash": 9696.27,
       "open_positions": 3,
       "note": "gap 3532s backfill; mark"
+    },
+    {
+      "ts": "2026-12-04 00:04:15 MST",
+      "equity": 9723.79,
+      "cash": 9680.38,
+      "open_positions": 5,
+      "note": "gap 3130s backfill; O041 filled: P027 @ 51950 (2026-12-03 23:14:00 MST); P027 BTC STOP @ 52302.2 pnl $-14.59 (2026-12-03 23:35:00 MST); O043 filled: P028 @ 1568 (2026-12-03 23:35:00 MST); O042 filled: P029 @ 51100 (2026-12-04 00:03:00 MST)"
     }
   ],
   "risk_summary_at_open": {
@@ -2203,6 +2307,10 @@
     "2026-12-03": {
       "equity": 9823.56,
       "note": "Equity at first mark of the day, 00:57:21 MST (book flat, unchanged since midnight); target $9,921.80"
+    },
+    "2026-12-04": {
+      "equity": 9723.79,
+      "note": "Equity at first mark of the day, 00:04:15 MST (O042 BTC long filled 00:03; ~midnight); target $9,821.03; -3% halt $9,432.08"
     }
   },
   "pending_orders": [
@@ -3230,11 +3338,17 @@
       "expires": "2026-12-04 00:00:02 MST",
       "expires_ms": 1796367602813,
       "reasoning": "Regime 21:59 MST: BTC RANGE/CHOP 50,823-55,055 with lower highs; 21:00 hour broke the 51,911 inner-range low to 51,645 on below-avg volume (4.1k vs ~11k BTC/h, so no key-level-break entry). Short a retest of the broken 51.9-52.0k level; stop above 52,250 (above 21:00 high 52,192); target 51,150 near the range low.",
-      "status": "armed",
+      "status": "filled",
       "risk_usd": 12.68,
       "risk_pct_equity": 0.131,
       "rr": 2.67,
-      "live_at_placement": 51648.5
+      "live_at_placement": 51648.5,
+      "closed_at": "2026-12-03 23:14:00 MST",
+      "closed_ms": 1796364840000,
+      "fill_px": 51950.0,
+      "fill_ms": 1796364840000,
+      "position_id": "P027",
+      "status_note": "filled as P027"
     },
     {
       "id": "O042",
@@ -3252,11 +3366,17 @@
       "expires": "2026-12-04 02:05:35 MST",
       "expires_ms": 1796375135812,
       "reasoning": "Regime 23:05 MST: BTC RANGE/CHOP 50,823-55,055, lower highs; 22:00 low 51,368. Re-arm long near range support above the 50,823 low; stop below range low; target 52.6k. Short-liq clusters 51.5-53.5k above (X liq map).",
-      "status": "armed",
+      "status": "filled",
       "risk_usd": 15.27,
       "risk_pct_equity": 0.157,
       "rr": 3.75,
-      "live_at_placement": 51748.5
+      "live_at_placement": 51748.5,
+      "closed_at": "2026-12-04 00:03:00 MST",
+      "closed_ms": 1796367780000,
+      "fill_px": 51100.0,
+      "fill_ms": 1796367780000,
+      "position_id": "P029",
+      "status_note": "filled as P029"
     },
     {
       "id": "O043",
@@ -3274,11 +3394,17 @@
       "expires": "2026-12-04 02:05:38 MST",
       "expires_ms": 1796375138271,
       "reasoning": "Regime 23:05 MST: ETH lost its 1,563 range low (22:00 low 1,543.6, stopped P025). Now TRENDING DOWN intraday below the old range. Short a retest of the broken 1,563-1,572 support; stop above 1,585 (back inside the range); target 1,525 below the 1,543.6 low.",
-      "status": "armed",
+      "status": "filled",
       "risk_usd": 13.5,
       "risk_pct_equity": 0.139,
       "rr": 2.53,
-      "live_at_placement": 1554.15
+      "live_at_placement": 1554.15,
+      "closed_at": "2026-12-03 23:35:00 MST",
+      "closed_ms": 1796366100000,
+      "fill_px": 1568.0,
+      "fill_ms": 1796366100000,
+      "position_id": "P028",
+      "status_note": "filled as P028"
     },
     {
       "id": "O044",
@@ -3323,8 +3449,52 @@
       "risk_pct_equity": 0.139,
       "rr": 2.33,
       "live_at_placement": 61.8155
+    },
+    {
+      "id": "O046",
+      "created": "2026-12-04 00:05:24 MST",
+      "created_ms": 1796367924330,
+      "venue": "Hyperliquid perp",
+      "coin": "BTC",
+      "side": "short",
+      "type": "limit",
+      "trigger": 52600.0,
+      "notional_usd": 4000.0,
+      "leverage": 5.0,
+      "stop": 53050.0,
+      "target": 51500.0,
+      "expires": "2026-12-04 03:05:24 MST",
+      "expires_ms": 1796378724330,
+      "reasoning": "Regime 00:10 MST: BTC RANGE/CHOP 50,823-55,055, lower highs (23:00 wick 52,669 rejected), vol ~6k/h vs 12.5k avg. Fade the upper part of the inner range on a retest of 52.6k; stop above 53,050 (above 23:00 high); target 51,500 (range support zone). Short-liq cluster 51.5-53.5k (X) is the risk, hence tight stop.",
+      "status": "armed",
+      "risk_usd": 37.82,
+      "risk_pct_equity": 0.389,
+      "rr": 2.44,
+      "live_at_placement": 51270.5
+    },
+    {
+      "id": "O047",
+      "created": "2026-12-04 00:05:26 MST",
+      "created_ms": 1796367926023,
+      "venue": "Hyperliquid perp",
+      "coin": "ZEC",
+      "side": "long",
+      "type": "limit",
+      "trigger": 890.0,
+      "notional_usd": 2300.0,
+      "leverage": 3.0,
+      "stop": 876.0,
+      "target": 925.0,
+      "expires": "2026-12-04 03:05:26 MST",
+      "expires_ms": 1796378726022,
+      "reasoning": "Regime 00:10 MST: ZEC TRENDING UP (+24% 24h, 4h HH from 683 to 978), pulling back; buy a retest of the 22:00 pullback low 889.3 zone; stop 876 below it; target 925 (prior 23:00 high 928). Adds to P024 trend long.",
+      "status": "armed",
+      "risk_usd": 38.25,
+      "risk_pct_equity": 0.393,
+      "rr": 2.5,
+      "live_at_placement": 901.31
     }
   ],
-  "last_checked_ms": 1796364300000,
-  "last_checked": "2026-12-03 23:05:00 MST"
+  "last_checked_ms": 1796367900000,
+  "last_checked": "2026-12-04 00:05:00 MST"
 }
