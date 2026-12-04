@@ -1,42 +1,24 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-04 01:06 MST",
+  "updated": "2026-12-04 02:00 MST",
   "sentiment": [
-    {
-      "token": "BTC",
-      "sentiment": "bearish",
-      "read": "Quantum-panic selloff, $3.9B liquidated (@ANCrypto_); @fedhabit: 55k and 53k broke, briefly <51k. Supports the O048 retest short.",
-      "as_of": "2026-12-04 01:05 MST"
-    },
     {
       "token": "ETH",
       "sentiment": "bearish",
-      "read": "@CRYPTOMOJO_TA (5.3k): ETH testing the 1,500-1,550 key level; @Mr_LeverageX: gave back ~97% of 2025 run. Supports P028; 1,500 support near target.",
-      "as_of": "2026-12-04 01:05 MST"
+      "read": "@CRYPTOMOJO_TA (5.4k): ETH testing the 1,500-1,550 key level; @Mr_LeverageX: gave back ~97% of 2025 run. Supports P028.",
+      "as_of": "2026-12-04 02:00 MST"
     },
     {
       "token": "SOL",
-      "sentiment": "cautious",
-      "read": "@Neome_com: Solana post-quantum plans after 12% drop, 'Is $56 next?'; @gandreou007: usage up, price down. Range-support long only, small.",
-      "as_of": "2026-12-04 01:05 MST"
-    },
-    {
-      "token": "HYPE",
-      "sentiment": "constructive",
-      "read": "@TheBlockCo (3.2k): Hyperliquid moving its L1 to post-quantum crypto as top priority (proposal Q1 2027); @cryptowithgopal: 4H rectangle 56-70. Supports O049.",
-      "as_of": "2026-12-04 01:05 MST"
-    },
-    {
-      "token": "ZEC",
-      "sentiment": "bullish",
-      "read": "@cryptowithgopal: 4H double bottom off 650-700; quantum-safe narrative (@MTLabResearch). Watch: 50k ZEC moved to dev lockbox (@TheCurrencyA). Supports P024/O047.",
-      "as_of": "2026-12-04 01:05 MST"
+      "sentiment": "mixed",
+      "read": "@Raghavak0nSol: ~$67, extreme fear but fundamentals building; @cryptowithgopal: testing critical support. Neutral for P033 (stop at breakeven).",
+      "as_of": "2026-12-04 02:00 MST"
     }
   ],
   "market_read": [
-    "Regime 01:06 MST: BTC TRENDING DOWN (lost 50,823 range low; 00:00 low 50,166, close 50,611 on 1.0x vol). ETH TRENDING DOWN below 1,563 (low 1,534). SOL RANGE 66.2-70.9 at support. HYPE RANGE 61.7-67.0. ZEC TRENDING UP, 890-915 consolidation.",
-    "Closed 00:00-01:00: P023 HYPE L target 64.6 (+$43.15); P030 HYPE S stopped (-$14.74); P029 BTC L stopped (-$17.02); P026 SOL L stopped at BE (-$2.64).",
-    "Armed: O048 BTC S 50,850 (51,250/49,900); O049 HYPE L 62.4 (61.5/64.6); O050 SOL L 66.3 (65.8/67.6); O044 SOL S 69.0 (69.5/67.6); O047 ZEC L 890 (876/925).",
-    "Dec 4: baseline $9,723.79, equity $9,705.87 (-0.18%); +1% target $9,821.03; halt $9,432.08; 1%/day curve $10,615.20. Trades today 2/6."
+    "Regime 02:00 MST: HIGH-VOLATILITY whipsaw in a downtrend. BTC swept to 50,092 then reclaimed 51.1k (failed breakdown, 4h lower highs). ETH chop 1,534-1,565. SOL range held 66.09. HYPE lost 61.7 range low (60.62). ZEC pulled back to 868.6.",
+    "01:06-01:58: 4 stops (ZEC P024 -$16.80, ZEC P031 -$40.50, HYPE P032 -$39.18, BTC P034 -$37.16); SOL O050 filled -> P033. Realized -$133.64.",
+    "Dec 4 trade cap 6/6 reached: no new entries until midnight. No armed orders. P033 SOL stop moved to breakeven 66.3.",
+    "Dec 4: baseline $9,723.79, equity $9,608.09 (-1.19%); +1% target $9,821.03; halt $9,432.08; 1%/day curve $10,615.20."
   ]
 }
