@@ -2,9 +2,39 @@
   "book": "Adam mock crypto paper-trading book (PAPER ONLY)",
   "base_currency": "USDT",
   "starting_equity": 10000.0,
-  "cash": 9714.6221,
+  "cash": 9714.1046,
   "created_at": "2026-11-28 02:22:36 MST",
-  "open_positions": [],
+  "open_positions": [
+    {
+      "id": "P023",
+      "venue": "Hyperliquid perp",
+      "instrument": "HYPE-PERP",
+      "coin": "HYPE",
+      "side": "long",
+      "size": 18.488746,
+      "entry": 62.2,
+      "notional_usd": 1150.0,
+      "leverage": 5.0,
+      "margin_usd": 230.0,
+      "est_liq_px": 52.87,
+      "stop": 61.4,
+      "target": 64.6,
+      "fees_paid": 0.5175,
+      "funding_accrued": -0.0001,
+      "opened_at": "2026-12-03 21:58:00 MST",
+      "opened_ms": 1796360280000,
+      "last_check_ms": 1796360368030,
+      "mid_at_entry": 62.432,
+      "funding_hourly_at_entry": 1.25e-05,
+      "risk_usd_at_stop": 15.83,
+      "risk_pct_equity": 0.163,
+      "thesis": "[O037 limit @ 62.2] Regime 20:05 MST: HYPE RANGE 61.93-67.01 (12h), ~63.9 after the 19:00 dip. Long near range low; stop below 61.93; target 64.6.",
+      "order_id": "O037",
+      "opened_by": "pending order O037",
+      "mark": 62.4345,
+      "unrealized_pnl_usd": 4.34
+    }
+  ],
   "closed_trades": [
     {
       "id": "P003",
@@ -2036,6 +2066,13 @@
       "cash": 9714.62,
       "open_positions": 0,
       "note": "gap 2994s backfill; mark"
+    },
+    {
+      "ts": "2026-12-03 21:59:28 MST",
+      "equity": 9718.44,
+      "cash": 9714.1,
+      "open_positions": 1,
+      "note": "gap 3143s backfill; mark"
     }
   ],
   "risk_summary_at_open": {
@@ -2966,11 +3003,17 @@
       "expires": "2026-12-03 23:05:31 MST",
       "expires_ms": 1796364331855,
       "reasoning": "Regime 20:05 MST: HYPE RANGE 61.93-67.01 (12h), ~63.9 after the 19:00 dip. Long near range low; stop below 61.93; target 64.6.",
-      "status": "armed",
+      "status": "filled",
       "risk_usd": 15.83,
       "risk_pct_equity": 0.163,
       "rr": 3.0,
-      "live_at_placement": 64.0955
+      "live_at_placement": 64.0955,
+      "closed_at": "2026-12-03 21:58:00 MST",
+      "closed_ms": 1796360280000,
+      "fill_px": 62.2,
+      "fill_ms": 1796360280000,
+      "position_id": "P023",
+      "status_note": "filled as P023"
     },
     {
       "id": "O038",
@@ -3032,13 +3075,37 @@
       "expires": "2026-12-03 23:01:53 MST",
       "expires_ms": 1796364113797,
       "reasoning": "Regime 21:00 MST: BTC RANGE/CHOP 50,823-55,055; last 2h a tight inner range 51,911-52,673 on very low volume (3.5k BTC/h vs ~11k avg) with lower highs (54,638>53,633>52,673). Fade the inner-range top / latest lower high at 52.65k; stop above 52,950 (clear of 19:00/20:00 highs); target 51,950 inner-range low.",
-      "status": "armed",
+      "status": "cancelled",
       "risk_usd": 12.54,
       "risk_pct_equity": 0.129,
       "rr": 2.33,
-      "live_at_placement": 52074.5
+      "live_at_placement": 52074.5,
+      "closed_at": "2026-12-03 22:00:01 MST",
+      "status_note": "Superseded 21:59: BTC lost the 51,911 inner-range low (21:00 low 51,645); 52,650 no longer the relevant lower high. Re-armed lower as a retest short."
+    },
+    {
+      "id": "O041",
+      "created": "2026-12-03 22:00:02 MST",
+      "created_ms": 1796360402813,
+      "venue": "Hyperliquid perp",
+      "coin": "BTC",
+      "side": "short",
+      "type": "limit",
+      "trigger": 51950.0,
+      "notional_usd": 1900.0,
+      "leverage": 5.0,
+      "stop": 52250.0,
+      "target": 51150.0,
+      "expires": "2026-12-04 00:00:02 MST",
+      "expires_ms": 1796367602813,
+      "reasoning": "Regime 21:59 MST: BTC RANGE/CHOP 50,823-55,055 with lower highs; 21:00 hour broke the 51,911 inner-range low to 51,645 on below-avg volume (4.1k vs ~11k BTC/h, so no key-level-break entry). Short a retest of the broken 51.9-52.0k level; stop above 52,250 (above 21:00 high 52,192); target 51,150 near the range low.",
+      "status": "armed",
+      "risk_usd": 12.68,
+      "risk_pct_equity": 0.131,
+      "rr": 2.67,
+      "live_at_placement": 51648.5
     }
   ],
-  "last_checked_ms": 1796356860000,
-  "last_checked": "2026-12-03 21:01:00 MST"
+  "last_checked_ms": 1796360340000,
+  "last_checked": "2026-12-03 21:59:00 MST"
 }
