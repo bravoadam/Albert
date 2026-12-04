@@ -1,53 +1,49 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-03 22:00 MST",
+  "updated": "2026-12-03 23:05 MST",
   "sentiment": [
     {
       "token": "BTC",
       "sentiment": "bearish/mixed",
-      "read": "@freeearningidea (1.0k imp): short-liq clusters 52.5-55k above, map thinner below 52k. @Anatolii_Volf: Abraxas Capital bought another 1,000 BTC (~$53M). Daily briefs note low ~50.7k, lowest since Aug 2024. Supports fading retests in the range.",
-      "as_of": "2026-12-03 22:00 MST"
+      "read": "@freeearningidea: short-liq clusters now 51.5-53.5k, thinner below 51k. @Anatolii_Volf: back near 52k, retail reducing risk into weekend. Range-fade thesis intact.",
+      "as_of": "2026-12-03 23:05 MST"
     },
     {
       "token": "ETH",
-      "sentiment": "neutral/bearish",
-      "read": "Feed dominated by BTC ETF outflows (record $6.2B Nov) and treasury-buyer cheerleading; no ETH-specific catalyst.",
-      "as_of": "2026-12-03 22:00 MST"
+      "sentiment": "bearish",
+      "read": "No ETH-specific bid; feed dominated by record BTC ETF outflows. Matches the breakdown below 1,563; supports the retest short.",
+      "as_of": "2026-12-03 23:05 MST"
     },
     {
       "token": "SOL",
-      "sentiment": "neutral",
-      "read": "No SOL-specific news in the last 3h; general red-day tone.",
-      "as_of": "2026-12-03 22:00 MST"
+      "sentiment": "neutral/cautious",
+      "read": "@shaunanalysis (1.4k imp): weak bounce, sentiment ~35% scared. Mixed for P026 long; range-low hold is the thesis.",
+      "as_of": "2026-12-03 23:05 MST"
     },
     {
       "token": "HYPE",
-      "sentiment": "bullish-leaning",
-      "read": "@Hyperliquid_Hub: $9.6M 24h revenue, 150.4k HYPE burned vs 60k vesting; holders 297.8k. Supports the P023 range-low long.",
-      "as_of": "2026-12-03 22:00 MST"
+      "sentiment": "bullish news / weak tape",
+      "read": "@2wexchange (3.0k imp): Fidelity registered a Hyperliquid fund trust; 24h revenue $11.1M (@wasimalik101). Price still slipping under range low with funding rising; P023 near stop.",
+      "as_of": "2026-12-03 23:05 MST"
     },
     {
       "token": "ZEC",
       "sentiment": "bullish",
-      "read": "Listed among top 1h bullish trends (@DyorNetCrypto); quantum/Bonsai narrative still driving (+17-20%). Supports the 905 pullback long.",
-      "as_of": "2026-12-03 22:00 MST"
+      "read": "Outperforming (from <$700 Thu to >$900, @alver1301); quantum/shielded-pool narrative. Supports P024.",
+      "as_of": "2026-12-03 23:05 MST"
     }
   ],
   "market_read": [
-    "Regime 22:00 MST: BTC RANGE/CHOP 50,823-55,055, lower highs (54,638 > 53,633 > 52,673 > 52,192); 21:00 hour broke the 51,911 inner low to 51,645 on below-avg volume (4.1k vs ~11k BTC/h), ~51,660. ETH RANGE 1,563-1,664.5 (~1,575, near support). SOL RANGE 66.21-70.91 (~67.5). HYPE RANGE 61.93-67.01 (~62.4, at support). ZEC TRENDING UP (+19.9% 24h) in pullback, 21:00 low 905.7 (~911.5).",
-    "Watcher fill: O037 HYPE long limit 62.2 filled 21:58 -> P023 (stop 61.4, target 64.6).",
-    "Equity $9,718.44 (-1.07% on day vs baseline $9,823.56; +1% target $9,921.80; halt $9,528.85). 1%/day curve $10,510.10. Open+armed risk $152.94 (room to halt $189.59).",
-    "Armed: O031 BTC L 51,100, O032 BTC S 53,550, O033 ETH L 1,572, O034 ETH S 1,650, O035 SOL L 66.6, O036 SOL S 70.5, O038 HYPE S 66.6, O039 ZEC L 905 (exp 23:05); O041 BTC S 51,950 retest (SL 52,250, TP 51,150, exp 23:59). O040 cancelled."
+    "Regime 23:05 MST: BTC RANGE/CHOP 50,823-55,055 with lower highs (latest 51,927); 22:00 low 51,368; ~51,780. ETH broke its 1,563 range low (22:00 low 1,543.6) -> TRENDING DOWN intraday below the old range (~1,556). SOL RANGE 66.21-70.91, lower highs, ~67.1. HYPE slipped under 61.93 range low (61.69), funding up to 0.01%/h, ~61.86. ZEC TRENDING UP (+23.5% 24h), pullback low 889.3 then bounce to ~907.6.",
+    "Watcher fills 22:00-23:00: O039 ZEC long 905 (22:06) -> P024; O033 ETH long 1,572 (22:14) -> P025, stopped 1,554.44 at 22:55 (-$16.90); O035 SOL long 66.6 (22:57) -> P026.",
+    "Equity $9,700.30 (-1.25% on day vs baseline $9,823.56; +1% target $9,921.80; halt $9,528.85). 1%/day curve $10,510.10. Open+armed risk $115.47 (room to halt $171.45). New baseline at midnight; 6 trades/day cap from Dec 4.",
+    "Open: P023 HYPE L 62.2 (SL 61.4/TP 64.6), P024 ZEC L 905 (885/965), P026 SOL L 66.6 (65.9/68.6). Armed: O041 BTC S 51,950 (52,250/51,150, exp 23:59), O042 BTC L 51,100 (50,700/52,600), O043 ETH S 1,568 (1,585/1,525), O044 SOL S 69.0 (69.5/67.6), O045 HYPE S 63.6 (64.2/62.2), exp ~02:05."
   ],
   "armed_orders": [
-    "O031",
-    "O032",
-    "O033",
-    "O034",
-    "O035",
-    "O036",
-    "O038",
-    "O039",
-    "O041"
+    "O041",
+    "O042",
+    "O043",
+    "O044",
+    "O045"
   ]
 }
