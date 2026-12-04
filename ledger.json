@@ -20,10 +20,10 @@
       "stop": 1568.0,
       "target": 1525.0,
       "fees_paid": 0.5175,
-      "funding_accrued": 0.0338,
+      "funding_accrued": 0.0483,
       "opened_at": "2026-12-03 23:35:00 MST",
       "opened_ms": 1796366100000,
-      "last_check_ms": 1796374712771,
+      "last_check_ms": 1796378400562,
       "mid_at_entry": 1567.6,
       "funding_hourly_at_entry": 1.25e-05,
       "risk_usd_at_stop": 13.5,
@@ -31,8 +31,8 @@
       "thesis": "[O043 limit @ 1568.0] Regime 23:05 MST: ETH lost its 1,563 range low (22:00 low 1,543.6, stopped P025). Now TRENDING DOWN intraday below the old range. Short a retest of the broken 1,563-1,572 support; stop above 1,585 (back inside the range); target 1,525 below the 1,543.6 low.",
       "order_id": "O043",
       "opened_by": "pending order O043",
-      "mark": 1549.65,
-      "unrealized_pnl_usd": 13.49,
+      "mark": 1546.65,
+      "unrealized_pnl_usd": 15.71,
       "notes": [
         "2026-12-04 00:10 MST stop -> breakeven 1568 at +1.1R"
       ]
@@ -52,10 +52,10 @@
       "stop": 66.3,
       "target": 67.6,
       "fees_paid": 1.8,
-      "funding_accrued": -0.0265,
+      "funding_accrued": -0.0779,
       "opened_at": "2026-12-04 01:26:00 MST",
       "opened_ms": 1796372760000,
-      "last_check_ms": 1796374712771,
+      "last_check_ms": 1796378400562,
       "mid_at_entry": 66.244,
       "funding_hourly_at_entry": 1.25e-05,
       "risk_usd_at_stop": 33.77,
@@ -63,8 +63,8 @@
       "thesis": "[O050 limit @ 66.3] Regime 01:06 MST: SOL RANGE 66.2-70.9 (lows 66.21/66.59/66.60 held); buy range support 66.3; stop 65.8 below range; target 67.6 (mid of recent 1h bodies, 23:00 high 68.3). BTC weak, so modest size.",
       "order_id": "O050",
       "opened_by": "pending order O050",
-      "mark": 66.9415,
-      "unrealized_pnl_usd": 38.68,
+      "mark": 66.5835,
+      "unrealized_pnl_usd": 17.03,
       "notes": [
         "2026-12-04 02:00 MST stop -> breakeven 66.3 at +1.3R"
       ]
@@ -2477,6 +2477,13 @@
       "cash": 9555.93,
       "open_positions": 2,
       "note": "mark"
+    },
+    {
+      "ts": "2026-12-04 03:00:00 MST",
+      "equity": 9588.66,
+      "cash": 9555.93,
+      "open_positions": 2,
+      "note": "mark"
     }
   ],
   "risk_summary_at_open": {
@@ -3797,6 +3804,6 @@
       "status_note": "filled as P033"
     }
   ],
-  "last_checked_ms": 1796374740000,
-  "last_checked": "2026-12-04 01:59:00 MST"
+  "last_checked_ms": 1796378400000,
+  "last_checked": "2026-12-04 03:00:00 MST"
 }
