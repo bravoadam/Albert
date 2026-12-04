@@ -2558,6 +2558,13 @@
       "cash": 9630.81,
       "open_positions": 0,
       "note": "mark"
+    },
+    {
+      "ts": "2026-12-04 13:01:39 MST",
+      "equity": 9630.81,
+      "cash": 9630.81,
+      "open_positions": 0,
+      "note": "mark"
     }
   ],
   "risk_summary_at_open": {
@@ -3878,6 +3885,6 @@
       "status_note": "filled as P033"
     }
   ],
-  "last_checked_ms": 1796410620000,
-  "last_checked": "2026-12-04 11:57:00 MST"
+  "last_checked_ms": 1796414460000,
+  "last_checked": "2026-12-04 13:01:00 MST"
 }
