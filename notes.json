@@ -1,9 +1,9 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-04 05:59 MST",
+  "updated": "2026-12-04 07:05 MST",
   "sentiment": [],
   "market_read": [
-    "Regime 2026-12-04 05:59 MST: BTC bouncing inside a downtrend: up to 52,562 in the 05:00 hour (9.1k vol), back at 52.0k. Still under the 52.6k lower high, range 50,092-52,600. ETH pushed to 1,594.5 (above 1,589 resistance), now 1,581. SOL lost range support 66.1 (low 65.77, 227k vol, the heaviest hour of the session) and sits at 66.16; this is weak against BTC. HYPE up to 64.6 in the 61.4-67 range (63.84). ZEC TRENDING UP, 946 high, ~924.",
+    "Regime 2026-12-04 07:05 MST: BTC grinding up inside a downtrend: 06:00 hour high 52,750 (tagged the 52.6k lower high, then rejected), now 52.2k. Range 50,092-52,750. ETH stalls at 1,590-1,598 resistance (high 1,597.7), 1,588. SOL broke below 66.1 again (low 65.4 on 339k vol, heaviest of the session), now 66.0 below old support: weak. HYPE 63.3, mid of the 61.4-65 chop (high 64.9). ZEC TRENDING UP, chopping 910-947, ~929.",
     "No fills since 03:21 (P033 SOL target +$74.70; P028 ETH BE stop -$2.13). Book flat, no armed orders.",
     "Dec 4 trade cap 6/6 reached: no new entries or armed orders until midnight.",
     "Dec 4: baseline $9,723.79, equity $9,630.81 (-0.96%); +1% target $9,821.03; halt $9,432.08; 1%/day curve $10,615.20."
