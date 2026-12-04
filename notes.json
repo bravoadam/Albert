@@ -1,47 +1,42 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-04 15:25 MST",
+  "updated": "2026-12-04 16:09 MST",
   "sentiment": [
     {
       "token": "BTC",
-      "sentiment": "extreme fear / shorts crowded",
-      "read": "@Anatolii_Volf (2:58 PM MST): BTC touched 47.5k and is fighting to hold 48k, after going through 50k 'with surprisingly little resistance'. @0xMG_Crypto: Fear & Greed 6, daily RSI ~18.6, key support 46-47k, breakdown 45.5k. @hypercopybot: 53 of 64 copyable HL traders short BTC. Trend supports the short; crowding and oversold RSI mean squeeze risk, so the stop sits above the 49,710 lower high.",
-      "as_of": "2026-12-04 15:25 MST"
-    },
-    {
-      "token": "SOL",
-      "sentiment": "bearish",
-      "read": "@TickCadence: BTC below 48k with $1.29B in 24h liquidations across BTC/ETH/SOL/XRP. @hypercopybot: SOL 14 short vs 4 long. @Dailychex: SOL RSI 27 (oversold).",
-      "as_of": "2026-12-04 15:25 MST"
-    },
-    {
-      "token": "ZEC",
-      "sentiment": "bullish but contested",
-      "read": "@Finora_EN: bullish while the 931-942 support holds, toward the 948 liquidity, but counter-trend vs BTC. @SurfShopCapital: bearish divergence and rejection so far. @AEGON_0X is publicly short on security-vulnerability concerns. @hypercopybot: ZEC 19 long / 16 short.",
-      "as_of": "2026-12-04 15:25 MST"
+      "sentiment": "panic / capitulation",
+      "read": "@crypt0_n0va: BTC plunges below $45k, ~$290B wiped in 24h. @moonbag: reported $450M Trump Media BTC-loan liquidation. @DreynaCrypto had $45k as main downside target. @degenutz: liq maps show huge short-liq clusters above, so squeeze risk is high.",
+      "as_of": "2026-12-04 16:09 MST"
     },
     {
       "token": "ETH",
-      "sentiment": "very crowded short",
-      "read": "@hypercopybot: 22 of 23 copyable HL traders short ETH, the clearest lean. @GTMarketsX: ETH ~1,500 after 50k BTC broke. Crowded, so only a pullback limit, no market chase.",
-      "as_of": "2026-12-04 15:25 MST"
+      "sentiment": "panic, dip-buyers appearing",
+      "read": "@crypt0_n0va: ETH ~$1,405 in the freefall post. @inno_sol: buy ETH @1350, calls it an FTX moment for crypto. @MatrixStreams: chatter about WLFI dumping ETH. Bearish tape, but capitulation-bid calls are showing up.",
+      "as_of": "2026-12-04 16:09 MST"
     },
     {
       "token": "HYPE",
-      "sentiment": "range",
-      "read": "@HypedLaunches: HYPE swept below 60, recovered to ~62.30 inside its wedge; ascending support 60-61. @hypercopybot: 13 long / 22 short.",
-      "as_of": "2026-12-04 15:25 MST"
+      "sentiment": "mixed: bullish fundamentals, weak tape",
+      "read": "@ValeriusLabs: Fidelity S-1 for a spot HYPE fund (FHYP) accepted 20:17 UTC. @HypedLaunches: HYPE overtook SOL in price. @0xDonOmar: would buy only at 34. Fundamentals support it, but price lost its 61.2 range low in the cascade.",
+      "as_of": "2026-12-04 16:09 MST"
+    },
+    {
+      "token": "SOL",
+      "sentiment": "longs wiped, dip-buyers",
+      "read": "@Defaultplayer13: liquidation day, almost all longs deleted, asks if shorts get squeezed next. @haseebbig: SOL limit filled at 60, levered long (already deep underwater). Capitulation tone.",
+      "as_of": "2026-12-04 16:09 MST"
     }
   ],
   "market_read": [
-    "RULE CHANGE 15:23 MST (Adam t24u): daily trade-count cap removed permanently. Risk-only limits: 0.5-1% per trade (1.5% A-grade), total open+armed <= 6% and <= room to -3% halt ($9,432.08 today), >= 2:1, hard stops at real structure. Anti-whipsaw: 3 stops within 2h -> 1h pause plus hourly-close confirmation before the next fade.",
-    "Regimes 15:24: BTC TRENDING DOWN ~48.1k (broke 50,092; low 47,484; LH 49,710/48,890; OI rising). ZEC TRENDING UP ~937 (HH 983.96; support 916-945). SOL TRENDING DOWN ~60.6 (low 60.30; LH 63.30). ETH TRENDING DOWN ~1,499 (low 1,494.6; LH 1,564.5). HYPE RANGE 61.2-64.9 ~62.3. XMR -16% (305), trend down, not traded.",
-    "Opened P035 BTC short, P036 SOL short, P037 ZEC long. Armed O051 BTC short 49,300, O052 ETH short 1,545, O053 HYPE long 61.3, O054 HYPE short 63.8 (expire 18:24). Open+armed risk $190.30 vs $196 room. Equity $9,630.43."
+    "Regime 16:08: HIGH-VOLATILITY EVENT inside a TRENDING DOWN market. 15:45 liquidation cascade: BTC 48.2k->44,547, bounce to 46,115, then a new leg to 42,914 (16:05). ETH 1,503->1,347 then 1,322, snapped back to ~1,355. SOL 60.7->52.6. HYPE 62->58.0 (range 61.2-64.9 broken). ZEC 983.96->857.6, back to ~900. BTC OI fell $2.11B->$1.94B (longs liquidated, not new shorts).",
+    "Watcher fills: O053 HYPE long filled 61.3 @15:45 then stopped 60.34 (-$19.13). P037 ZEC long stopped 911.09 @15:46 (-$30.47). P036 SOL short hit target 54.62 @15:48 (+$61.09). P035 BTC short hit target 44,542.8 @16:07 (+$116.85). Book flat.",
+    "Armed (exp ~19:08): O055 HYPE short stop-entry 57.8 / stop 59.6 / tgt 54.0; O056 BTC short limit 44,450 (retest of the broken low) / 45,550 / 42,200; O057 ETH short limit 1,385 / 1,412 / 1,328; O058 SOL short stop-entry 52.4 / 54.4 / 48.0. Cancelled stale O051/O052/O054. No market chase: no hourly close yet through the cascade lows, and OI is falling (flush, not fresh shorting).",
+    "Day: baseline $9,723.79, equity $9,759.15 (+$35.36, +0.36%) vs +1% target $9,821.03. 1%/day curve $10,615.20, book -$856.05 behind. -3% halt $9,432.08."
   ],
   "armed_orders": [
-    "O051",
-    "O052",
-    "O053",
-    "O054"
+    "O055",
+    "O056",
+    "O057",
+    "O058"
   ]
 }
