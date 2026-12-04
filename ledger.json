@@ -2029,6 +2029,13 @@
       "cash": 9714.62,
       "open_positions": 0,
       "note": "mark"
+    },
+    {
+      "ts": "2026-12-03 21:00:59 MST",
+      "equity": 9714.62,
+      "cash": 9714.62,
+      "open_positions": 0,
+      "note": "gap 2994s backfill; mark"
     }
   ],
   "risk_summary_at_open": {
@@ -3008,8 +3015,30 @@
       "risk_pct_equity": 0.166,
       "rr": 3.0,
       "live_at_placement": 932.765
+    },
+    {
+      "id": "O040",
+      "created": "2026-12-03 21:01:53 MST",
+      "created_ms": 1796356913798,
+      "venue": "Hyperliquid perp",
+      "coin": "BTC",
+      "side": "short",
+      "type": "limit",
+      "trigger": 52650.0,
+      "notional_usd": 1900.0,
+      "leverage": 5.0,
+      "stop": 52950.0,
+      "target": 51950.0,
+      "expires": "2026-12-03 23:01:53 MST",
+      "expires_ms": 1796364113797,
+      "reasoning": "Regime 21:00 MST: BTC RANGE/CHOP 50,823-55,055; last 2h a tight inner range 51,911-52,673 on very low volume (3.5k BTC/h vs ~11k avg) with lower highs (54,638>53,633>52,673). Fade the inner-range top / latest lower high at 52.65k; stop above 52,950 (clear of 19:00/20:00 highs); target 51,950 inner-range low.",
+      "status": "armed",
+      "risk_usd": 12.54,
+      "risk_pct_equity": 0.129,
+      "rr": 2.33,
+      "live_at_placement": 52074.5
     }
   ],
-  "last_checked_ms": 1796353500000,
-  "last_checked": "2026-12-03 20:05:00 MST"
+  "last_checked_ms": 1796356860000,
+  "last_checked": "2026-12-03 21:01:00 MST"
 }
