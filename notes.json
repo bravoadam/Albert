@@ -1,24 +1,11 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-04 03:00 MST",
-  "sentiment": [
-    {
-      "token": "ETH",
-      "sentiment": "bearish",
-      "read": "@CultFinance_: ETH at its lowest close in 50 days near 1,550. Supports P028.",
-      "as_of": "2026-12-04 03:00 MST"
-    },
-    {
-      "token": "SOL",
-      "sentiment": "mixed",
-      "read": "@Raghavak0nSol: ~$67, extreme fear but fundamentals building; no fresh price catalyst. Neutral for P033 (stop at breakeven).",
-      "as_of": "2026-12-04 03:00 MST"
-    }
-  ],
+  "updated": "2026-12-04 03:58 MST",
+  "sentiment": [],
   "market_read": [
-    "Regime 03:00 MST: BTC TRENDING DOWN / chop 50,092-51,641, fading to 50.5k on low volume. ETH chop 1,534-1,565. SOL range 66.1-70.9 near support. HYPE below 61.7. ZEC rebounded to ~911.",
-    "Quiet hour: no fills or closes. Both open positions have stops at breakeven.",
+    "Regime 03:58 MST: relief bounce in a downtrend. BTC 50,354 -> 51,879 on below-avg volume, under the 52.6k lower high. ETH reclaimed 1,563 (high 1,589). SOL mid-range ~67.2. HYPE back in 61.7-67 range. ZEC TRENDING UP (high 958).",
+    "03:21: P033 SOL long hit target 67.6 (+$74.70); P028 ETH short stopped at breakeven (-$2.13). Book flat.",
     "Dec 4 trade cap 6/6 reached: no new entries or armed orders until midnight.",
-    "Dec 4: baseline $9,723.79, equity $9,588.66 (-1.39%); +1% target $9,821.03; halt $9,432.08; 1%/day curve $10,615.20."
+    "Dec 4: baseline $9,723.79, equity $9,630.81 (-0.96%); +1% target $9,821.03; halt $9,432.08; 1%/day curve $10,615.20."
   ]
 }
