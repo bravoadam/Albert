@@ -1,11 +1,47 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-04 14:07 MST",
-  "sentiment": [],
+  "updated": "2026-12-04 15:25 MST",
+  "sentiment": [
+    {
+      "token": "BTC",
+      "sentiment": "extreme fear / shorts crowded",
+      "read": "@Anatolii_Volf (2:58 PM MST): BTC touched 47.5k and is fighting to hold 48k, after going through 50k 'with surprisingly little resistance'. @0xMG_Crypto: Fear & Greed 6, daily RSI ~18.6, key support 46-47k, breakdown 45.5k. @hypercopybot: 53 of 64 copyable HL traders short BTC. Trend supports the short; crowding and oversold RSI mean squeeze risk, so the stop sits above the 49,710 lower high.",
+      "as_of": "2026-12-04 15:25 MST"
+    },
+    {
+      "token": "SOL",
+      "sentiment": "bearish",
+      "read": "@TickCadence: BTC below 48k with $1.29B in 24h liquidations across BTC/ETH/SOL/XRP. @hypercopybot: SOL 14 short vs 4 long. @Dailychex: SOL RSI 27 (oversold).",
+      "as_of": "2026-12-04 15:25 MST"
+    },
+    {
+      "token": "ZEC",
+      "sentiment": "bullish but contested",
+      "read": "@Finora_EN: bullish while the 931-942 support holds, toward the 948 liquidity, but counter-trend vs BTC. @SurfShopCapital: bearish divergence and rejection so far. @AEGON_0X is publicly short on security-vulnerability concerns. @hypercopybot: ZEC 19 long / 16 short.",
+      "as_of": "2026-12-04 15:25 MST"
+    },
+    {
+      "token": "ETH",
+      "sentiment": "very crowded short",
+      "read": "@hypercopybot: 22 of 23 copyable HL traders short ETH, the clearest lean. @GTMarketsX: ETH ~1,500 after 50k BTC broke. Crowded, so only a pullback limit, no market chase.",
+      "as_of": "2026-12-04 15:25 MST"
+    },
+    {
+      "token": "HYPE",
+      "sentiment": "range",
+      "read": "@HypedLaunches: HYPE swept below 60, recovered to ~62.30 inside its wedge; ascending support 60-61. @hypercopybot: 13 long / 22 short.",
+      "as_of": "2026-12-04 15:25 MST"
+    }
+  ],
   "market_read": [
-    "Regime 2026-12-04 14:07 MST: BTC TRENDING DOWN: 13:00 hour flushed to 47,484 on 26.6k vol (heaviest of the day), wicked back to close 48.8k, now ~48.5k; OI still rising to 49.3k BTC; 50.1k resistance, 47.5k support. ETH new low 1,510.9, ~1,529 (1,565 resistance). SOL TRENDING DOWN, new low 60.42, ~62.1 (-8.8% 24h). HYPE relative strength, ~63.65 at the top of its 61.2-64 range. ZEC TRENDING UP: new high 983.96, ~974 (+4.5% 24h; 945 support).",
-    "No fills since 03:21 (P033 SOL target +$74.70; P028 ETH BE stop -$2.13). Book flat, no armed orders.",
-    "Dec 4 trade cap 6/6 reached: no new entries or armed orders until midnight.",
-    "Dec 4: baseline $9,723.79, equity $9,630.81 (-0.96%); +1% target $9,821.03; halt $9,432.08; 1%/day curve $10,615.20."
+    "RULE CHANGE 15:23 MST (Adam t24u): daily trade-count cap removed permanently. Risk-only limits: 0.5-1% per trade (1.5% A-grade), total open+armed <= 6% and <= room to -3% halt ($9,432.08 today), >= 2:1, hard stops at real structure. Anti-whipsaw: 3 stops within 2h -> 1h pause plus hourly-close confirmation before the next fade.",
+    "Regimes 15:24: BTC TRENDING DOWN ~48.1k (broke 50,092; low 47,484; LH 49,710/48,890; OI rising). ZEC TRENDING UP ~937 (HH 983.96; support 916-945). SOL TRENDING DOWN ~60.6 (low 60.30; LH 63.30). ETH TRENDING DOWN ~1,499 (low 1,494.6; LH 1,564.5). HYPE RANGE 61.2-64.9 ~62.3. XMR -16% (305), trend down, not traded.",
+    "Opened P035 BTC short, P036 SOL short, P037 ZEC long. Armed O051 BTC short 49,300, O052 ETH short 1,545, O053 HYPE long 61.3, O054 HYPE short 63.8 (expire 18:24). Open+armed risk $190.30 vs $196 room. Equity $9,630.43."
+  ],
+  "armed_orders": [
+    "O051",
+    "O052",
+    "O053",
+    "O054"
   ]
 }
