@@ -1,52 +1,40 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-03 17:05 MST",
+  "updated": "2026-12-03 18:00 MST",
   "sentiment": [
     {
       "token": "BTC",
-      "sentiment": "bearish-leaning / crowd short",
-      "read": "@0xPhantomDefi (3.0k imp): 'relief rally is over', another liquidation coming; @QQQ275Soon (2.2k imp) wants to short 54k to 50k. P022 range-mid long keeps its stop under 52k.",
-      "as_of": "2026-12-03 17:05 MST"
+      "sentiment": "neutral / macro-focused",
+      "read": "@Kylechasse (3.6k imp): Dec macro catalysts, private payrolls 76k vs 80k exp; @CryptoAnu_: 15m symmetrical triangle after the cascade. Range thesis intact.",
+      "as_of": "2026-12-03 18:00 MST"
     },
     {
       "token": "ZEC",
-      "sentiment": "bullish",
-      "read": "@0xWhaleHL: breakout of 1-month average; pullback held 935. Supports P021 trend long.",
-      "as_of": "2026-12-03 17:05 MST"
+      "sentiment": "mildly bullish",
+      "read": "@crypt0fre4k: post-quantum headlines lifting the Zcash ecosystem; no negative news. Supports P021.",
+      "as_of": "2026-12-03 18:00 MST"
     },
     {
       "token": "HYPE",
       "sentiment": "neutral",
-      "read": "@StalkHQ (3.0k imp) on HL top-trader positioning; no news.",
-      "as_of": "2026-12-03 17:05 MST"
-    },
-    {
-      "token": "ETH",
-      "sentiment": "no new signal",
-      "read": "Only market-update posts in the last 3h (ETH ~$1,626 per @ScarlettMetaX/CMC).",
-      "as_of": "2026-12-03 17:05 MST"
-    },
-    {
-      "token": "SOL",
-      "sentiment": "no new signal",
-      "read": "No notable price posts in the last 3h.",
-      "as_of": "2026-12-03 17:05 MST"
+      "read": "@joao_wedson (744 imp): 48 wallets = 50% of HYPE position value; @Hy_Purr_liquid: record $31B daily HL volume.",
+      "as_of": "2026-12-03 18:00 MST"
     }
   ],
   "market_read": [
-    "Regime 17:00 MST: BTC RANGE/CHOP 50,823-55,055, live ~52,950 (low-volume fade to mid). ETH RANGE/CHOP 1,565-1,664.5 (~1,615). HYPE RANGE/CHOP 57.00-67.01 (~65.21). SOL RANGE/CHOP 62.34-71.48 (~68.93). ZEC TRENDING UP; pullback held the 935 shelf (~943.8).",
-    "Fills since 16:02: O021 ZEC long @ 936 -> P021 (16:24); O020 BTC long @ 52,900 -> P022 (16:27).",
-    "Equity $9,757.83 (-0.67% on day vs baseline $9,823.56; +1% target $9,921.80; halt $9,528.85). 1%/day curve $10,510.10. Open+armed risk ~$196.",
-    "Expiring orders re-armed at the same levels to ~20:04 MST (O023-O029). From Dec 4: 6 new trades/day."
+    "Regime 18:00 MST: quiet low-volume chop. BTC RANGE/CHOP 50,823-55,055 (~52,870 mid). ETH 1,565-1,664.5 (~1,611). HYPE 57.00-67.01 (~65.16). SOL 62.34-71.48 (~69.19). ZEC TRENDING UP, 932-935 shelf held, ~948.5.",
+    "No fills this hour. Open: P021 ZEC long @ 936 (+$16.33), P022 BTC long @ 52,900 (-$0.90).",
+    "Equity $9,761.25 (-0.63% on day vs baseline $9,823.56; +1% target $9,921.80; halt $9,528.85). 1%/day curve $10,510.10. Open+armed risk ~$196.",
+    "O022 re-armed as O030 (HYPE short 66.95, exp 20:59). From Dec 4: 6 new trades/day."
   ],
   "armed_orders": [
-    "O022",
     "O023",
     "O024",
     "O025",
     "O026",
     "O027",
     "O028",
-    "O029"
+    "O029",
+    "O030"
   ]
 }
