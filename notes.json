@@ -1,31 +1,43 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-03 18:00 MST",
+  "updated": "2026-12-03 19:00 MST",
   "sentiment": [
     {
       "token": "BTC",
-      "sentiment": "neutral / macro-focused",
-      "read": "@Kylechasse (3.6k imp): Dec macro catalysts, private payrolls 76k vs 80k exp; @CryptoAnu_: 15m symmetrical triangle after the cascade. Range thesis intact.",
-      "as_of": "2026-12-03 18:00 MST"
+      "sentiment": "mixed",
+      "read": "@StalkHQ (2.4k imp): wallet flipped short->long 1,050 BTC at 54,215; @Anatolii_Volf (13k imp): two recoveries from ~51k sold aggressively; @CryptoAnu_: 15m triangle, vol compressing. Range thesis intact.",
+      "as_of": "2026-12-03 19:00 MST"
     },
     {
       "token": "ZEC",
-      "sentiment": "mildly bullish",
-      "read": "@crypt0fre4k: post-quantum headlines lifting the Zcash ecosystem; no negative news. Supports P021.",
-      "as_of": "2026-12-03 18:00 MST"
+      "sentiment": "bullish",
+      "read": "@BSCNews (6.2k imp): Grayscale ZEC ETF 3-day inflow streak (+$11.25M Dec); @coinranking: +22% on Bonsai post-quantum upgrade. Supports P021.",
+      "as_of": "2026-12-03 19:00 MST"
     },
     {
       "token": "HYPE",
+      "sentiment": "neutral (thin)",
+      "read": "Mostly spam; @RichPeterLi bullish $125 6-mo target (low reach). No news.",
+      "as_of": "2026-12-03 19:00 MST"
+    },
+    {
+      "token": "ETH",
       "sentiment": "neutral",
-      "read": "@joao_wedson (744 imp): 48 wallets = 50% of HYPE position value; @Hy_Purr_liquid: record $31B daily HL volume.",
-      "as_of": "2026-12-03 18:00 MST"
+      "read": "@Finora_EN liq map: short liqs ~1,864, long liqs ~1,451. No catalyst.",
+      "as_of": "2026-12-03 19:00 MST"
+    },
+    {
+      "token": "SOL",
+      "sentiment": "neutral",
+      "read": "@Finora_EN liq map: short liqs ~79.3, long liqs ~61.3. No catalyst.",
+      "as_of": "2026-12-03 19:00 MST"
     }
   ],
   "market_read": [
-    "Regime 18:00 MST: quiet low-volume chop. BTC RANGE/CHOP 50,823-55,055 (~52,870 mid). ETH 1,565-1,664.5 (~1,611). HYPE 57.00-67.01 (~65.16). SOL 62.34-71.48 (~69.19). ZEC TRENDING UP, 932-935 shelf held, ~948.5.",
-    "No fills this hour. Open: P021 ZEC long @ 936 (+$16.33), P022 BTC long @ 52,900 (-$0.90).",
-    "Equity $9,761.25 (-0.63% on day vs baseline $9,823.56; +1% target $9,921.80; halt $9,528.85). 1%/day curve $10,510.10. Open+armed risk ~$196.",
-    "O022 re-armed as O030 (HYPE short 66.95, exp 20:59). From Dec 4: 6 new trades/day."
+    "Regime 19:00 MST: thin low-volume chop. BTC RANGE/CHOP 50,823-55,055 (~52,560). ETH 1,565-1,664.5 (~1,602). HYPE 57.00-67.01 (~64.64). SOL 62.34-71.48 (~68.66). ZEC TRENDING UP (~951, high 978.64).",
+    "P021 ZEC hit +1R (18:00 high 968.8): stop moved to breakeven 937. P022 BTC long @ 52,900 (-$10.55).",
+    "Equity $9,757.31 (-0.67% on day vs baseline $9,823.56; +1% target $9,921.80; halt $9,528.85). 1%/day curve $10,510.10. Open+armed risk ~$171.",
+    "No fills this hour. Armed O023-O030 at range edges. From Dec 4: 6 new trades/day."
   ],
   "armed_orders": [
     "O023",
