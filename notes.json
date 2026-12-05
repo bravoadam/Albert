@@ -1,53 +1,44 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-05 03:08 MST",
+  "updated": "2026-12-05 04:06 MST",
   "sentiment": [
     {
+      "token": "ZEC",
+      "sentiment": "mixed",
+      "read": "@0xWhaleHL: daily 'losing momentum'. @zecstats_: ZEC +5.9% vs BTC in 24h. @Ivankatrumpx45: privacy/quantum coins counter-trend rallying.",
+      "as_of": "2026-12-05 04:06 MST"
+    },
+    {
       "token": "BTC",
-      "sentiment": "bearish-leaning, squeeze risk overhead",
-      "read": "@Abu_Cartel (42.7k imp): 'Black Days', BTC ~65% off ATH, record liquidations. @freeearningidea/@x_MrXvn: short-liq clusters ~45.5K-57K above. @cryptowithgopal: rising wedge.",
-      "as_of": "2026-12-05 03:08 MST"
+      "sentiment": "capitulation + dip buying",
+      "read": "@OVmarkets: 'biggest liquidation event I saw live'. @Woo_Minkyu: liqs flipped to 85% shorts on the bounce, spot +7.0K BTC net since low. @Rus_Khairullin: 8,350 Satoshi-era BTC moved.",
+      "as_of": "2026-12-05 04:06 MST"
     },
     {
       "token": "ETH",
-      "sentiment": "bearish",
-      "read": "@chartseekers: 1,425-1,365 key zone, weakness. @cryptowithgopal: rising wedge, breakdown below 1,390.",
-      "as_of": "2026-12-05 03:08 MST"
-    },
-    {
-      "token": "SOL",
-      "sentiment": "bearish-mixed",
-      "read": "@cryptowithgopal: triangle breakdown. @gandreou007: 52 crash wick, watching for a retest.",
-      "as_of": "2026-12-05 03:08 MST"
+      "sentiment": "oversold talk",
+      "read": "@TATrader_Alan: weekly RSI oversold. @Yaki_fomoArt: ETH/BTC +13% this week.",
+      "as_of": "2026-12-05 04:06 MST"
     },
     {
       "token": "HYPE",
-      "sentiment": "constructive",
-      "read": "@HypedLaunches: $22.65M buybacks/burns Dec 3. @nahnah64: Assistance Fund bought 102k HYPE (~$6.2M) ~61 in 24h. @hypedexer: $1.66B liquidated Dec 3-4, 87% longs.",
-      "as_of": "2026-12-05 03:08 MST"
-    },
-    {
-      "token": "ZEC",
-      "sentiment": "bearish chart",
-      "read": "@cryptowithgopal: double top near 980, breakdown. @ClipsNotMagz: trader '420K deep' on a high ZEC long.",
-      "as_of": "2026-12-05 03:08 MST"
+      "sentiment": "fundamentally bullish",
+      "read": "@solidintel_x (8.6k imp): BlackRock puts Hyperliquid at $748M annual revenue, highlights buyback. @EarnWithChamo: $37.7M buybacks in 7 days.",
+      "as_of": "2026-12-05 04:06 MST"
     }
   ],
   "market_read": [
-    "Regime 03:08: 4h TRENDING DOWN; 1h RANGE/CHOP on fading volume. BTC 44,011-45,409 (~44,710), ETH 1,379.9-1,419.2, SOL 56.56-58.12, HYPE 57.54-60.64; ZEC 1h downtrend (lower highs, low 798.2). Funding flat.",
-    "Since 02:04: P048 ETH short hit target 1,383 (+$21.96). O072/O073 cancelled by the anti-whipsaw pause (ended 02:45).",
-    "Book flat; 9 orders armed (expire ~06:08), ~$213 total risk: range-edge fades on BTC/ETH/HYPE/SOL, ZEC lower-high short, with-trend breakdown stop-entries on BTC 43,950 and ZEC 796.",
-    "Day Dec 5: $9,474.97 vs baseline $9,502.68 (-0.29%); +1% target $9,597.71; -3% halt $9,217.60; 1%/day curve $10,721.35."
+    "Regime 04:06: HIGH-VOL EVENT (03:00 liquidation flush BTC 44,951 -> 41,922 -> 44,120) inside 4h TRENDING DOWN. ETH event range 1,365.6-1,423.5; SOL 55.22-57.66; HYPE broke 57.54 range low; ZEC 776-839.",
+    "03:00 hour fills: ETH short +$53.09 (target), BTC breakdown short +$54.55 (target), HYPE long -$25.51, BTC long -$24.90, ZEC breakdown short -$28.17 (stops). Net +$29.06.",
+    "Open: P056 ZEC short @836, stop moved to 840 (~breakeven), target 795.",
+    "Armed: O075 BTC short lim 45,250; O081 SOL short lim 57.95 (exp 06:08); O084 ETH short lim 1,418; O085 BTC short stop 41,650; O086 HYPE short lim 58.0 (exp 07:03). O080 cancelled.",
+    "Day Dec 5: $9,526.64 vs baseline $9,502.68 (+0.25%); +1% target $9,597.71; 1%/day curve $10,721.35."
   ],
   "armed_orders": [
     "O075",
-    "O076",
-    "O077",
-    "O078",
-    "O079",
-    "O080",
     "O081",
-    "O082",
-    "O083"
+    "O084",
+    "O085",
+    "O086"
   ]
 }
