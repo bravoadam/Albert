@@ -20,10 +20,10 @@
       "stop": 888.0,
       "target": 772.0,
       "fees_paid": 0.144,
-      "funding_accrued": 0.0,
+      "funding_accrued": 0.0029,
       "opened_at": "2026-12-04 19:12:00 MST",
       "opened_ms": 1796436720000,
-      "last_check_ms": 1796437202829,
+      "last_check_ms": 1796439840606,
       "mid_at_entry": 848.54,
       "funding_hourly_at_entry": 1.25e-05,
       "risk_usd_at_stop": 14.59,
@@ -31,8 +31,8 @@
       "thesis": "[O062 limit @ 850.0] TRENDING DOWN: ZEC broke 872 support, 928 -> 802 (6PM low 802.1, close 817). Short a pullback to the 850 breakdown zone; stop 888 above the 6PM high 886.6; target 772.",
       "order_id": "O062",
       "opened_by": "pending order O062",
-      "mark": 832.935,
-      "unrealized_pnl_usd": 6.42
+      "mark": 845.63,
+      "unrealized_pnl_usd": 1.65
     },
     {
       "id": "P044",
@@ -49,10 +49,10 @@
       "stop": 1410.0,
       "target": 1355.0,
       "fees_paid": 2.0565,
-      "funding_accrued": 0.0,
+      "funding_accrued": 0.0418,
       "opened_at": "2026-12-04 19:20:00 MST",
       "opened_ms": 1796437200000,
-      "last_check_ms": 1796437202829,
+      "last_check_ms": 1796439840606,
       "mid_at_entry": 1394.21,
       "funding_hourly_at_entry": 0.0,
       "risk_usd_at_stop": 53.25,
@@ -60,8 +60,8 @@
       "thesis": "[O064 limit @ 1395.0] TRENDING DOWN: 6PM lower high 1,399.7, live ~1,389. Short a pullback at 1,395; stop 1,410 beyond that high; target 1,355.",
       "order_id": "O064",
       "opened_by": "pending order O064",
-      "mark": 1394.295,
-      "unrealized_pnl_usd": 2.31
+      "mark": 1395.25,
+      "unrealized_pnl_usd": -0.78
     }
   ],
   "closed_trades": [
@@ -2975,6 +2975,22 @@
       "open_positions": 2,
       "note": "O064 filled: P044 @ 1395 (2026-12-04 19:20:00 MST)",
       "price_source": "coinbase"
+    },
+    {
+      "ts": "2026-12-04 20:03:46 MST",
+      "equity": 9671.09,
+      "cash": 9665.89,
+      "open_positions": 2,
+      "note": "gap 2383s backfill; mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-04 20:04:00 MST",
+      "equity": 9666.76,
+      "cash": 9665.89,
+      "open_positions": 2,
+      "note": "mark",
+      "price_source": "hyperliquid"
     }
   ],
   "risk_summary_at_open": {
@@ -4677,8 +4693,52 @@
       "risk_pct_equity": 0.551,
       "rr": 4.1,
       "live_at_placement": 56.41
+    },
+    {
+      "id": "O066",
+      "created": "2026-12-04 20:04:24 MST",
+      "created_ms": 1796439864089,
+      "venue": "Hyperliquid perp",
+      "coin": "BTC",
+      "side": "long",
+      "type": "limit",
+      "trigger": 43200.0,
+      "notional_usd": 2200.0,
+      "leverage": 5.0,
+      "stop": 42700.0,
+      "target": 44300.0,
+      "expires": "2026-12-04 23:04:24 MST",
+      "expires_ms": 1796450664089,
+      "reasoning": "RANGE inside a 4h downtrend: BTC 43,084-45,029 since the 18:00 low (19:00 bounce to 45,029). Fade the range low at 43,200; stop 42,700 below the 43,084/42,999 lows; target 44,300 toward the upper range. Pairs with the O063 short at the top edge.",
+      "status": "armed",
+      "risk_usd": 27.44,
+      "risk_pct_equity": 0.284,
+      "rr": 2.2,
+      "live_at_placement": 44208.5
+    },
+    {
+      "id": "O067",
+      "created": "2026-12-04 20:04:24 MST",
+      "created_ms": 1796439864956,
+      "venue": "Hyperliquid perp",
+      "coin": "HYPE",
+      "side": "short",
+      "type": "limit",
+      "trigger": 59.2,
+      "notional_usd": 1200.0,
+      "leverage": 3.0,
+      "stop": 60.3,
+      "target": 56.95,
+      "expires": "2026-12-04 23:04:24 MST",
+      "expires_ms": 1796450664956,
+      "reasoning": "RANGE/TREND DOWN: HYPE 56.9-59.3 since 18:00 with lower highs (62.4 -> 60.2 -> 59.3). Short the range top at 59.2; stop 60.3 above the 18:00 high 60.18; target 56.95 at the range low.",
+      "status": "armed",
+      "risk_usd": 23.38,
+      "risk_pct_equity": 0.242,
+      "rr": 2.05,
+      "live_at_placement": 58.5495
     }
   ],
-  "last_checked_ms": 1796437200000,
-  "last_checked": "2026-12-04 19:20:00 MST"
+  "last_checked_ms": 1796439840000,
+  "last_checked": "2026-12-04 20:04:00 MST"
 }
