@@ -2,7 +2,7 @@
   "book": "Adam mock crypto paper-trading book (PAPER ONLY)",
   "base_currency": "USDT",
   "starting_equity": 10000.0,
-  "cash": 9497.8598,
+  "cash": 9496.6448,
   "created_at": "2026-11-28 02:22:36 MST",
   "open_positions": [
     {
@@ -20,10 +20,10 @@
       "stop": 856.0,
       "target": 772.0,
       "fees_paid": 0.144,
-      "funding_accrued": 0.0044,
+      "funding_accrued": 0.005,
       "opened_at": "2026-12-04 19:12:00 MST",
       "opened_ms": 1796436720000,
-      "last_check_ms": 1796450535332,
+      "last_check_ms": 1796453873604,
       "mid_at_entry": 848.54,
       "funding_hourly_at_entry": 1.25e-05,
       "risk_usd_at_stop": 2.73,
@@ -31,8 +31,8 @@
       "thesis": "[O062 limit @ 850.0] TRENDING DOWN: ZEC broke 872 support, 928 -> 802 (6PM low 802.1, close 817). Short a pullback to the 850 breakdown zone; stop 888 above the 6PM high 886.6; target 772.",
       "order_id": "O062",
       "opened_by": "pending order O062",
-      "mark": 828.715,
-      "unrealized_pnl_usd": 8.02,
+      "mark": 833.835,
+      "unrealized_pnl_usd": 6.09,
       "adjustments": [
         {
           "at": "2026-12-04 22:08 MST",
@@ -51,6 +51,64 @@
           "why": "trail above 22:00 lower high 853.48"
         }
       ]
+    },
+    {
+      "id": "P048",
+      "venue": "Hyperliquid perp",
+      "instrument": "ETH-PERP",
+      "coin": "ETH",
+      "side": "short",
+      "size": 0.851064,
+      "entry": 1410.0,
+      "notional_usd": 1200.0,
+      "leverage": 5.0,
+      "margin_usd": 240.0,
+      "est_liq_px": 1663.8,
+      "stop": 1421.0,
+      "target": 1383.0,
+      "fees_paid": 0.54,
+      "funding_accrued": 0.012,
+      "opened_at": "2026-12-04 23:09:00 MST",
+      "opened_ms": 1796450940000,
+      "last_check_ms": 1796453873604,
+      "mid_at_entry": 1409.9,
+      "funding_hourly_at_entry": 1.25e-05,
+      "risk_usd_at_stop": 10.44,
+      "risk_pct_equity": 0.11,
+      "thesis": "[O071 limit @ 1410.0] RANGE inside 4h downtrend, confirmed fade: 22:00 hourly wicked 1,417.5 above the 1,412 range top and closed 1,396.5. Short a retest of 1,410; stop 1,421 above the wick; target 1,383 (range mid/low side). R:R ~2.45.",
+      "order_id": "O071",
+      "opened_by": "pending order O071",
+      "mark": 1407.45,
+      "unrealized_pnl_usd": 2.18
+    },
+    {
+      "id": "P049",
+      "venue": "Hyperliquid perp",
+      "instrument": "BTC-PERP",
+      "coin": "BTC",
+      "side": "short",
+      "size": 0.033408,
+      "entry": 44900.0,
+      "notional_usd": 1500.0,
+      "leverage": 5.0,
+      "margin_usd": 300.0,
+      "est_liq_px": 53318.75,
+      "stop": 45400.0,
+      "target": 43700.0,
+      "fees_paid": 0.675,
+      "funding_accrued": 0.0128,
+      "opened_at": "2026-12-04 23:16:00 MST",
+      "opened_ms": 1796451360000,
+      "last_check_ms": 1796453873604,
+      "mid_at_entry": 44843.0,
+      "funding_hourly_at_entry": 1.25e-05,
+      "risk_usd_at_stop": 18.05,
+      "risk_pct_equity": 0.19,
+      "thesis": "[O070 limit @ 44900.0] RANGE inside 4h downtrend, confirmed fade: 22:00 hourly wicked 45,270 above the 45,029 range top and closed back at 44,305 (failed close outside, falling volume). Short a retest of 44,900; stop 45,400 above the 45,270 wick (real structure); target 43,700 toward the range low. R:R 2.4.",
+      "order_id": "O070",
+      "opened_by": "pending order O070",
+      "mark": 44967.5,
+      "unrealized_pnl_usd": -2.24
     }
   ],
   "closed_trades": [
@@ -3154,6 +3212,14 @@
       "open_positions": 1,
       "note": "gap 3072s backfill; mark",
       "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-04 23:57:53 MST",
+      "equity": 9502.68,
+      "cash": 9496.64,
+      "open_positions": 3,
+      "note": "gap 2990s backfill; O071 filled: P048 @ 1410 (2026-12-04 23:09:00 MST); O070 filled: P049 @ 44900 (2026-12-04 23:16:00 MST)",
+      "price_source": "hyperliquid"
     }
   ],
   "risk_summary_at_open": {
@@ -4984,11 +5050,17 @@
       "expires": "2026-12-05 02:02:51 MST",
       "expires_ms": 1796461371854,
       "reasoning": "RANGE inside 4h downtrend, confirmed fade: 22:00 hourly wicked 45,270 above the 45,029 range top and closed back at 44,305 (failed close outside, falling volume). Short a retest of 44,900; stop 45,400 above the 45,270 wick (real structure); target 43,700 toward the range low. R:R 2.4.",
-      "status": "armed",
+      "status": "filled",
       "risk_usd": 18.05,
       "risk_pct_equity": 0.19,
       "rr": 2.4,
-      "live_at_placement": 44447.5
+      "live_at_placement": 44447.5,
+      "closed_at": "2026-12-04 23:16:00 MST",
+      "closed_ms": 1796451360000,
+      "fill_px": 44900.0,
+      "fill_ms": 1796451360000,
+      "position_id": "P049",
+      "status_note": "filled as P049"
     },
     {
       "id": "O071",
@@ -5006,13 +5078,19 @@
       "expires": "2026-12-05 02:02:52 MST",
       "expires_ms": 1796461372844,
       "reasoning": "RANGE inside 4h downtrend, confirmed fade: 22:00 hourly wicked 1,417.5 above the 1,412 range top and closed 1,396.5. Short a retest of 1,410; stop 1,421 above the wick; target 1,383 (range mid/low side). R:R ~2.45.",
-      "status": "armed",
+      "status": "filled",
       "risk_usd": 10.44,
       "risk_pct_equity": 0.11,
       "rr": 2.45,
-      "live_at_placement": 1399.05
+      "live_at_placement": 1399.05,
+      "closed_at": "2026-12-04 23:09:00 MST",
+      "closed_ms": 1796450940000,
+      "fill_px": 1410.0,
+      "fill_ms": 1796450940000,
+      "position_id": "P048",
+      "status_note": "filled as P048"
     }
   ],
-  "last_checked_ms": 1796450520000,
-  "last_checked": "2026-12-04 23:02:00 MST"
+  "last_checked_ms": 1796453880000,
+  "last_checked": "2026-12-04 23:58:00 MST"
 }
