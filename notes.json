@@ -1,29 +1,29 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-05 09:08 MST",
+  "updated": "2026-12-05 10:02 MST",
   "sentiment": [
     {
       "token": "BTC",
-      "sentiment": "fear, but whales buying the dip",
-      "read": "@lookonchain (29k imp): new wallet put 14.5M USDC on Hyperliquid and opened a 20x long on 1,246 BTC (liq 31,633). @Mr_LeverageX: pension-usdt.eth 3x long 218 BTC at 41,872. @MizerXBT: flipped long, avg 44.8k. @ArslanOnChain: HL whale short from ~47,828 up $12.1M. Bounce bids vs. a bearish tape.",
-      "as_of": "2026-12-05 09:08 MST"
+      "sentiment": "relief bounce, low signal",
+      "read": "@tcozipla: BTC fell 20%, then rebounded 7.5%. @rittikd: Binance earmarks at least $10M for post-quantum work as BTC revisits its lows. Earlier this morning: whale 20x longs (@lookonchain).",
+      "as_of": "2026-12-05 10:02 MST"
     },
     {
       "token": "ETH",
-      "sentiment": "bearish, with relative strength",
-      "read": "@Web3Niels (2.9k): ETH and BTC at cycle lows but ETH/BTC at a 2-month high. @0xSweep: ETH ~61% below BitMine's estimated average cost.",
-      "as_of": "2026-12-05 09:08 MST"
+      "sentiment": "no token-specific signal",
+      "read": "The search since 9:05 AM MST returned only spam/NFT posts; nothing actionable.",
+      "as_of": "2026-12-05 10:02 MST"
+    },
+    {
+      "token": "HYPE",
+      "sentiment": "supportive",
+      "read": "@HypedLaunches: HYPE leads 30-day token buybacks at $85.9M (vs NEAR $1.7M). That contradicts the short (closed).",
+      "as_of": "2026-12-05 10:02 MST"
     },
     {
       "token": "SOL",
       "sentiment": "bearish / fearful",
       "read": "@crayak: SOL -15% today, -22% on the week. @JayTrades86 bought spot at 55. @Finora_EN 1h bearish.",
-      "as_of": "2026-12-05 09:08 MST"
-    },
-    {
-      "token": "HYPE",
-      "sentiment": "neutral-positive (venue whale flow)",
-      "read": "Hyperliquid whale flow dominates the BTC chatter (@lookonchain 20x BTC long, @ArslanOnChain whale short in profit). @gandreou007: HYPE only down ~9% on the week; strength leads the bounce.",
       "as_of": "2026-12-05 09:08 MST"
     },
     {
@@ -34,22 +34,10 @@
     }
   ],
   "market_read": [
-    "Regime 09:08: RANGE/CHOP rolling over inside the 4h TRENDING DOWN. 08:00 printed lower highs and weak closes: BTC h43,156 c42,272 (vs 07:00 h43,925); ETH h1,317 c1,288; SOL h55.62 c54.14; HYPE h57.76 c56.65; ZEC h797.5 c773.7. Live: BTC 42,224, ETH 1,284.1, SOL 53.97, HYPE 56.43, ZEC 771.9.",
-    "No fills this hour. Shorts moved down to the 08:00 lower highs (O106-O110); range-low longs O096/O098/O100/O102/O104 and the BTC breakdown stop-entry O105 kept; added the SOL breakdown stop-entry O111 below 53.04.",
-    "Day Dec 5: $9,568.68 vs baseline $9,502.68 (+0.69%); +1% target $9,597.71; -3% halt $9,217.60; 1%/day curve $10,721.35 (book $1,152.67 behind)."
+    "Regime 10:02: RANGE/CHOP, short squeeze back into the upper half of the range. The 09:00 hourly closed at the highs on every major: BTC l42,015 -> c43,364 (above the 08:00 43,156 lower high), ETH c1,313.7, SOL c55.73, HYPE c57.65, ZEC l751 -> c804.7. BTC range 40,806-43,925 still intact. Live: BTC 43,284, ETH 1,311.9, SOL 55.65, HYPE 57.71, ZEC 801.8.",
+    "09:00 hour: ZEC long +$42.96 (target). BTC/SOL/ZEC lower-high shorts stopped 09:57-09:59 (-$59.63). HYPE/ETH shorts cut at 10:00 on the broken thesis (-$12.93). Net -$29.60.",
+    "Anti-whipsaw pause until 10:59 (3 stops in 3 min). All armed orders cancelled. Re-arm after the 10:00 hourly close confirms direction.",
+    "Day Dec 5: $9,539.08 vs baseline $9,502.68 (+0.38%); +1% target $9,597.71; -3% halt $9,217.60; 1%/day curve $10,721.35 (book $1,182.27 behind)."
   ],
-  "armed_orders": [
-    "O106 BTC short lim 42,950 / 43,300 / 41,700",
-    "O096 BTC long lim 41,500 / 40,650 / 43,300",
-    "O105 BTC short stop-entry 40,600 / 41,500 / 38,600",
-    "O107 ETH short lim 1,308 / 1,322 / 1,265",
-    "O098 ETH long lim 1,265 / 1,238 / 1,320",
-    "O108 SOL short lim 55.3 / 55.8 / 53.6",
-    "O100 SOL long lim 53.6 / 52.9 / 55.2",
-    "O111 SOL short stop-entry 52.95 / 53.8 / 51.0",
-    "O109 HYPE short lim 57.6 / 58.1 / 56.0",
-    "O102 HYPE long lim 55.2 / 54.4 / 56.9",
-    "O110 ZEC short lim 795 / 805 / 760",
-    "O104 ZEC long lim 752 / 737 / 785"
-  ]
+  "armed_orders": []
 }
