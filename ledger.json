@@ -17,22 +17,22 @@
       "leverage": 3.0,
       "margin_usd": 106.67,
       "est_liq_px": 1090.833333,
-      "stop": 872.0,
+      "stop": 856.0,
       "target": 772.0,
       "fees_paid": 0.144,
-      "funding_accrued": 0.0102,
+      "funding_accrued": 0.0044,
       "opened_at": "2026-12-04 19:12:00 MST",
       "opened_ms": 1796436720000,
-      "last_check_ms": 1796447124854,
+      "last_check_ms": 1796450535332,
       "mid_at_entry": 848.54,
       "funding_hourly_at_entry": 1.25e-05,
-      "risk_usd_at_stop": 8.76,
+      "risk_usd_at_stop": 2.73,
       "risk_pct_equity": 0.151,
       "thesis": "[O062 limit @ 850.0] TRENDING DOWN: ZEC broke 872 support, 928 -> 802 (6PM low 802.1, close 817). Short a pullback to the 850 breakdown zone; stop 888 above the 6PM high 886.6; target 772.",
       "order_id": "O062",
       "opened_by": "pending order O062",
-      "mark": 837.68,
-      "unrealized_pnl_usd": 4.65,
+      "mark": 828.715,
+      "unrealized_pnl_usd": 8.02,
       "adjustments": [
         {
           "at": "2026-12-04 22:08 MST",
@@ -41,6 +41,14 @@
             872.0
           ],
           "why": "trail above 21:00 swing high 864 (real structure); trims open risk under the -3% halt room"
+        },
+        {
+          "at": "2026-12-04 23:04 MST",
+          "stop": [
+            872.0,
+            856.0
+          ],
+          "why": "trail above 22:00 lower high 853.48"
         }
       ]
     }
@@ -3138,6 +3146,14 @@
       "open_positions": 1,
       "note": "gap 3560s backfill; P046 BTC STOP @ 44694.6 pnl $-28.89 (2026-12-04 21:10:00 MST); P047 HYPE STOP @ 60.3603 pnl $-24.6 (2026-12-04 21:13:00 MST); O068 cancelled: anti-whipsaw pause until 2026-12-04 22:13:00 MST (3 stops within 2h) (2026-12-04 21:13:00 MST); P044 ETH STOP @ 1411.41 pnl $-57.77 (2026-12-04 21:28:00 MST)",
       "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-04 23:02:15 MST",
+      "equity": 9505.88,
+      "cash": 9497.86,
+      "open_positions": 1,
+      "note": "gap 3072s backfill; mark",
+      "price_source": "hyperliquid"
     }
   ],
   "risk_summary_at_open": {
@@ -4869,11 +4885,13 @@
       "expires": "2026-12-04 23:04:24 MST",
       "expires_ms": 1796450664089,
       "reasoning": "RANGE inside a 4h downtrend: BTC 43,084-45,029 since the 18:00 low (19:00 bounce to 45,029). Fade the range low at 43,200; stop 42,700 below the 43,084/42,999 lows; target 44,300 toward the upper range. Pairs with the O063 short at the top edge.",
-      "status": "armed",
+      "status": "cancelled",
       "risk_usd": 27.44,
       "risk_pct_equity": 0.284,
       "rr": 2.2,
-      "live_at_placement": 44208.5
+      "live_at_placement": 44208.5,
+      "closed_at": "2026-12-04 23:02:50 MST",
+      "status_note": "expiring 23:04, BTC 44.4k far from 43.2k; frees halt room for range-top fades"
     },
     {
       "id": "O067",
@@ -4949,8 +4967,52 @@
       "risk_pct_equity": 0.252,
       "rr": 2.17,
       "live_at_placement": 56.1025
+    },
+    {
+      "id": "O070",
+      "created": "2026-12-04 23:02:51 MST",
+      "created_ms": 1796450571854,
+      "venue": "Hyperliquid perp",
+      "coin": "BTC",
+      "side": "short",
+      "type": "limit",
+      "trigger": 44900.0,
+      "notional_usd": 1500.0,
+      "leverage": 5.0,
+      "stop": 45400.0,
+      "target": 43700.0,
+      "expires": "2026-12-05 02:02:51 MST",
+      "expires_ms": 1796461371854,
+      "reasoning": "RANGE inside 4h downtrend, confirmed fade: 22:00 hourly wicked 45,270 above the 45,029 range top and closed back at 44,305 (failed close outside, falling volume). Short a retest of 44,900; stop 45,400 above the 45,270 wick (real structure); target 43,700 toward the range low. R:R 2.4.",
+      "status": "armed",
+      "risk_usd": 18.05,
+      "risk_pct_equity": 0.19,
+      "rr": 2.4,
+      "live_at_placement": 44447.5
+    },
+    {
+      "id": "O071",
+      "created": "2026-12-04 23:02:52 MST",
+      "created_ms": 1796450572844,
+      "venue": "Hyperliquid perp",
+      "coin": "ETH",
+      "side": "short",
+      "type": "limit",
+      "trigger": 1410.0,
+      "notional_usd": 1200.0,
+      "leverage": 5.0,
+      "stop": 1421.0,
+      "target": 1383.0,
+      "expires": "2026-12-05 02:02:52 MST",
+      "expires_ms": 1796461372844,
+      "reasoning": "RANGE inside 4h downtrend, confirmed fade: 22:00 hourly wicked 1,417.5 above the 1,412 range top and closed 1,396.5. Short a retest of 1,410; stop 1,421 above the wick; target 1,383 (range mid/low side). R:R ~2.45.",
+      "status": "armed",
+      "risk_usd": 10.44,
+      "risk_pct_equity": 0.11,
+      "rr": 2.45,
+      "live_at_placement": 1399.05
     }
   ],
-  "last_checked_ms": 1796447160000,
-  "last_checked": "2026-12-04 22:06:00 MST"
+  "last_checked_ms": 1796450520000,
+  "last_checked": "2026-12-04 23:02:00 MST"
 }
