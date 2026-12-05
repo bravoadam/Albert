@@ -1,41 +1,53 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-05 02:04 MST",
+  "updated": "2026-12-05 03:08 MST",
   "sentiment": [
     {
       "token": "BTC",
-      "sentiment": "split: squeeze vs sell wall",
-      "read": "@TwinTulips: crowded shorts, 'squeeze ... biblical'. @AndreeaTomoiag3: weekly decision point at 45K, else 39-40K. @ValeriusLabs: $32.1M sell wall at 45,200-45,600 on Hyperliquid.",
-      "as_of": "2026-12-05 02:04 MST"
+      "sentiment": "bearish-leaning, squeeze risk overhead",
+      "read": "@Abu_Cartel (42.7k imp): 'Black Days', BTC ~65% off ATH, record liquidations. @freeearningidea/@x_MrXvn: short-liq clusters ~45.5K-57K above. @cryptowithgopal: rising wedge.",
+      "as_of": "2026-12-05 03:08 MST"
     },
     {
       "token": "ETH",
-      "sentiment": "bearish structure",
-      "read": "@cryptowithgopal: rising wedge after the downtrend. @TheMoneyApe (2.3k imp): Bitfinex ETH longs at a 5-year high while ETH is at a 3-year low. Supports the short.",
-      "as_of": "2026-12-05 02:04 MST"
+      "sentiment": "bearish",
+      "read": "@chartseekers: 1,425-1,365 key zone, weakness. @cryptowithgopal: rising wedge, breakdown below 1,390.",
+      "as_of": "2026-12-05 03:08 MST"
+    },
+    {
+      "token": "SOL",
+      "sentiment": "bearish-mixed",
+      "read": "@cryptowithgopal: triangle breakdown. @gandreou007: 52 crash wick, watching for a retest.",
+      "as_of": "2026-12-05 03:08 MST"
     },
     {
       "token": "HYPE",
       "sentiment": "constructive",
-      "read": "@hypedexer: $1.66B liquidated on HL Dec 3-4, 87% longs. @HypedLaunches: $4.30M of 24h buybacks/burns. Supports the long limit.",
-      "as_of": "2026-12-05 02:04 MST"
+      "read": "@HypedLaunches: $22.65M buybacks/burns Dec 3. @nahnah64: Assistance Fund bought 102k HYPE (~$6.2M) ~61 in 24h. @hypedexer: $1.66B liquidated Dec 3-4, 87% longs.",
+      "as_of": "2026-12-05 03:08 MST"
     },
     {
-      "token": "SOL",
-      "sentiment": "bearish",
-      "read": "@cryptowithgopal: SOL breaking down from a major triangle. Headwind for the long limit.",
-      "as_of": "2026-12-05 02:04 MST"
+      "token": "ZEC",
+      "sentiment": "bearish chart",
+      "read": "@cryptowithgopal: double top near 980, breakdown. @ClipsNotMagz: trader '420K deep' on a high ZEC long.",
+      "as_of": "2026-12-05 03:08 MST"
     }
   ],
   "market_read": [
-    "Regime 02:04: 4h TRENDING DOWN; 1h pushing UP on low volume. BTC closed 01:00 at 45,214 above the old 45,029 top (high 45,409) but volume was low (not confirmed); new box 44,650-45,409, sell wall 45.2-45.6K. ETH lagging under 1,419; SOL 57.22-58.12; HYPE 59.14-60.44; ZEC ~826.",
-    "01:00 hour: O074 BTC breakdown short filled 44,650 and stopped 45,195 (-$22.59); P049 BTC short stopped 45,445 (-$19.53). Anti-whipsaw pause until 02:45.",
-    "Open: P048 ETH short @1,410 (1,421 / 1,383).",
-    "Armed: O072 HYPE long lim 59.0 / 58.4 / 60.5; O073 SOL long lim 57.1 / 56.6 / 58.3 (expire 04:01, can't fill before 02:45).",
-    "Day Dec 5: $9,453.41 vs baseline $9,502.68 (-0.52%); +1% target $9,597.71; -3% halt $9,217.60; 1%/day curve $10,721.35."
+    "Regime 03:08: 4h TRENDING DOWN; 1h RANGE/CHOP on fading volume. BTC 44,011-45,409 (~44,710), ETH 1,379.9-1,419.2, SOL 56.56-58.12, HYPE 57.54-60.64; ZEC 1h downtrend (lower highs, low 798.2). Funding flat.",
+    "Since 02:04: P048 ETH short hit target 1,383 (+$21.96). O072/O073 cancelled by the anti-whipsaw pause (ended 02:45).",
+    "Book flat; 9 orders armed (expire ~06:08), ~$213 total risk: range-edge fades on BTC/ETH/HYPE/SOL, ZEC lower-high short, with-trend breakdown stop-entries on BTC 43,950 and ZEC 796.",
+    "Day Dec 5: $9,474.97 vs baseline $9,502.68 (-0.29%); +1% target $9,597.71; -3% halt $9,217.60; 1%/day curve $10,721.35."
   ],
   "armed_orders": [
-    "O072",
-    "O073"
+    "O075",
+    "O076",
+    "O077",
+    "O078",
+    "O079",
+    "O080",
+    "O081",
+    "O082",
+    "O083"
   ]
 }
