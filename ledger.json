@@ -2,9 +2,39 @@
   "book": "Adam mock crypto paper-trading book (PAPER ONLY)",
   "base_currency": "USDT",
   "starting_equity": 10000.0,
-  "cash": 9436.7011,
+  "cash": 9436.1161,
   "created_at": "2026-11-28 02:22:36 MST",
-  "open_positions": [],
+  "open_positions": [
+    {
+      "id": "P071",
+      "venue": "Hyperliquid perp",
+      "instrument": "ZEC-PERP",
+      "coin": "ZEC",
+      "side": "short",
+      "size": 1.547619,
+      "entry": 840.0,
+      "notional_usd": 1300.0,
+      "leverage": 3.0,
+      "margin_usd": 433.33,
+      "est_liq_px": 1078.0,
+      "stop": 839.0,
+      "target": 812.0,
+      "fees_paid": 0.585,
+      "funding_accrued": 0.011,
+      "opened_at": "2026-12-05 13:19:00 MST",
+      "opened_ms": 1796501940000,
+      "last_check_ms": 1796504472982,
+      "mid_at_entry": 839.3,
+      "funding_hourly_at_entry": 1.25e-05,
+      "risk_usd_at_stop": 0.34,
+      "risk_pct_equity": 0.176,
+      "thesis": "[O126 limit @ 840.0] RANGE/CHOP 805-843: fade under the 10:00 high 842.75; stop 850; target 812.",
+      "order_id": "O126",
+      "opened_by": "pending order O126",
+      "mark": 827.305,
+      "unrealized_pnl_usd": 19.66
+    }
+  ],
   "closed_trades": [
     {
       "id": "P003",
@@ -4097,6 +4127,14 @@
       "open_positions": 0,
       "note": "gap 1726s backfill; mark",
       "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-05 14:01:12 MST",
+      "equity": 9455.77,
+      "cash": 9436.12,
+      "open_positions": 1,
+      "note": "gap 3068s backfill; O126 filled: P071 @ 840 (2026-12-05 13:19:00 MST)",
+      "price_source": "hyperliquid"
     }
   ],
   "risk_summary_at_open": {
@@ -7358,11 +7396,17 @@
       "expires": "2026-12-05 16:04:48 MST",
       "expires_ms": 1796511888161,
       "reasoning": "RANGE/CHOP 805-843: fade under the 10:00 high 842.75; stop 850; target 812.",
-      "status": "armed",
+      "status": "filled",
       "risk_usd": 16.65,
       "risk_pct_equity": 0.176,
       "rr": 2.8,
-      "live_at_placement": 830.815
+      "live_at_placement": 830.815,
+      "closed_at": "2026-12-05 13:19:00 MST",
+      "closed_ms": 1796501940000,
+      "fill_px": 840.0,
+      "fill_ms": 1796501940000,
+      "position_id": "P071",
+      "status_note": "filled as P071"
     },
     {
       "id": "O127",
@@ -7387,6 +7431,6 @@
       "live_at_placement": 56.4185
     }
   ],
-  "last_checked_ms": 1796501040000,
-  "last_checked": "2026-12-05 13:04:00 MST"
+  "last_checked_ms": 1796504460000,
+  "last_checked": "2026-12-05 14:01:00 MST"
 }

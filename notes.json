@@ -1,43 +1,43 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-05 13:05 MST",
+  "updated": "2026-12-05 14:03 MST",
   "sentiment": [
+    {
+      "token": "ZEC",
+      "sentiment": "mixed (bounce chatter)",
+      "read": "@finalcycle324 (1.2k): reopening a ZEC long @ 815, could bounce this weekend. @CryptoAudiKing: $92.9M ZEC liquidated per CoinGlass.",
+      "as_of": "2026-12-05 14:03 MST"
+    },
     {
       "token": "BTC",
       "sentiment": "extreme fear",
-      "read": "@columbus0x (1.7k): Fear & Greed at 2, lowest ever; $3.67B liquidated in a day. @0xChiefy: \"final liquidation\" call. @WhaleNewsDaily: Monday bloodbath warning.",
-      "as_of": "2026-12-05 13:05 MST"
+      "read": "@0xChiefy (15k): BTC \"entered the final liquidation\". @WhaleNewsDaily (5.7k): Monday bloodbath warning.",
+      "as_of": "2026-12-05 14:03 MST"
     },
     {
       "token": "ETH",
-      "sentiment": "bearish backdrop",
-      "read": "@PulsePaperboy digest: BTC under $41K, lowest since Jan 2024. @IAmPOLLEGE: ETH $1,242 low, lowest since Jan 2023.",
-      "as_of": "2026-12-05 13:05 MST"
+      "sentiment": "bearish",
+      "read": "@vixtrader_: ETH crash driven by weak ETF demand. @CryptoRonins: >$2B marketwide liquidations.",
+      "as_of": "2026-12-05 14:03 MST"
     },
     {
       "token": "SOL",
       "sentiment": "bearish",
-      "read": "@Asiftahsin10: Solana near $57 as bearish pressure intensifies after the fall from $122.",
-      "as_of": "2026-12-05 13:05 MST"
+      "read": "@jussy_world (2.9k): SOL broke the $60 support; a weekly close below $60 confirms further bleed.",
+      "as_of": "2026-12-05 14:03 MST"
     },
     {
       "token": "HYPE",
-      "sentiment": "dip buyers",
-      "read": "@corgil (1k): nearly doubled HYPE bags, looking to add in the low $50s / high $40s.",
-      "as_of": "2026-12-05 13:05 MST"
-    },
-    {
-      "token": "ZEC",
-      "sentiment": "constructive",
-      "read": "@gandreou007: wicked to $745, bounced to $833, 51% under its $1,698 high. @CryptoCurb: ZEC at $800 is a buy.",
-      "as_of": "2026-12-05 13:05 MST"
+      "sentiment": "neutral-bullish",
+      "read": "@HypedLaunches: HYPE at $59; keeps building, generating revenue and attracting institutional interest.",
+      "as_of": "2026-12-05 14:03 MST"
     }
   ],
   "market_read": [
-    "Regime 13:05: 4h TRENDING DOWN, 1h RANGE/CHOP. The 12:00 hourly rejected the range lows (BTC 42,726 c43,209; ETH 1,300 c1,312.5; HYPE 57.94 c59.41; ZEC 805 c824). OI flat to slightly lower, no squeeze. Ranges: BTC 42,726-45,044, ETH 1,300-1,361, SOL 55.49-57.40, HYPE 57.94-60.53, ZEC 805-843.",
-    "Armed both range edges (exp 16:04): HYPE S60.4 / L58.3; BTC S44,550 / L42,800; ETH S1,352 / L1,303; ZEC S840; SOL S57.0. Breakdown shorts O118 BTC 41,950 and O119 ETH 1,270 (exp 15:08). Total armed risk $185.83 (1.97%).",
-    "No fills since 12:09. Watcher was stale after the box paused and was restarted at 13:04.",
-    "Day Dec 5: $9,436.70 vs baseline $9,502.68 (-0.69%); +1% target $9,597.71; -3% halt $9,217.60. 1%/day curve $10,721.35."
+    "Regime 14:03: 4h TRENDING DOWN, 1h RANGE/CHOP compressing on thin weekend volume (BTC 13:00 vol 2.9k vs ~9k avg; OI 2.19B; funding flat). Ranges: BTC 42,726-45,044, ETH 1,300-1,361, SOL 55.49-57.40, HYPE 57.94-60.53, ZEC 805-843.",
+    "Fill: O126 ZEC short @ 840 at 13:19 (the 13:00 high was 840.25). P071 is +$19.66; stop moved to 839 (breakeven), target 812.",
+    "Armed: BTC S44,550 / L42,800; ETH S1,352 / L1,303; HYPE S60.4 / L58.3; SOL S57.0 (exp 16:04). Breakdown shorts BTC 41,950 / ETH 1,270 (exp 15:08).",
+    "Day Dec 5: $9,455.77 vs baseline $9,502.68 (-0.49%); +1% target $9,597.71; -3% halt $9,217.60. 1%/day curve $10,721.35."
   ],
   "armed_orders": [
     "O112 BTC long lim 44,000 / 43,450 / 45,300",
