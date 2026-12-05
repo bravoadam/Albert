@@ -1,42 +1,43 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-05 11:06 MST",
+  "updated": "2026-12-05 12:09 MST",
   "sentiment": [
     {
       "token": "BTC",
-      "sentiment": "squeeze / relief, 45K resistance",
-      "read": "@MylesGinvest (2.3k imp): decent spot buying, shorts getting liquidated, 45K big resistance. @tcozipla: BTC rebounded nearly 10%, but the real bottom may be ahead (30K BTC / 900 ETH scenarios).",
-      "as_of": "2026-12-05 11:06 MST"
+      "sentiment": "fearful / bearish",
+      "read": "@0xLofty (25k imp): BTC dumped below its realized price. @Cryptorphic1 (940): mining cost ~45K vs ~42K spot, possible bottom signal. @0xshanks_hunter: back around $43K.",
+      "as_of": "2026-12-05 12:09 MST"
     },
     {
       "token": "ETH",
-      "sentiment": "mixed",
-      "read": "@VoidOnChain (545): ETH broke 1,500/1,350/1,300 to 1,242 as called. @Guerrillagabos: hard to argue against a short-to-medium-term rally.",
-      "as_of": "2026-12-05 11:06 MST"
+      "sentiment": "bearish",
+      "read": "@IAmPOLLEGE: ETH hit $1,242, lowest since Jan 2023, same minute as the BTC low. @newzmuse_: ETH ETFs -$155M.",
+      "as_of": "2026-12-05 12:09 MST"
     },
     {
       "token": "SOL",
       "sentiment": "no price signal",
-      "read": "@SolanaHub_ weekly recap: 2.2M tokenized-stock holders on Solana (fundamental, not price). No trading signal in the last hour.",
-      "as_of": "2026-12-05 11:06 MST"
+      "read": "Only meme spam and the @SolanaHub_ RWA weekly recap in the last 3h.",
+      "as_of": "2026-12-05 12:09 MST"
     },
     {
       "token": "HYPE",
-      "sentiment": "bullish",
-      "read": "@HypedLaunches: HYPE back above $60, next target $65; outperforming majors over 12 months. @MarketPulseHQR: $87M token capture vs 37% below the record close.",
-      "as_of": "2026-12-05 11:06 MST"
+      "sentiment": "bullish chatter, price lagging",
+      "read": "@HypedLaunches: back above $60, next $65 (stale; now 58.8); 51.8M HYPE reportedly burned (5.18% of max supply).",
+      "as_of": "2026-12-05 12:09 MST"
     },
     {
       "token": "ZEC",
       "sentiment": "constructive",
-      "read": "@zec_price: ZEC crossed back above $800 at 17:17 UTC. @0xWhaleHL: the weekly average is acting as support.",
-      "as_of": "2026-12-05 11:06 MST"
+      "read": "@0xWhaleHL: defending the 740 area; weekly average price acting as support.",
+      "as_of": "2026-12-05 12:09 MST"
     }
   ],
   "market_read": [
-    "Regime 11:06: the 1h range BROKE UP (an against-trend breakout inside the 4h downtrend; short squeeze). The 10:00 hourly closed above the range highs with OI rising: BTC 44,412 > 43,925 (11.9k vol, OI 2.23B -> 2.34B; 1h higher lows 40,806/42,013/42,840), ETH 1,356.9 > 1,340.5, SOL 56.95 > 56.71, HYPE 60.08 > 58.59 (leader, 24h -2.9%), ZEC 826.3 (marginal, 842 wick). Live: BTC 44,328, ETH 1,354.2, SOL 56.90, HYPE 59.99, ZEC 824.3.",
-    "Anti-whipsaw pause ended 10:59; the 10:00 close is the confirmation. Armed retest longs at the broken range highs plus a BTC continuation stop-entry over 45,409. Shorts at 45-45.4K resistance are not taken (no fading a fresh squeeze with rising OI).",
-    "Day Dec 5: $9,539.08 vs baseline $9,502.68 (+0.38%); +1% target $9,597.71; -3% halt $9,217.60; 1%/day curve $10,721.35 (book $1,182.27 behind)."
+    "Regime 12:09: 4h TRENDING DOWN. The 10:00 1h squeeze breakout FAILED: the 11:00 hourly closed back inside on lower volume and OI (BTC 43,589 < 43,925; OI 2.34B -> 2.20B). BTC is back in a 40,806-45,044 RANGE/CHOP at 43,250. ETH 1,322 (1,243-1,378), SOL 55.78 (53.04-57.40), HYPE 58.78 (54.59-60.53), ZEC 812 (741-843).",
+    "This hour: watcher filled 4 retest longs (11:17-11:34). BTC/ETH/HYPE stopped 11:36-11:37 (-$85.79). SOL was closed by hand at 55.866 (-$16.59) when the breakout failed. O113 cancelled.",
+    "Armed (exp 15:08): O118 BTC short stop-entry 41,950 / stop 42,800 / target 40,050; O119 ETH short stop-entry 1,270 / stop 1,296 / target 1,210. Anti-whipsaw pause until 12:37; range fades wait for the 13:00 hourly-close confirmation.",
+    "Day Dec 5: $9,436.70 vs baseline $9,502.68 (-0.69%); +1% target $9,597.71; -3% halt $9,217.60. 1%/day curve $10,721.35."
   ],
   "armed_orders": [
     "O112 BTC long lim 44,000 / 43,450 / 45,300",
