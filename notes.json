@@ -1,34 +1,42 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-04 23:59 MST",
+  "updated": "2026-12-05 01:03 MST",
   "sentiment": [
     {
       "token": "BTC",
-      "sentiment": "bearish trend, squeeze risk",
-      "read": "@cryptocandy24x: dumped to 41,679 after a denied OpenAI rumour, Extreme Fear 9, bounce target 46K. @CoinPostMedia: OpenAI shut down the crypto-breakthrough talk. @panda_protrade1: short-liquidation clusters at 46-47K.",
-      "as_of": "2026-12-04 23:59 MST"
+      "sentiment": "bearish, squeeze risk",
+      "read": "@cryptocandy24x (2.1k imp): denied-OpenAI-rumor dump, Extreme Fear 9, bounce target 46K. @panda_protrade1: short-liquidation clusters at 46-47K.",
+      "as_of": "2026-12-05 01:03 MST"
     },
     {
       "token": "ETH",
-      "sentiment": "bearish",
-      "read": "@WhaleFactor (8.5k imp): 4H resistance 1,480 / 1,596. @chartseekers: significant weakness around 1,403. Supports the short.",
-      "as_of": "2026-12-04 23:59 MST"
+      "sentiment": "bearish, oversold",
+      "read": "@Abu_Cartel (38k imp): 'Black Days for Crypto Market'. @chartseekers: weakness near 1,403. @CoinpediaNews: deeply oversold, bounce hopes vs key resistance.",
+      "as_of": "2026-12-05 01:03 MST"
     },
     {
-      "token": "ZEC",
-      "sentiment": "thin, mixed",
-      "read": "@L1thningCrypto: accumulation and BTC-to-ZEC rotation talk. @bestfriend369 mocks ZEC bulls. Neutral; stop near breakeven.",
-      "as_of": "2026-12-04 23:59 MST"
+      "token": "HYPE",
+      "sentiment": "bullish fundamentals",
+      "read": "@HypedLaunches: $22.65M of HYPE buybacks and burns on Dec 3; nearly 50M HYPE burned. Supports the long limit.",
+      "as_of": "2026-12-05 01:03 MST"
+    },
+    {
+      "token": "SOL",
+      "sentiment": "fear",
+      "read": "@OldmanScalping (4.2k imp): the whole board is red, SOL -16% in 24h. A mild headwind for the pullback long.",
+      "as_of": "2026-12-05 01:03 MST"
     }
   ],
   "market_read": [
-    "Regime 23:59: 4h TRENDING DOWN; 1h RANGE pressing the top again on low volume. BTC 43,084-45,029 (~44,970; wicks 45,191/45,270); ETH 1,358-1,412 (~1,407.6); SOL short-term higher highs to 58.05 (~57.6); HYPE 56.89-60.64 (~59.46); ZEC ~833.8 (LH 853.48).",
-    "Filled 23:09 ETH short @1,410 (P048) and 23:16 BTC short @44,900 (P049) from the range-top limits.",
-    "Open: P043 ZEC short @850 (stop 856 / tgt 772); P048 ETH short @1,410 (1,421 / 1,383); P049 BTC short @44,900 (45,400 / 43,700).",
-    "Armed: O069 SOL short stop-entry 54.5 (expires 00:01, will lapse).",
-    "Day: $9,502.68 vs baseline $9,723.79 (-2.27%); a new baseline is set at midnight."
+    "Regime 01:03: 4h TRENDING DOWN; 1h RANGE compressing (rising lows, repeated rejections at the top). BTC wick 45,312, lows up to 44,703 (~44,812); ETH wick 1,419.2 (~1,408); SOL 1h HH to 58.12 (~57.69); HYPE 56.89-60.64 rising lows (~59.87); ZEC ~843.8.",
+    "P043 ZEC short stopped 00:30 @856.86 (-$2.86) on a wick to 857.96.",
+    "Open: P049 BTC short @44,900 (45,400 / 43,700); P048 ETH short @1,410 (1,421 / 1,383).",
+    "Armed: O072 HYPE long lim 59.0 / 58.4 / 60.5; O073 SOL long lim 57.1 / 56.6 / 58.3; O074 BTC short stop-entry 44,650 / 45,150 / 43,500 (all expire 04:01).",
+    "Day Dec 5: baseline $9,502.68; equity $9,498.06 (-0.05%); +1% target $9,597.71; -3% halt $9,217.60; 1%/day curve $10,721.35."
   ],
   "armed_orders": [
-    "O069"
+    "O072",
+    "O073",
+    "O074"
   ]
 }
