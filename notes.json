@@ -1,43 +1,49 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-05 10:02 MST",
+  "updated": "2026-12-05 11:06 MST",
   "sentiment": [
     {
       "token": "BTC",
-      "sentiment": "relief bounce, low signal",
-      "read": "@tcozipla: BTC fell 20%, then rebounded 7.5%. @rittikd: Binance earmarks at least $10M for post-quantum work as BTC revisits its lows. Earlier this morning: whale 20x longs (@lookonchain).",
-      "as_of": "2026-12-05 10:02 MST"
+      "sentiment": "squeeze / relief, 45K resistance",
+      "read": "@MylesGinvest (2.3k imp): decent spot buying, shorts getting liquidated, 45K big resistance. @tcozipla: BTC rebounded nearly 10%, but the real bottom may be ahead (30K BTC / 900 ETH scenarios).",
+      "as_of": "2026-12-05 11:06 MST"
     },
     {
       "token": "ETH",
-      "sentiment": "no token-specific signal",
-      "read": "The search since 9:05 AM MST returned only spam/NFT posts; nothing actionable.",
-      "as_of": "2026-12-05 10:02 MST"
-    },
-    {
-      "token": "HYPE",
-      "sentiment": "supportive",
-      "read": "@HypedLaunches: HYPE leads 30-day token buybacks at $85.9M (vs NEAR $1.7M). That contradicts the short (closed).",
-      "as_of": "2026-12-05 10:02 MST"
+      "sentiment": "mixed",
+      "read": "@VoidOnChain (545): ETH broke 1,500/1,350/1,300 to 1,242 as called. @Guerrillagabos: hard to argue against a short-to-medium-term rally.",
+      "as_of": "2026-12-05 11:06 MST"
     },
     {
       "token": "SOL",
-      "sentiment": "bearish / fearful",
-      "read": "@crayak: SOL -15% today, -22% on the week. @JayTrades86 bought spot at 55. @Finora_EN 1h bearish.",
-      "as_of": "2026-12-05 09:08 MST"
+      "sentiment": "no price signal",
+      "read": "@SolanaHub_ weekly recap: 2.2M tokenized-stock holders on Solana (fundamental, not price). No trading signal in the last hour.",
+      "as_of": "2026-12-05 11:06 MST"
+    },
+    {
+      "token": "HYPE",
+      "sentiment": "bullish",
+      "read": "@HypedLaunches: HYPE back above $60, next target $65; outperforming majors over 12 months. @MarketPulseHQR: $87M token capture vs 37% below the record close.",
+      "as_of": "2026-12-05 11:06 MST"
     },
     {
       "token": "ZEC",
-      "sentiment": "bullish relative strength",
-      "read": "@gandreou007 (509): ZEC green on the week (+12%) while BTC -28.5%. @Aarshynov: ZEC +44% off the bottom on the quantum-safe narrative. @sam6170 scanning for ZEC longs.",
-      "as_of": "2026-12-05 09:08 MST"
+      "sentiment": "constructive",
+      "read": "@zec_price: ZEC crossed back above $800 at 17:17 UTC. @0xWhaleHL: the weekly average is acting as support.",
+      "as_of": "2026-12-05 11:06 MST"
     }
   ],
   "market_read": [
-    "Regime 10:02: RANGE/CHOP, short squeeze back into the upper half of the range. The 09:00 hourly closed at the highs on every major: BTC l42,015 -> c43,364 (above the 08:00 43,156 lower high), ETH c1,313.7, SOL c55.73, HYPE c57.65, ZEC l751 -> c804.7. BTC range 40,806-43,925 still intact. Live: BTC 43,284, ETH 1,311.9, SOL 55.65, HYPE 57.71, ZEC 801.8.",
-    "09:00 hour: ZEC long +$42.96 (target). BTC/SOL/ZEC lower-high shorts stopped 09:57-09:59 (-$59.63). HYPE/ETH shorts cut at 10:00 on the broken thesis (-$12.93). Net -$29.60.",
-    "Anti-whipsaw pause until 10:59 (3 stops in 3 min). All armed orders cancelled. Re-arm after the 10:00 hourly close confirms direction.",
+    "Regime 11:06: the 1h range BROKE UP (an against-trend breakout inside the 4h downtrend; short squeeze). The 10:00 hourly closed above the range highs with OI rising: BTC 44,412 > 43,925 (11.9k vol, OI 2.23B -> 2.34B; 1h higher lows 40,806/42,013/42,840), ETH 1,356.9 > 1,340.5, SOL 56.95 > 56.71, HYPE 60.08 > 58.59 (leader, 24h -2.9%), ZEC 826.3 (marginal, 842 wick). Live: BTC 44,328, ETH 1,354.2, SOL 56.90, HYPE 59.99, ZEC 824.3.",
+    "Anti-whipsaw pause ended 10:59; the 10:00 close is the confirmation. Armed retest longs at the broken range highs plus a BTC continuation stop-entry over 45,409. Shorts at 45-45.4K resistance are not taken (no fading a fresh squeeze with rising OI).",
     "Day Dec 5: $9,539.08 vs baseline $9,502.68 (+0.38%); +1% target $9,597.71; -3% halt $9,217.60; 1%/day curve $10,721.35 (book $1,182.27 behind)."
   ],
-  "armed_orders": []
+  "armed_orders": [
+    "O112 BTC long lim 44,000 / 43,450 / 45,300",
+    "O113 BTC long stop-entry 45,420 / 44,700 / 47,100",
+    "O114 ETH long lim 1,342 / 1,322 / 1,395",
+    "O115 SOL long lim 56.4 / 55.75 / 58.0",
+    "O116 HYPE long lim 59.2 / 58.6 / 61.0",
+    "O117 ZEC long lim 812 / 794 / 855"
+  ]
 }
