@@ -1,50 +1,49 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-05 05:04 MST",
+  "updated": "2026-12-05 06:05 MST",
   "sentiment": [
     {
-      "token": "HYPE",
-      "sentiment": "split",
-      "read": "@gumsays (3.4k imp): bullish fundamentals (post-quantum roadmap, perps dominance). @neverlessapp: BlackRock $748M revenue note. @traderstevex: swept Nov double bottom, short-biased waiting for a bounce.",
-      "as_of": "2026-12-05 05:04 MST"
-    },
-    {
       "token": "BTC",
-      "sentiment": "cautious bearish",
-      "read": "@STLinvest: selling pressure dominant, chasing shorts risky. @bensimpsonau: lowest since Feb 2024 as stocks sell off. @cryptomaverick7: 42,899 holding.",
-      "as_of": "2026-12-05 05:04 MST"
+      "sentiment": "max fear / capitulation",
+      "read": "@fergalpha (4.9k imp): 'nukes to $41K... a liquidity hunt'. @beincrypto: ~38% below the 200-week MA, deepest ever. @AndreColemanX: ETFs bled $5B in 12 days. Supports the short; snapback risk.",
+      "as_of": "2026-12-05 06:05 MST"
     },
     {
       "token": "ETH",
       "sentiment": "bearish",
-      "read": "@Redweb3__ (9.6k imp): -12.4% daily candle, wick to $1,300 on Binance, watching $1,450.",
-      "as_of": "2026-12-05 05:04 MST"
+      "read": "@Mr_LeverageX: lost 1,300 'last floor', lowest since Jan 2023.",
+      "as_of": "2026-12-05 06:05 MST"
     },
     {
       "token": "SOL",
-      "sentiment": "bearish",
-      "read": "@Finora_EN: 1h bias bearish below the structure flip.",
-      "as_of": "2026-12-05 05:04 MST"
+      "sentiment": "fearful",
+      "read": "@cryptoo_moon calls for far lower; @SolCommunityy: 'at what price would you give up on Solana?'",
+      "as_of": "2026-12-05 06:05 MST"
+    },
+    {
+      "token": "HYPE",
+      "sentiment": "mixed, crowded shorts",
+      "read": "@YousafAlphaGems: 66.7% of top Hyperliquid traders short. @bensimpsonau: HYPE/ZEC conviction holdings.",
+      "as_of": "2026-12-05 06:05 MST"
     },
     {
       "token": "ZEC",
-      "sentiment": "relative strength chatter",
-      "read": "@Zenox242551 / @0XGuRuX0: ZEC on perptools top-gainers lists.",
-      "as_of": "2026-12-05 05:04 MST"
+      "sentiment": "bearish tape",
+      "read": "@zec_price: dropped below $800 at 12:10 UTC. @bensimpsonau: bullish holder.",
+      "as_of": "2026-12-05 06:05 MST"
     }
   ],
   "market_read": [
-    "Regime 05:04: 4h TRENDING DOWN; 03:00 event bounce failed with 1h lower highs (BTC 44,442, ETH 1,408.8, SOL 57.30, ZEC 832.8). BTC ~43,380, ETH ~1,376, SOL ~56.31, HYPE ~57.24, ZEC ~804.",
-    "Since 04:04: P056 ZEC short target 795 (+$55.98). O086 filled -> P057 HYPE short @58.0.",
-    "Open: P057 HYPE short @58.0, stop 58.2 (~BE), target 56.0.",
-    "Armed: O087 BTC lim 44,350; O088 ETH lim 1,405; O089 SOL lim 57.2; O090 ZEC lim 825 (all short, exp ~08:03); O085 BTC short stop 41,650 (exp 07:03).",
-    "Day Dec 5: $9,576.83 vs baseline $9,502.68 (+0.78%); +1% target $9,597.71; 1%/day curve $10,721.35."
+    "Regime 06:05: TRENDING DOWN second leg; 05:00 closes broke event lows on heavy volume. BTC ~41,370 (24h -20%), ETH ~1,275, SOL ~53.9, HYPE ~55.4, ZEC ~757. ETH/SOL funding negative (crowded shorts).",
+    "Since 05:02: P057 HYPE short target 56.0 (+$44.90); O085 filled -> P058 BTC short @41,608.",
+    "Open: P058 BTC short @41,608, stop 42,000 (tightened), target 39,900.",
+    "Armed (exp ~09:05): O091 ETH short lim 1,340; O092 SOL short lim 55.3; O093 ZEC short lim 785; O094 HYPE short lim 56.6. O087-O090 cancelled.",
+    "Day Dec 5: $9,611.58 vs baseline $9,502.68 (+1.15%, above the +1% target); 1%/day curve $10,721.35."
   ],
   "armed_orders": [
-    "O085",
-    "O087",
-    "O088",
-    "O089",
-    "O090"
+    "O091",
+    "O092",
+    "O093",
+    "O094"
   ]
 }
