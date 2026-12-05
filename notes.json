@@ -1,42 +1,42 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-05 12:09 MST",
+  "updated": "2026-12-05 13:05 MST",
   "sentiment": [
     {
       "token": "BTC",
-      "sentiment": "fearful / bearish",
-      "read": "@0xLofty (25k imp): BTC dumped below its realized price. @Cryptorphic1 (940): mining cost ~45K vs ~42K spot, possible bottom signal. @0xshanks_hunter: back around $43K.",
-      "as_of": "2026-12-05 12:09 MST"
+      "sentiment": "extreme fear",
+      "read": "@columbus0x (1.7k): Fear & Greed at 2, lowest ever; $3.67B liquidated in a day. @0xChiefy: \"final liquidation\" call. @WhaleNewsDaily: Monday bloodbath warning.",
+      "as_of": "2026-12-05 13:05 MST"
     },
     {
       "token": "ETH",
-      "sentiment": "bearish",
-      "read": "@IAmPOLLEGE: ETH hit $1,242, lowest since Jan 2023, same minute as the BTC low. @newzmuse_: ETH ETFs -$155M.",
-      "as_of": "2026-12-05 12:09 MST"
+      "sentiment": "bearish backdrop",
+      "read": "@PulsePaperboy digest: BTC under $41K, lowest since Jan 2024. @IAmPOLLEGE: ETH $1,242 low, lowest since Jan 2023.",
+      "as_of": "2026-12-05 13:05 MST"
     },
     {
       "token": "SOL",
-      "sentiment": "no price signal",
-      "read": "Only meme spam and the @SolanaHub_ RWA weekly recap in the last 3h.",
-      "as_of": "2026-12-05 12:09 MST"
+      "sentiment": "bearish",
+      "read": "@Asiftahsin10: Solana near $57 as bearish pressure intensifies after the fall from $122.",
+      "as_of": "2026-12-05 13:05 MST"
     },
     {
       "token": "HYPE",
-      "sentiment": "bullish chatter, price lagging",
-      "read": "@HypedLaunches: back above $60, next $65 (stale; now 58.8); 51.8M HYPE reportedly burned (5.18% of max supply).",
-      "as_of": "2026-12-05 12:09 MST"
+      "sentiment": "dip buyers",
+      "read": "@corgil (1k): nearly doubled HYPE bags, looking to add in the low $50s / high $40s.",
+      "as_of": "2026-12-05 13:05 MST"
     },
     {
       "token": "ZEC",
       "sentiment": "constructive",
-      "read": "@0xWhaleHL: defending the 740 area; weekly average price acting as support.",
-      "as_of": "2026-12-05 12:09 MST"
+      "read": "@gandreou007: wicked to $745, bounced to $833, 51% under its $1,698 high. @CryptoCurb: ZEC at $800 is a buy.",
+      "as_of": "2026-12-05 13:05 MST"
     }
   ],
   "market_read": [
-    "Regime 12:09: 4h TRENDING DOWN. The 10:00 1h squeeze breakout FAILED: the 11:00 hourly closed back inside on lower volume and OI (BTC 43,589 < 43,925; OI 2.34B -> 2.20B). BTC is back in a 40,806-45,044 RANGE/CHOP at 43,250. ETH 1,322 (1,243-1,378), SOL 55.78 (53.04-57.40), HYPE 58.78 (54.59-60.53), ZEC 812 (741-843).",
-    "This hour: watcher filled 4 retest longs (11:17-11:34). BTC/ETH/HYPE stopped 11:36-11:37 (-$85.79). SOL was closed by hand at 55.866 (-$16.59) when the breakout failed. O113 cancelled.",
-    "Armed (exp 15:08): O118 BTC short stop-entry 41,950 / stop 42,800 / target 40,050; O119 ETH short stop-entry 1,270 / stop 1,296 / target 1,210. Anti-whipsaw pause until 12:37; range fades wait for the 13:00 hourly-close confirmation.",
+    "Regime 13:05: 4h TRENDING DOWN, 1h RANGE/CHOP. The 12:00 hourly rejected the range lows (BTC 42,726 c43,209; ETH 1,300 c1,312.5; HYPE 57.94 c59.41; ZEC 805 c824). OI flat to slightly lower, no squeeze. Ranges: BTC 42,726-45,044, ETH 1,300-1,361, SOL 55.49-57.40, HYPE 57.94-60.53, ZEC 805-843.",
+    "Armed both range edges (exp 16:04): HYPE S60.4 / L58.3; BTC S44,550 / L42,800; ETH S1,352 / L1,303; ZEC S840; SOL S57.0. Breakdown shorts O118 BTC 41,950 and O119 ETH 1,270 (exp 15:08). Total armed risk $185.83 (1.97%).",
+    "No fills since 12:09. Watcher was stale after the box paused and was restarted at 13:04.",
     "Day Dec 5: $9,436.70 vs baseline $9,502.68 (-0.69%); +1% target $9,597.71; -3% halt $9,217.60. 1%/day curve $10,721.35."
   ],
   "armed_orders": [
