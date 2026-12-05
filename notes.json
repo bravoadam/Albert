@@ -1,37 +1,43 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-05 14:59 MST",
+  "updated": "2026-12-05 16:08 MST",
   "sentiment": [
     {
+      "token": "BTC",
+      "sentiment": "indecisive",
+      "read": "@TokenBot: BTC lost 13% in 35 min to $42K, $3.75B liquidated, BTC-denominated OI +6.5%. @Bitcoin502: $43k is a no-trade zone, $39k or $48.5k next.",
+      "as_of": "2026-12-05 16:08 MST"
+    },
+    {
+      "token": "ETH",
+      "sentiment": "washed out",
+      "read": "@TomLeeTracker (3.9k): Tom Lee still bullish; BitMine holds a huge ETH stack. @Bitcoinprof0637 (3.5k): ETH hit $1,300, giveaway as promised.",
+      "as_of": "2026-12-05 16:08 MST"
+    },
+    {
       "token": "SOL",
-      "sentiment": "bearish",
-      "read": "@treasuryox: BTC and SOL under real selling pressure, BTC daily RSI 11.5. @rittikd: Bitcoin rebound fades.",
-      "as_of": "2026-12-05 14:59 MST"
+      "sentiment": "mixed",
+      "read": "@MarzellCrypto (1.1k): most liquidity sits above price; magnet at $71.",
+      "as_of": "2026-12-05 16:08 MST"
     },
     {
       "token": "HYPE",
-      "sentiment": "bullish chatter",
-      "read": "@theghost_alb: HYPE back at 60-65 Monday. @winngamerx: Hyperliquid bought back 524K HYPE in 3 days.",
-      "as_of": "2026-12-05 14:59 MST"
+      "sentiment": "mixed",
+      "read": "@TheRealD0c: $33M of HYPE burned in 7 days. @HypedLaunches: daily structure bearish, major support $53.23.",
+      "as_of": "2026-12-05 16:08 MST"
     },
     {
       "token": "ZEC",
-      "sentiment": "breakout chatter",
-      "read": "@deviation2026: 8h breakout in STRK/ZEC/ALGO. @gandreou007: bounced from the $745 wick.",
-      "as_of": "2026-12-05 14:59 MST"
-    },
-    {
-      "token": "BTC",
-      "sentiment": "fear, short-heavy",
-      "read": "@BullTheoryio (27k): futures net sold $10.6B since Dec 1. @lastman3344: $4.47B liquidations in 24h; recovery or short squeeze?",
-      "as_of": "2026-12-05 14:59 MST"
+      "sentiment": "fading",
+      "read": "@gandreou007: asking ZEC holders for exit prices; the breakout chatter faded after the failure.",
+      "as_of": "2026-12-05 16:08 MST"
     }
   ],
   "market_read": [
-    "Regime 14:59: 4h TRENDING DOWN; 1h RANGE/CHOP with a broad afternoon lift (BTC 43,646 mid-range, OI 2.19B -> 2.25B). SOL at the 57.40 range high, HYPE rejected under 60.53, ZEC broke out of 805-843 to 868.",
-    "Fills: SOL short @ 57.0 (14:20), HYPE short @ 60.4 (14:45). ZEC short stopped at breakeven 839.84 (-$0.90, 14:21).",
-    "Armed: ZEC L845 (breakout retest, exp 17:58); HYPE L58.3, BTC S44,550 / L42,800, ETH S1,352 / L1,303 (exp 16:04).",
-    "Day Dec 5: $9,440.48 vs baseline $9,502.68 (-0.65%); +1% target $9,597.71; -3% halt $9,217.60. 1%/day curve $10,721.35."
+    "Regime 16:08: 4h TRENDING DOWN, 1h RANGE/CHOP. 15:00 rejected the range highs everywhere (BTC 44,049, ETH 1,350, SOL 57.62, HYPE 60.52 triple top, ZEC failed breakout 861.7); the floors are holding (BTC 42,722).",
+    "Since 14:59: HYPE short target 58.7 +$43.64; SOL short stopped -$17.64; ZEC retest long stopped -$16.08; BTC long filled 42,800 (open, +$3).",
+    "Armed both edges (exp ~19:07): BTC S43,900; ETH S1,345 / L1,303; HYPE S60.3 / L58.0; SOL S57.3 / L55.55; ZEC S860 / L812.",
+    "Day Dec 5: $9,447.99 vs baseline $9,502.68 (-0.58%); +1% target $9,597.71; -3% halt $9,217.60. 1%/day curve $10,721.35."
   ],
   "armed_orders": [
     "O112 BTC long lim 44,000 / 43,450 / 45,300",
