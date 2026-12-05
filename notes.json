@@ -1,6 +1,6 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-04 18:10 MST",
+  "updated": "2026-12-04 19:12 MST",
   "sentiment": [
     {
       "token": "BTC",
@@ -22,14 +22,10 @@
     }
   ],
   "market_read": [
-    "Regime 18:08: TRENDING DOWN, resuming after the capitulation wick. BTC 4PM hammer (low 41,679, close 45,443) failed: 5PM lower high 45,871, close 43,927 at the lows; 6PM ~43.9k. ETH 5PM high 1,428, close 1,392.5 (~1,387). SOL 5PM high 57.83, close 56.09 (~55.8). ZEC 928 -> 882.7 (~879), no clean setup (no defined range, fading with the market). Prices from Coinbase 1h candles; Hyperliquid info API intermittently returns HTTP 429 to the box.",
-    "Armed (exp ~21:07): O059 ETH short limit 1415 / stop 1436 / tgt 1373; O060 SOL short limit 57.3 / stop 58.4 / tgt 55; O061 BTC short limit 44900 / stop 46000 / tgt 42600. All are pullback limits in the trend (the 5PM close at the lows is the hourly-close confirmation after the whipsaw pause). Total risk about $52 (0.54%).",
-    "No fills since 17:08. Anti-whipsaw pause ended 17:38. Hourly mark at 18:06 failed on HTTP 429; equity is cash only (flat).",
-    "Day: baseline $9,723.79, equity $9,668.09 (-$55.70, -0.57%) vs +1% target $9,821.03. 1%/day curve $10,615.20 (book -$947.11). -3% halt $9,432.08."
+    "Regime 19:10: TRENDING DOWN on all majors (Coinbase 1h). BTC 6PM lower high 44,739, low 42,999, ~43.25k. ETH lower high 1,399.7, low 1,355.8, ~1,369. SOL lower high 56.8, low 54.62, ~55.1. ZEC broke 872 support: 928 -> 802 (6PM), ~808.",
+    "No fills: O059/O060/O061 pullback shorts never reached (BTC high 44,739 < 44,900). Cancelled at 19:07 to move lower (BTC 44,000 / ETH 1,388 / SOL 56.2 / ZEC 850), but the Hyperliquid info API returned HTTP 429 to every request from the box (including after a 75s watcher pause), so tools.py could not price or arm them. Book is flat with nothing armed.",
+    "Watcher is running but blind while the 429s last (metaAndAssetCtxs and candle calls failing since ~17:00 intermittently, fully at 19:05).",
+    "Day: baseline $9,723.79, equity $9,668.09 (-$55.70, -0.57%) vs +1% target $9,821.03. 1%/day curve $10,615.20. -3% halt $9,432.08."
   ],
-  "armed_orders": [
-    "O059",
-    "O060",
-    "O061"
-  ]
+  "armed_orders": []
 }
