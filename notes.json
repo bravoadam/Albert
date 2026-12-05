@@ -1,6 +1,6 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-04 19:12 MST",
+  "updated": "2026-12-04 19:20 MST",
   "sentiment": [
     {
       "token": "BTC",
@@ -22,10 +22,11 @@
     }
   ],
   "market_read": [
-    "Regime 19:10: TRENDING DOWN on all majors (Coinbase 1h). BTC 6PM lower high 44,739, low 42,999, ~43.25k. ETH lower high 1,399.7, low 1,355.8, ~1,369. SOL lower high 56.8, low 54.62, ~55.1. ZEC broke 872 support: 928 -> 802 (6PM), ~808.",
-    "No fills: O059/O060/O061 pullback shorts never reached (BTC high 44,739 < 44,900). Cancelled at 19:07 to move lower (BTC 44,000 / ETH 1,388 / SOL 56.2 / ZEC 850), but the Hyperliquid info API returned HTTP 429 to every request from the box (including after a 75s watcher pause), so tools.py could not price or arm them. Book is flat with nothing armed.",
-    "Watcher is running but blind while the 429s last (metaAndAssetCtxs and candle calls failing since ~17:00 intermittently, fully at 19:05).",
-    "Day: baseline $9,723.79, equity $9,668.09 (-$55.70, -0.57%) vs +1% target $9,821.03. 1%/day curve $10,615.20. -3% halt $9,432.08."
+    "Regime 19:20: still TRENDING DOWN on the majors (prices from Coinbase; Hyperliquid is rate-limiting the box). BTC bounced from the 42,999 low to ~44,450, still under the 6PM lower high 44,739. ETH bounced to ~1,395 into its 1,399.7 lower high. SOL ~56.4 under the 56.8 lower high. ZEC recovered from ~802 to ~833 after breaking 872.",
+    "P043 ZEC short filled at 19:12 at 850 (from O062, $320 3x, stop 888, target 772). Marked ~833, open +$6.42.",
+    "At 19:19 armed pullback shorts (BTC 44,000 / ETH 1,388 / SOL 56.2 had already traded through): O063 BTC short limit 44,550 (stop 44,850, target 42,200, risk $53.29), O064 ETH short limit 1,395 (stop 1,410, target 1,355, risk $53.25), O065 SOL short limit 56.45 (stop 56.95, target 54.40, risk $53.28). All expire 10:19 PM MST. Combined open+armed risk about $174 vs ~$242 room to the -3% halt.",
+    "O064 filled at 19:20 as P044 ETH short @ 1,395 ($4,570 5x, stop 1,410, target 1,355), marked ~1,394, open +$2.31. O063 and O065 still armed.",
+    "Price fallback is live: tools and the watcher use Coinbase when Hyperliquid returns 429. Day: baseline $9,723.79, equity $9,674.62 (-$49.17, -0.51%) vs +1% target $9,821.03. 1%/day curve $10,615.20. -3% halt $9,432.08."
   ],
   "armed_orders": []
 }
