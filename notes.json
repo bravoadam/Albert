@@ -1,44 +1,44 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-04 20:10 MST",
+  "updated": "2026-12-04 21:02 MST",
   "sentiment": [
     {
       "token": "BTC",
-      "sentiment": "extreme fear, oversold",
-      "read": "@FearAndGreedBot: Fear & Greed 9 (Extreme Fear). @cryptos6_bk10x: daily RSI ~12, lowest since Nov 2018. @0xshanks_hunter asks whether 36K comes into play below 44K. Oversold bounce risk supports trading the range.",
-      "as_of": "2026-12-04 20:10 MST"
+      "sentiment": "capitulation fear, bounce talk",
+      "read": "@glassnode: the crash found short-term relief at $44K after wicking below a cost-basis cluster. @WhaleNewsDaily (154k imp): unverified OpenAI 'P=BQP' quantum rumor behind the selloff. @level941: '44k is deep', buy the dip. Supports the trend short; stop tightened for bounce risk.",
+      "as_of": "2026-12-04 21:02 MST"
     },
     {
       "token": "ETH",
-      "sentiment": "fearful, thin",
-      "read": "@FearAndGreedBot: ETH $1,392 (-13.6%). @OMG_VAR: a 30x-style capitulation long, \"be back in 2027\". Little news; neutral for the range-top short.",
-      "as_of": "2026-12-04 20:10 MST"
+      "sentiment": "bearish, liquidations",
+      "read": "@LyTieuLai: $3.61B liquidated and $871M out of crypto ETFs. Supports the short.",
+      "as_of": "2026-12-04 21:02 MST"
     },
     {
       "token": "ZEC",
-      "sentiment": "mixed, noisy",
-      "read": "@CobraCrypto: \"Zcash is not safe.\" @intents_infobot: a $376.7k USDC->ZEC swap via NEAR Intents (spot buying). No hard news; neutral to the short.",
-      "as_of": "2026-12-04 20:10 MST"
-    },
-    {
-      "token": "SOL",
-      "sentiment": "bearish trend, usage-bull pushback",
-      "read": "@Raghavak0nSol: sellers control SOL below all key MAs. @gandreou007: price will catch up with usage. Supports the pullback short.",
-      "as_of": "2026-12-04 20:10 MST"
+      "sentiment": "bearish FUD (unverified)",
+      "read": "@CRYPTOMED2: claims ZEC was 'reportedly compromised' by a quantum exploit (unverified, low engagement). @CobraCrypto: 'Zcash is not safe'. Supports the short, but the claim is unconfirmed.",
+      "as_of": "2026-12-04 21:02 MST"
     },
     {
       "token": "HYPE",
-      "sentiment": "relative strength, ETF headlines",
-      "read": "@x256xx: HYPE flipped SOL in price. @PresidentNoble_: Fidelity filings for NEAR and HYPE ETFs. @Lolokllm: HYPE holding up while the market bleeds. Contradicts the short, so it is a small range-top limit only.",
-      "as_of": "2026-12-04 20:10 MST"
+      "sentiment": "bullish, relative strength",
+      "read": "@HyperliquidNews: $1.40B perp revenue routed to HYPE buybacks. @x256xx: HYPE flipped SOL in price. Contradicts the short; small size, stop above structure.",
+      "as_of": "2026-12-04 21:02 MST"
+    },
+    {
+      "token": "SOL",
+      "sentiment": "bearish, fear",
+      "read": "@CryptoAudiKing: 'pure FEAR ... SOL lost $62'. @Raghavak0nSol covered a short at $55.85. Supports the short orders.",
+      "as_of": "2026-12-04 21:02 MST"
     }
   ],
   "market_read": [
-    "Regime 20:08: 4h TRENDING DOWN; 1h RANGE since the 18:00 low. BTC 43,084-45,029 (~44.25k). ETH 1,358-1,407 (~1,395). SOL 54.67-56.87 (~56.26). HYPE 56.9-59.3 with lower highs (~58.6). ZEC 773.5-853 after the 802 break (~845). Fear & Greed 9.",
-    "Open: P043 ZEC short @850 (O062, 19:12), stop 888, tgt 772 (19:00 wick hit 773.54, 1.5 short of target). P044 ETH short @1,395 (O064, 19:20), stop 1,410, tgt 1,355.",
-    "Armed: O063 BTC short lim 44,550 / 44,850 / 42,200; O065 SOL short lim 56.45 / 56.95 / 54.4 (both exp 22:19); NEW O066 BTC long lim 43,200 / 42,700 / 44,300 (range low); O067 HYPE short lim 59.2 / 60.3 / 56.95 (range top), both exp 23:04. Open+armed risk ~$225, inside the $235 room to the -3% halt.",
-    "Prices: the Hyperliquid API is answering again (20:03). The Coinbase/OKX fallback added at ~19:20 covered the 429 window.",
-    "Day: baseline $9,723.79, equity $9,666.76 (-$57.03, -0.59%) vs +1% target $9,821.03. 1%/day curve $10,615.20. -3% halt $9,432.08."
+    "Regime 21:02: HIGH-VOLATILITY EVENT inside a 4h TRENDING DOWN (BTC -15% 24h; unverified quantum rumor on X). 1h RANGE since 18:00 on falling volume: BTC 43,084-45,029 (~44.1k), ETH 1,358-1,407 (~1,388), SOL 54.67-57.22 (~56.1), HYPE 56.89-59.84 (~59.2, higher lows), ZEC 773.5-859 (~843).",
+    "Open: P046 BTC short @44,550 (stop 44,650 after the trail, tgt 42,200); P044 ETH short @1,395 (1,410 / 1,355); P043 ZEC short @850 (888 / 772); P047 HYPE short @59.2 (60.3 / 56.95).",
+    "Armed: O066 BTC long lim 43,200 / 42,700 / 44,300 (exp 23:04); O068 SOL short lim 57.1 / 58.0 / 55.0 (exp 00:01); O069 SOL short stop-entry 54.5 / 55.8 / 51.5 (exp ~00:02).",
+    "Since 20:10: SOL short P045 filled 56.45 and stopped 57.01 (-$58.82); BTC short and HYPE short filled at 20:23. Watcher was down since 20:10, restarted at 21:00.",
+    "Day: $9,699.47 vs baseline $9,723.79 (-0.25%); +1% target $9,821.03; 1%/day curve $10,615.20."
   ],
   "armed_orders": [
     "O063",
