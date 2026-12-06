@@ -17,22 +17,23 @@
       "leverage": 5.0,
       "margin_usd": 360.0,
       "est_liq_px": 34775.0,
-      "stop": 42450.0,
+      "stop": 42840.0,
       "target": 43600.0,
       "fees_paid": 0.81,
-      "funding_accrued": -0.0025,
+      "funding_accrued": -0.0236,
       "opened_at": "2026-12-05 15:59:00 MST",
       "opened_ms": 1796511540000,
-      "last_check_ms": 1796512001741,
+      "last_check_ms": 1796515338128,
       "mid_at_entry": 42896.0,
       "funding_hourly_at_entry": 1.25e-05,
-      "risk_usd_at_stop": 16.34,
+      "risk_usd_at_stop": 0.0,
       "risk_pct_equity": 0.173,
       "thesis": "[O123 limit @ 42800.0] RANGE/CHOP: the 12:00 hourly rejected 42,726 (close 43,209), a higher low above 42,013. Buy the range low; stop 42,450 under the swing; target 43,600 (the 11:00/12:00 highs).",
       "order_id": "O123",
       "opened_by": "pending order O123",
-      "mark": 42873.5,
-      "unrealized_pnl_usd": 3.09
+      "mark": 43334.0,
+      "unrealized_pnl_usd": 22.43,
+      "stop_note": "2026-12-05 17:05 MST: +1R reached (mark 43,291 vs entry 42,800, risk 350) -> stop to breakeven+fees 42,840"
     }
   ],
   "closed_trades": [
@@ -4289,6 +4290,14 @@
       "open_positions": 1,
       "note": "mark",
       "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-05 17:02:18 MST",
+      "equity": 9467.34,
+      "cash": 9444.9,
+      "open_positions": 1,
+      "note": "gap 2833s backfill; mark",
+      "price_source": "hyperliquid"
     }
   ],
   "risk_summary_at_open": {
@@ -7847,6 +7856,6 @@
       "live_at_placement": 836.52
     }
   ],
-  "last_checked_ms": 1796512020000,
-  "last_checked": "2026-12-05 16:07:00 MST"
+  "last_checked_ms": 1796515380000,
+  "last_checked": "2026-12-05 17:03:00 MST"
 }
