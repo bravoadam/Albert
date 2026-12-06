@@ -1,49 +1,49 @@
 {
-  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-06 02:07 MST",
-  "sentiment": [
-    {
-      "token": "BTC",
-      "sentiment": "extreme fear",
-      "read": "@freeearningidea: 12h heatmap shows short-liq clusters at 43,500-45,100 just above price; thin below 42,500.",
-      "as_of": "2026-12-05 18:19 MST"
-    },
-    {
-      "token": "SOL",
-      "sentiment": "bearish",
-      "read": "@CultFinance_: SOL 13% below its smoothed trend, lowest since Nov 2023 on Friday after a 16.3% drop on Dec 4.",
-      "as_of": "2026-12-05 18:19 MST"
-    },
-    {
-      "token": "ETH",
-      "sentiment": "extreme fear",
-      "read": "@investtoolbox: ETH printed 1,242 on Coinbase today, lowest since Jan 2023. @EthereumFear: ETH Fear & Greed 11 at $1,332.",
-      "as_of": "2026-12-05 18:19 MST"
-    },
-    {
-      "token": "HYPE",
-      "sentiment": "mixed-bearish",
-      "read": "@HypedLaunches: large unstaking alert, ~80,000 stHYPE burned for 3-day redemption (supply overhang). @MelioHL: $4.1B liquidated in a day, 85% longs.",
-      "as_of": "2026-12-05 18:19 MST"
-    },
-    {
-      "token": "ZEC",
-      "sentiment": "mixed",
-      "read": "@ArdiNSC (14.9k imp): 2-for-2 on ZEC longs this week, now flagging 'important developments' on the chart. No hard news.",
-      "as_of": "2026-12-05 18:19 MST"
-    }
-  ],
-  "market_read": [
-    "02:06 MST: flat, no signals. BTC/ETH/SOL/HYPE DOWN, ZEC NO TRADE."
-  ],
-  "armed_orders": [],
-  "strategy": "trend-v1: 4h EMA20/EMA50 regime; 1h closed 24-bar Donchian break in regime direction; 2xATR14(1h) stop; no target; 3xATR chandelier after +1R; exit on 4h close through EMA50; max 3 positions, 1/coin; total risk <= 2.25%; BTC/ETH/SOL 0.5%, HYPE/ZEC 0.25%; -3% daily halt; -8% peak brake. No fades, no limit orders.",
-  "regime": [
-    "BTC DOWN (4h close 44,014 < EMA50 53,346.1; EMA20 48,190); ATR14(1h) 955.923; prior-24h low 40,806 -> no short signal",
-    "ETH DOWN (close 1,401.1 < EMA50 1,560.64); ATR 29.7823; prior-24h low 1,243.3 -> no signal",
-    "SOL DOWN (close 59.263 < EMA50 66.0981); ATR 1.23939; prior-24h low 53.043 -> no signal",
-    "HYPE DOWN (close 60.52 < EMA50 62.9741); ATR 1.55748; prior-24h low 54.592 -> no signal",
-    "ZEC NO TRADE (close 819.11 < EMA20 837.595, still > EMA50 820.15); ATR 29.7029; prior-24h high 868 / low 741.21 -> no signal"
-  ],
-  "open_positions": []
+ "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
+ "updated": "2026-12-06 04:04 MST",
+ "sentiment": [
+  {
+   "token": "BTC",
+   "sentiment": "extreme fear",
+   "read": "@freeearningidea: 12h heatmap shows short-liq clusters at 43,500-45,100 just above price; thin below 42,500.",
+   "as_of": "2026-12-05 18:19 MST"
+  },
+  {
+   "token": "SOL",
+   "sentiment": "bearish",
+   "read": "@CultFinance_: SOL 13% below its smoothed trend, lowest since Nov 2023 on Friday after a 16.3% drop on Dec 4.",
+   "as_of": "2026-12-05 18:19 MST"
+  },
+  {
+   "token": "ETH",
+   "sentiment": "extreme fear",
+   "read": "@investtoolbox: ETH printed 1,242 on Coinbase today, lowest since Jan 2023. @EthereumFear: ETH Fear & Greed 11 at $1,332.",
+   "as_of": "2026-12-05 18:19 MST"
+  },
+  {
+   "token": "HYPE",
+   "sentiment": "mixed-bearish",
+   "read": "@HypedLaunches: large unstaking alert, ~80,000 stHYPE burned for 3-day redemption (supply overhang). @MelioHL: $4.1B liquidated in a day, 85% longs.",
+   "as_of": "2026-12-05 18:19 MST"
+  },
+  {
+   "token": "ZEC",
+   "sentiment": "mixed",
+   "read": "@ArdiNSC (14.9k imp): 2-for-2 on ZEC longs this week, now flagging 'important developments' on the chart. No hard news.",
+   "as_of": "2026-12-05 18:19 MST"
+  }
+ ],
+ "market_read": [
+  "2026-12-06 04:04 MST: flat, no signals. BTC:DOWN, ETH:DOWN, SOL:DOWN, HYPE:DOWN, ZEC:NO TRADE. SOL 1h close 59.874 and HYPE 1h close 62.369 printed above the prior-24h highs, but longs are not allowed in DOWN."
+ ],
+ "armed_orders": [],
+ "strategy": "trend-v1: 4h EMA20/EMA50 regime; 1h closed 24-bar Donchian break in regime direction; 2xATR14(1h) stop; no target; 3xATR chandelier after +1R; exit on 4h close through EMA50; max 3 positions, 1/coin; total risk <= 2.25%; BTC/ETH/SOL 0.5%, HYPE/ZEC 0.25%; -3% daily halt; -8% peak brake. No fades, no limit orders.",
+ "regime": [
+  "BTC DOWN (4h close 44,014 < EMA50 53,346.1; EMA20 48,190); ATR14(1h) 936.939; prior-24h high 45,044 / low 40,806; last 1h close 44,952 (live 45,042.5) -> no short signal (needs close below 40,806)",
+  "ETH DOWN (close 1,401.1 < EMA50 1,560.64; EMA20 1,463.45); ATR 28.1572; prior-24h high 1,423.5 / low 1,243.3; last 1h close 1,411.7 (live 1,414) -> no signal (needs close below 1,243.3)",
+  "SOL DOWN (close 59.263 < EMA50 66.0981; EMA20 61.685); ATR 1.19644; prior-24h high 59.783 / low 53.043; last 1h close 59.874 (live 59.8915) -> no signal (needs close below 53.043; 1h close above prior-24h high is not a long in DOWN)",
+  "HYPE DOWN (close 60.52 < EMA50 62.9741; EMA20 61.3639); ATR 1.5261; prior-24h high 61.671 / low 54.592; last 1h close 62.369 (live 62.34) -> no signal (needs close below 54.592; 1h close above prior-24h high is not a long in DOWN)",
+  "ZEC NO TRADE (close 819.11 < EMA20 837.595, still > EMA50 820.15); ATR 28.5999; prior-24h high 868 / low 741.21; last 1h close 819.45 (live 822.675) -> no signal"
+ ],
+ "open_positions": []
 }
