@@ -1,6 +1,6 @@
 {
  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-05 19:05 MST",
+ "updated": "2026-12-05 20:00 MST",
  "sentiment": [
   {
    "token": "BTC",
@@ -36,7 +36,8 @@
  "market_read": [
   "Strategy switch 18:17-18:20 MST (Adam approved 6:13 PM): all 8 range/fade orders cancelled; P075 BTC long (counter-regime) closed at market 43,458 for +$26.00; P076 SOL short had already been stopped out by the watcher at 18:11 (-$15.62). Book is flat, no entry signal on any coin.",
   "Switch baseline equity $9,456.09 (also the peak for the -8% brake).",
-  "19:05 MST: flat. BTC/ETH/SOL/HYPE regime DOWN, ZEC UP; no prior-24h extreme break on the last closed 1h bar, no signals."
+  "19:05 MST: flat. BTC/ETH/SOL/HYPE regime DOWN, ZEC UP; no prior-24h extreme break on the last closed 1h bar, no signals.",
+  "20:00 MST: flat. Regimes unchanged (BTC/ETH/SOL/HYPE DOWN, ZEC UP); no 24h-extreme break on the last closed 1h bar."
  ],
  "armed_orders": [],
  "strategy": "trend-v1: 4h EMA20/EMA50 regime; 1h closed 24-bar Donchian break in regime direction; 2xATR14(1h) stop; no target; 3xATR chandelier after +1R; exit on 4h close through EMA50; max 3 positions, 1/coin; total risk <= 2.25%; BTC/ETH/SOL 0.5%, HYPE/ZEC 0.25%; -3% daily halt; -8% peak brake. No fades, no limit orders.",
