@@ -1,6 +1,6 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-06 00:05 MST",
+  "updated": "2026-12-06 01:01 MST",
   "sentiment": [
     {
       "token": "BTC",
@@ -34,17 +34,16 @@
     }
   ],
   "market_read": [
-    "2026-12-06 00:05 MST: new-day baseline $9,456.09 (target $9,550.65, halt $9,172.41). Flat, no signals. BTC/ETH/SOL/HYPE DOWN, ZEC UP.",
-    "Shorts need a closed 1h bar below 40,806 BTC, 1,243.3 ETH, 53.04 SOL, 54.59 HYPE. ZEC long needs a close above 868."
+    "01:00 MST: flat, no signals. BTC/ETH/SOL/HYPE DOWN, ZEC NO TRADE."
   ],
   "armed_orders": [],
   "strategy": "trend-v1: 4h EMA20/EMA50 regime; 1h closed 24-bar Donchian break in regime direction; 2xATR14(1h) stop; no target; 3xATR chandelier after +1R; exit on 4h close through EMA50; max 3 positions, 1/coin; total risk <= 2.25%; BTC/ETH/SOL 0.5%, HYPE/ZEC 0.25%; -3% daily halt; -8% peak brake. No fades, no limit orders.",
   "regime": [
-    "BTC DOWN (4h close 44,158 < EMA50 53,727; EMA20 48,630); ATR14(1h) 1,019; prior-24h low 40,806 -> no short signal",
-    "ETH DOWN (close 1,391.5 < EMA50 1,567); ATR 31.4; prior-24h low 1,243.3 -> no signal",
-    "SOL DOWN (close 59.16 < EMA50 66.38); ATR 1.30; prior-24h low 53.04 -> no signal",
-    "HYPE DOWN (close 60.92 < EMA50 63.07); ATR 1.61; prior-24h low 54.59 -> no signal",
-    "ZEC UP (close 825.7 > EMA50 820.2, EMA20 839.5 > EMA50): marginal; ATR 31.4; prior-24h high 868 -> no long signal"
+    "BTC DOWN (4h close 44,014 < EMA50 53,346; EMA20 48,190); ATR14(1h) 998; prior-24h low 40,806 -> no short signal",
+    "ETH DOWN (close 1,401.1 < EMA50 1,561); ATR 30.5; prior-24h low 1,243.3 -> no signal",
+    "SOL DOWN (close 59.26 < EMA50 66.10); ATR 1.28; prior-24h low 53.04 -> no signal",
+    "HYPE DOWN (close 60.52 < EMA50 62.97); ATR 1.63; prior-24h low 54.59 -> no signal",
+    "ZEC NO TRADE (close 819.11 < EMA20 837.6, still > EMA50 820.15); ATR 30.6; prior-24h high 868 / low 741.21 -> no signal"
   ],
   "open_positions": []
 }
