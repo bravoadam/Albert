@@ -4403,6 +4403,30 @@
       "open_positions": 0,
       "note": "mark",
       "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-05 23:03:26 MST",
+      "equity": 9456.09,
+      "cash": 9456.09,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-06 00:03:17 MST",
+      "equity": 9456.09,
+      "cash": 9456.09,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-06 00:04:22 MST",
+      "equity": 9456.09,
+      "cash": 9456.09,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
     }
   ],
   "risk_summary_at_open": {
@@ -4443,6 +4467,10 @@
     "2026-12-05": {
       "equity": 9502.68,
       "note": "Equity at the last mark before midnight, 2026-12-04 23:57:53 MST (no mark exactly at 00:00; box paused); target $9,597.71; -3% halt $9,217.60"
+    },
+    "2026-12-06": {
+      "equity": 9456.09,
+      "note": "Equity at first mark of the day, 00:03:17 MST (book flat, unchanged since midnight); target $9,550.65; -3% halt $9,172.41"
     }
   },
   "pending_orders": [
@@ -7983,8 +8011,8 @@
       "status_note": "strategy switch Dec 5: range/fade orders cancelled (Adam approved 6:13 PM MST)"
     }
   ],
-  "last_checked_ms": 1796533440000,
-  "last_checked": "2026-12-05 22:04:00 MST",
+  "last_checked_ms": 1796540640000,
+  "last_checked": "2026-12-06 00:04:00 MST",
   "peak_equity": 9456.09,
   "switch_baseline": {
     "ts": "2026-12-05 18:19:25 MST",
