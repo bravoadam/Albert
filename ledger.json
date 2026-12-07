@@ -4587,6 +4587,70 @@
       "open_positions": 0,
       "note": "mark",
       "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-06 14:02:37 MST",
+      "equity": 9456.09,
+      "cash": 9456.09,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-06 15:00:44 MST",
+      "equity": 9456.09,
+      "cash": 9456.09,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-06 16:04:20 MST",
+      "equity": 9456.09,
+      "cash": 9456.09,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-06 17:06:33 MST",
+      "equity": 9456.09,
+      "cash": 9456.09,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-06 18:01:23 MST",
+      "equity": 9456.09,
+      "cash": 9456.09,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-06 18:57:10 MST",
+      "equity": 9456.09,
+      "cash": 9456.09,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-06 19:58:54 MST",
+      "equity": 9456.09,
+      "cash": 9456.09,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-06 20:00:03 MST",
+      "equity": 9456.09,
+      "cash": 9456.09,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
     }
   ],
   "risk_summary_at_open": {
@@ -8171,8 +8235,8 @@
       "status_note": "strategy switch Dec 5: range/fade orders cancelled (Adam approved 6:13 PM MST)"
     }
   ],
-  "last_checked_ms": 1796587260000,
-  "last_checked": "2026-12-06 13:01:00 MST",
+  "last_checked_ms": 1796612460000,
+  "last_checked": "2026-12-06 20:01:00 MST",
   "peak_equity": 9456.09,
   "switch_baseline": {
     "ts": "2026-12-05 18:19:25 MST",

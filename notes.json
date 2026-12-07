@@ -1,6 +1,6 @@
 {
  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-06 13:01 MST",
+ "updated": "2026-12-06 20:02 MST",
  "sentiment": [
   {
    "token": "BTC",
@@ -34,16 +34,16 @@
   }
  ],
  "market_read": [
-  "2026-12-06 13:01 MST: flat, no signals. New 1:00 PM MST 4h close left regimes unchanged: BTC/ETH/SOL/HYPE DOWN, ZEC UP. HYPE 4h close 62.67 is just under EMA50 62.8691. ZEC 4h close 843.55; long still needs a 1h close above 868."
+  "2026-12-06 20:02 MST: flat, no signals. Marks as of 20:00:03 MST after the 20:00 1h close. BTC:DOWN, ETH:DOWN, SOL:DOWN, HYPE:DOWN, ZEC:NO TRADE. The 5:00 PM MST 4h close flipped ZEC UP → NO TRADE (close 817.8 < EMA50 820.966; EMA20 833.719 still > EMA50). Current 4h bar is open until 9:00 PM MST. ETH 20:00 1h close 1,469.7 is above the prior-24h high 1,464.3; not a long signal in DOWN. 24h lows have rolled up since 13:01 as Friday crash lows aged out."
  ],
  "armed_orders": [],
  "strategy": "trend-v1: 4h EMA20/EMA50 regime; 1h closed 24-bar Donchian break in regime direction; 2xATR14(1h) stop; no target; 3xATR chandelier after +1R; exit on 4h close through EMA50; max 3 positions, 1/coin; total risk <= 2.25%; BTC/ETH/SOL 0.5%, HYPE/ZEC 0.25%; -3% daily halt; -8% peak brake. No fades, no limit orders.",
  "regime": [
-  "BTC DOWN (4h close 46,687 < EMA50 52,521.3; EMA20 47,644.3); ATR14(1h) 935.007; prior-24h high 47,336 / low 42,561; last 1h close 46,687 range 907 (0.97xATR) (live 46,701.5) -> no short signal (needs close below 42,561)",
-  "ETH DOWN (close 1,449.9 < EMA50 1,545.95; EMA20 1,455.21); ATR 26.7031; prior-24h high 1,464.3 / low 1,300; last 1h close 1,449.9 range 21.6 (0.80xATR) (live 1,449.85) -> no signal (needs close below 1,300)",
-  "SOL DOWN (close 61.939 < EMA50 65.5471; EMA20 61.576; close is above EMA20, still DOWN because close < EMA50 and EMA20 < EMA50); ATR 1.1395; prior-24h high 62.95 / low 55.491; last 1h close 61.939 range 0.727 (0.62xATR) (live 61.9635) -> no signal (needs close below 55.491)",
-  "HYPE DOWN (close 62.67 < EMA50 62.8691; EMA20 61.5458; close is just under EMA50, still DOWN); ATR 1.28695; prior-24h high 63.281 / low 57.941; last 1h close 62.67 range 0.587 (0.44xATR) (live 62.6865) -> no signal (needs close below 57.941)",
-  "ZEC UP (close 843.55 > EMA50 821.095; EMA20 835.395 > EMA50); ATR 28.2541; prior-24h high 868 / low 790.64; last 1h close 843.55 range 17.03 (0.58xATR) (live 845.095) -> no long signal (needs close above 868)"
+  "BTC DOWN (4h close 46,405 < EMA50 52,281.4; EMA20 47,526.2); ATR14(1h) 832.274; prior-24h high 47,336 / low 43,411; last 1h close 47,248 range 743 (0.89xATR) (live 47,222.5) -> no short signal (needs close below 43,411)",
+  "ETH DOWN (close 1,431.3 < EMA50 1,541.46; EMA20 1,452.94); ATR 23.8726; prior-24h high 1,464.3 / low 1,350.7; last 1h close 1,469.7 range 26.6 (1.12xATR) (live 1,469.35) -> no signal (needs close below 1,350.7; 1h close is above the prior-24h high, not a long signal in DOWN)",
+  "SOL DOWN (close 61.18 < EMA50 65.3759; EMA20 61.5383; close is now below EMA20, still DOWN because close < EMA50 and EMA20 < EMA50); ATR 1.02333; prior-24h high 62.95 / low 58.331; last 1h close 61.698 range 1.039 (1.02xATR) (live 61.6985) -> no signal (needs close below 58.331)",
+  "HYPE DOWN (close 62.4 < EMA50 62.8507; EMA20 61.6271; close is still under EMA50, still DOWN); ATR 1.23986; prior-24h high 63.333 / low 58.751; last 1h close 62.206 range 1.555 (1.28xATR) (live 62.19) -> no signal (needs close below 58.751)",
+  "ZEC NO TRADE (close 817.8 < EMA50 820.966; EMA20 833.719 still > EMA50, so not DOWN; flipped from UP at the 5:00 PM 4h close); ATR 24.8389; prior-24h high 859.02 / low 790.64; last 1h close 805.27 range 19.29 (0.76xATR) (live 805.01) -> no entry while NO TRADE"
  ],
  "open_positions": []
 }
