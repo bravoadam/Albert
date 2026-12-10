@@ -5333,6 +5333,86 @@
       "open_positions": 0,
       "note": "mark",
       "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-09 17:57:34 MST",
+      "equity": 9432.1,
+      "cash": 9432.1,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-09 17:58:18 MST",
+      "equity": 9432.1,
+      "cash": 9432.1,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-09 19:04:46 MST",
+      "equity": 9432.1,
+      "cash": 9432.1,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-09 19:06:39 MST",
+      "equity": 9432.1,
+      "cash": 9432.1,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-09 20:03:23 MST",
+      "equity": 9432.1,
+      "cash": 9432.1,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-09 20:04:06 MST",
+      "equity": 9432.1,
+      "cash": 9432.1,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-09 20:57:24 MST",
+      "equity": 9432.1,
+      "cash": 9432.1,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-09 20:58:12 MST",
+      "equity": 9432.1,
+      "cash": 9432.1,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-09 22:00:32 MST",
+      "equity": 9432.1,
+      "cash": 9432.1,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-09 22:01:22 MST",
+      "equity": 9432.1,
+      "cash": 9432.1,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
     }
   ],
   "risk_summary_at_open": {
@@ -8921,8 +9001,8 @@
       "status_note": "strategy switch Dec 5: range/fade orders cancelled (Adam approved 6:13 PM MST)"
     }
   ],
-  "last_checked_ms": 1796861280000,
-  "last_checked": "2026-12-09 17:08:00 MST",
+  "last_checked_ms": 1796878920000,
+  "last_checked": "2026-12-09 22:02:00 MST",
   "peak_equity": 9465.76,
   "switch_baseline": {
     "ts": "2026-12-05 18:19:25 MST",
