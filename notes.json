@@ -1,6 +1,6 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-07 08:08 MST",
+  "updated": "2026-12-09 17:06 MST",
   "sentiment": [
     {
       "token": "BTC",
@@ -23,8 +23,8 @@
     {
       "token": "HYPE",
       "sentiment": "mixed",
-      "read": "@HypedLaunches (07:20) and @YourKhabri (07:16): whale 0xd0e8 dumped 128,113 HYPE ($7.68M) in under four minutes, avg $59.91, price followed to $58.48. @smartmovezz: still 7% above Saturday's 54.59 low; perp longs paying funding on $1.09B OI. @CA_Template (07:45): Dec 6 contributor unlock was a ~9.92M/$600M headline, but on-chain only 60,000 HYPE unstaked. @Heyzibi_bot (08:03): Chainlink to be the official price feed for Outcome HIP-4 markets; HYPE -4.7% to $59.29, 'the news bought nothing.' @Hyperliquid_Hub / @HL_Radar (07:52): Luganodes direct peering for non-validating nodes with no 10,000 HYPE stake.",
-      "as_of": "2026-12-07 08:08 MST"
+      "read": "@sairntrade (09:00) and @HYPEfinancials (08:46): record weekly revenue ~$32.8-33.6M, +83-84% WoW, nearly all fees to HYPE buybacks. @eMRight2 (09:07) and @Artommy (08:11): Fidelity's S-1 for a Nasdaq spot HYPE fund that can stake is still circulating; @Artommy had HYPE $58.49, -6.0% on the day. @icewraith (08:54): the $7.68M market sell was absorbed by the book. @gkisokay (08:18, 1.1k imp): HYPE has defended $55 since BTC was $60k. @Hyperliquid_Hub (08:21): $1.5B of staked HYPE now eligible as Aviya/HyperLend collateral. @pr0crastin80r (08:19): 'record weekly profit. $HYPE lower.' @WallRegime_WRL (08:20): a top-500 account closed a $5.4M HYPE short opened near $61.9 for ~$149K.",
+      "as_of": "2026-12-07 09:10 MST"
     },
     {
       "token": "ZEC",
@@ -34,50 +34,16 @@
     }
   ],
   "market_read": [
-    "2026-12-07 08:07 MST: P077 HYPE-PERP short still open, no new trades or signals. Official mark 59.9745, uPnL -$15.45, equity $9,440.39, cash $9,455.84, day -0.17%, halt ok. Stop unchanged at 60.75813947; trail still needs +1R (56.034), not active; ext 58.096 (was 58.396 at entry). The 08:05 script marked 60.064 / uPnL -$16.32 / equity $9,439.51 a couple of minutes earlier. BTC/ETH/SOL still DOWN, waiting on 1h closes below 45,552 / 1,414.6 / 60.307 (ETH and SOL 24h lows rolled up from 1,407.7 and 60.151). HYPE prior-24h low rolled to 58.537; do not enter another HYPE. ZEC's 8:00 1h close 765.88 is below the prior-24h low 776.31 but is not a short while NO TRADE. Current 4h bar open until 9:00 AM MST. Watcher already restarted at 08:05:44 as pid 295107 after the hourly script called the old process unhealthy; gaps at 07:35 (877s), 07:57 (1324s), and 08:05 (401s) were backfilled with no fills."
+    "2026-12-09 17:03 MST: Book is flat. P077 HYPE-PERP short (9.790149 @ 58.396, opened 2026-12-07 07:10:14 MST) was stopped at 00:45 MST Dec 9: exit 60.8189 (stop 60.75813947 + 0.1% slippage), realized P&L -$23.99 including fees and funding. Trail never activated (ext 57.327 did not reach +1R 56.034). Equity $9,432.10 = cash $9,432.10 (-5.68% vs $10,000 start); flat at $9,432.10 from 00:59 through 17:03 Dec 9. Peak $9,465.76 (-0.36% from peak, brake off); day -0.16%, halt ok. Dec 5 switch baseline $9,456.09; -$23.99 since switch (= P077 realized). Open positions 0/3, open risk $0, armed orders 0. Regimes at 17:03:21 MST: SOL DOWN, waiting on a 1h close below 58.864; BTC, ETH, HYPE and ZEC NO TRADE (4h close above EMA50 while EMA20 is still below EMA50). No live signals. Watcher healthy and idle (pid 390299). X sentiment not refreshed (no positions or live signals); existing rows kept."
   ],
   "armed_orders": [],
   "strategy": "trend-v1: 4h EMA20/EMA50 regime; 1h closed 24-bar Donchian break in regime direction; 2xATR14(1h) stop; no target; 3xATR chandelier after +1R; exit on 4h close through EMA50; max 3 positions, 1/coin; total risk <= 2.25%; BTC/ETH/SOL 0.5%, HYPE/ZEC 0.25%; -3% daily halt; -8% peak brake. No fades, no limit orders.",
   "regime": [
-    "BTC DOWN (4h close 47,569 < EMA50 51,745; EMA20 47,531.3; close is still just above EMA20, still DOWN because close < EMA50 and EMA20 < EMA50); ATR14(1h) 736.626; prior-24h high 48,732 / low 45,552; last 1h close 46,511 range 718 (0.97xATR) (live 46,900.5) -> no short signal (needs close below 45,552)",
-    "ETH DOWN (close 1,478.2 < EMA50 1,534.33; EMA20 1,459.6; close remains above EMA20, still DOWN because close < EMA50 and EMA20 < EMA50); ATR 20.7529; prior-24h high 1,517.7 / low 1,414.6 (low rolled up from 1,407.7); last 1h close 1,450.8 range 22.3 (1.08xATR) (live 1,459) -> no signal (needs close below 1,414.6)",
-    "SOL DOWN (close 62.2 < EMA50 64.968; EMA20 61.6025; close remains above EMA20, still DOWN because close < EMA50 and EMA20 < EMA50); ATR 0.940335; prior-24h high 62.95 / low 60.307 (low rolled up from 60.151); last 1h close 60.895 range 1.002 (1.07xATR) (live 61.3695) -> no signal (needs close below 60.307)",
-    "HYPE DOWN (close 60.958 < EMA50 62.704; EMA20 61.6042; still DOWN because close < EMA50 and EMA20 < EMA50); ATR 1.18614; prior-24h high 63.394 / low 58.537 (low rolled to 58.537); last 1h close 59.192 range 1.252 (1.06xATR) (live 59.9775) -> P077 short open @ 58.396, mark 59.9745, uPnL -$15.45, stop 60.75813947, risk 0.25%; +1R 56.034, trail not active, ext 58.096; do not enter a second HYPE position",
-    "ZEC NO TRADE (close 798.59 < EMA50 818.656; EMA20 825.091 still > EMA50, so not DOWN); ATR 22.5447; prior-24h high 854.25 / low 776.31; last 1h close 765.88 range 21.94 (0.97xATR) (live 780.095) -> 8:00 1h close is below the prior-24h low, but no entry while NO TRADE"
+    "BTC NO TRADE (4h close 50,412 > EMA50 50,173.4; EMA20 48,300.1 < EMA50, mixed); ATR14(1h) 717.845; prior-24h high 51,039 / low 46,810; last 1h close 50,412 range 469 (0.64xATR) (live 50,170.5) -> no signal",
+    "ETH NO TRADE (4h close 1,509.5 > EMA50 1,499.25; EMA20 1,460.96 < EMA50, mixed); ATR 21.394; prior-24h high 1,540.1 / low 1,402.1; last 1h close 1,509.5 range 12.3 (0.56xATR) (live 1,503.75) -> no signal",
+    "SOL DOWN (4h close 62.339 < EMA50 62.9279; EMA20 60.8728 < EMA50); ATR 0.874218; prior-24h high 63.223 / low 58.864; last 1h close 62.339 range 0.606 (0.68xATR) (live 62.1765) -> no signal (short needs a 1h close below 58.864); not armed",
+    "HYPE NO TRADE (4h close 64.388 > EMA50 61.6544; EMA20 61.0083 < EMA50, mixed); ATR 1.08657; prior-24h high 64.975 / low 58.302; last 1h close 64.388 range 1.036 (0.95xATR) (live 64.1605) -> no signal; no position",
+    "ZEC NO TRADE (4h close 795.63 > EMA50 793.528; EMA20 778.114 < EMA50, mixed); ATR 17.8846; prior-24h high 799.99 / low 729; last 1h close 795.63 range 28.63 (1.68xATR) (live 795.055) -> no entry while NO TRADE"
   ],
-  "open_positions": [
-    {
-      "id": "P077",
-      "instrument": "HYPE-PERP",
-      "venue": "Hyperliquid perp",
-      "side": "short",
-      "size": 9.790149,
-      "entry": 58.396,
-      "mark": 59.9745,
-      "stop": 60.75813947,
-      "target": null,
-      "leverage": 3,
-      "notional_usd": 571.71,
-      "margin_usd": 190.57,
-      "fees_paid": 0.2573,
-      "risk_usd_at_stop": 23.64,
-      "risk_pct_equity": 0.25,
-      "opened_at": "2026-12-07 07:10:14 MST",
-      "thesis": "TREND DOWN: 1h close 58.561 below prior-24h low 59; range 0.79xATR cascade ok; stop 2xATR14(1h)",
-      "trail": {
-        "on": true,
-        "active": false,
-        "after_r": 1.0,
-        "mult": 3.0,
-        "ext": 58.096,
-        "atr": 1.181069736613351,
-        "dist0": 2.36213947
-      },
-      "mid_at_entry": 58.396,
-      "funding_hourly_at_entry": 1.25e-05,
-      "est_liq_px": 74.941533,
-      "unrealized_pnl_usd": -15.45,
-      "funding_accrued": 0.0
-    }
-  ]
+  "open_positions": []
 }
