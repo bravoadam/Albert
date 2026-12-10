@@ -2,9 +2,82 @@
   "book": "Adam mock crypto paper-trading book (PAPER ONLY)",
   "base_currency": "USDT",
   "starting_equity": 10000.0,
-  "cash": 9432.0993,
+  "cash": 9430.555,
   "created_at": "2026-11-28 02:22:36 MST",
-  "open_positions": [],
+  "open_positions": [
+    {
+      "id": "P078",
+      "venue": "Hyperliquid perp",
+      "instrument": "BTC-PERP",
+      "coin": "BTC",
+      "side": "short",
+      "size": 0.035455,
+      "entry": 47595.0,
+      "notional_usd": 1687.47,
+      "leverage": 5,
+      "margin_usd": 337.49,
+      "est_liq_px": 56519.0625,
+      "stop": 48882.32315708,
+      "target": null,
+      "fees_paid": 0.7594,
+      "funding_accrued": -0.0017,
+      "opened_at": "2026-12-10 02:06:08 MST",
+      "opened_ms": 1796893568678,
+      "last_check_ms": 1796893791228,
+      "mid_at_entry": 47595.0,
+      "funding_hourly_at_entry": -1.66325e-05,
+      "risk_usd_at_stop": 47.16,
+      "risk_pct_equity": 0.5,
+      "thesis": "trend-v1: 4h DOWN (48,458 < EMA50 50,057.4, EMA20 48,365.2); 2:00 AM 1h close 47,596 below prior-24h low 47,963, range 1.60xATR (cascade ok).",
+      "trail": {
+        "on": true,
+        "mult": 3.0,
+        "after_r": 1.0,
+        "dist0": 1287.32315708,
+        "ext": 47517.0,
+        "atr": 643.6615785408954,
+        "active": false
+      },
+      "mark": 47510.5,
+      "unrealized_pnl_usd": 2.99
+    },
+    {
+      "id": "P079",
+      "venue": "Hyperliquid perp",
+      "instrument": "SOL-PERP",
+      "coin": "SOL",
+      "side": "short",
+      "size": 29.247254,
+      "entry": 59.64,
+      "notional_usd": 1744.31,
+      "leverage": 5,
+      "margin_usd": 348.86,
+      "est_liq_px": 70.077,
+      "stop": 61.19872174,
+      "target": null,
+      "fees_paid": 0.7849,
+      "funding_accrued": 0.0012,
+      "opened_at": "2026-12-10 02:06:12 MST",
+      "opened_ms": 1796893572054,
+      "last_check_ms": 1796893791228,
+      "mid_at_entry": 59.64,
+      "funding_hourly_at_entry": 1.23335e-05,
+      "risk_usd_at_stop": 47.16,
+      "risk_pct_equity": 0.5,
+      "thesis": "trend-v1: 4h DOWN (60.634 < EMA50 62.7574, EMA20 60.843); 2:00 AM 1h close 59.619 below prior-24h low 59.906, range 1.48xATR (cascade ok).",
+      "trail": {
+        "on": true,
+        "mult": 3.0,
+        "after_r": 1.0,
+        "dist0": 1.55872174,
+        "ext": 59.562,
+        "atr": 0.7793608687192084,
+        "active": false
+      },
+      "mark": 59.5325,
+      "unrealized_pnl_usd": 3.15
+    }
+  ],
   "closed_trades": [
     {
       "id": "P003",
@@ -5413,6 +5486,70 @@
       "open_positions": 0,
       "note": "mark",
       "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-09 23:04:36 MST",
+      "equity": 9432.1,
+      "cash": 9432.1,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-09 23:57:31 MST",
+      "equity": 9432.1,
+      "cash": 9432.1,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-10 01:04:20 MST",
+      "equity": 9432.1,
+      "cash": 9432.1,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-10 02:05:00 MST",
+      "equity": 9432.1,
+      "cash": 9432.1,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-10 02:07:00 MST",
+      "equity": 9433.9,
+      "cash": 9430.56,
+      "open_positions": 2,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-10 02:08:27 MST",
+      "equity": 9433.17,
+      "cash": 9430.56,
+      "open_positions": 2,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-10 02:09:08 MST",
+      "equity": 9435.22,
+      "cash": 9430.56,
+      "open_positions": 2,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-10 02:09:51 MST",
+      "equity": 9436.69,
+      "cash": 9430.56,
+      "open_positions": 2,
+      "note": "mark",
+      "price_source": "hyperliquid"
     }
   ],
   "risk_summary_at_open": {
@@ -9001,8 +9138,8 @@
       "status_note": "strategy switch Dec 5: range/fade orders cancelled (Adam approved 6:13 PM MST)"
     }
   ],
-  "last_checked_ms": 1796878920000,
-  "last_checked": "2026-12-09 22:02:00 MST",
+  "last_checked_ms": 1796893740000,
+  "last_checked": "2026-12-10 02:09:00 MST",
   "peak_equity": 9465.76,
   "switch_baseline": {
     "ts": "2026-12-05 18:19:25 MST",
