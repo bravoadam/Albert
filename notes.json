@@ -1,18 +1,18 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-10 20:01 MST",
+  "updated": "2026-12-10 20:59 MST",
   "sentiment": [
     {
       "token": "BTC",
-      "sentiment": "bearish",
-      "read": "@TWO6ALPHA (14:04): 'BTC -2.1% through the US session, Dec 10: $21.4M liquidated', $48,341 to $47,349, range $47,163-48,683, open interest -1.4%. @HustleAurora (14:24): 'Risk-off sentiment is spreading beyond Wall Street', BTC $47,535.93; annual CPI 3.7%, Fed 4.00-4.25%. @cryptoquake_X (13:33): BTC fell below $48K after the Fed hike and signal of 2 more hikes in 2027; $584M liquidated in 24h, but Bitcoin ETFs bought $809M in 3 days. @thewallstbulloz (13:12): miner Ionic Digital sold its last 2,991 BTC (~$175M, avg $58,446) and plans to exit mining for AI data centers. @King0ftheCharts (12:31, 3.8k imp): 'Post Fed Selloff as Predicted... Bitcoin New Lows are Coming, 40k is NOT the BTC Bottom'.",
-      "as_of": "2026-12-10 16:09 MST"
+      "sentiment": "bearish (price weak; ETF buying is the counterpoint)",
+      "read": "@mycoin68 (19:38, 710 imp): BTC dropped 6.8% while U.S. spot Bitcoin ETFs still pulled in $339.91M; BTC near $46,930, ETH $1,449, fear index 5. @THQResearch (17:18): 30-day ETF flow is -92,106 BTC; bottoms since the ETFs launched came after a month of selling, and the flip back above 0 comes after the low. @perpscreen (18:20): BTC perp -4.79% 24h, open interest $5.3B, up 0.84% in contracts as price fell. @slash_trade_bot (20:01): BTC down 6.1% at $46,741, funding -0.0014%. @Slow_road_story (19:52): BTC pulled back toward $48,200 after recovering to $51,100; bottom watch.",
+      "as_of": "2026-12-10 20:59 MST"
     },
     {
       "token": "SOL",
       "sentiment": "bearish",
-      "read": "@Finora_EN (13:03): 'SOL remains in a bearish daily structure, aligned with the bearish weekly trend and BTC'; first downside level 58.99, demand area ~54.39. @CryptoAudiKing (13:52): '$59.55 support is gone, $59.22 now, day low $59. Support is $59, then $57. Resistance $63.27, then $70.' @radar_sol_byxc (14:00): SOL 6H $58.75 (-1.5%), RSI 41.6. @TrueGemHunter (15:52): 'Bearish on SOLANA my FIRST target is $40... no any support for SOL'. Positives: @NPetroCrypto (15:21): 21Shares expanded direct crypto-to-ETF conversions for SOL; @CryptoNewsScout (15:05): 'Solana adds another MoneyGram win'.",
-      "as_of": "2026-12-10 16:09 MST"
+      "read": "@Knownfelon1 (18:32): SOL ~$58-59, structure strongly bearish across timeframes, below daily/weekly EMAs; support/demand ~$52-56, resistance ~$60-63 then $66-70. @RichPeterLi (18:07): bullish on the MoneyGram integration, SOL $57.97, down 6.24% 24h, six-month target $110. @Coiniseasy (19:21): Hyperliquid smart money SOL 87.1% short.",
+      "as_of": "2026-12-10 20:59 MST"
     },
     {
       "token": "ETH",
@@ -22,9 +22,9 @@
     },
     {
       "token": "HYPE",
-      "sentiment": "mixed (fundamentals bullish, price soft, near-term sell pressure flagged)",
-      "read": "@ryandcrypto (15:24, 5k imp): '$HYPE has ~$8.7M of twap sells lined up for the next 24h; ~$5.8M of that is one wallet closing a perp long; thats almost 3 days of assistance fund buybacks'. @Hydraze420 (15:03, 4.8k imp): 'how Hyperliquid is generating more revenue than ever but is pissing around at $60?' @TheRealD0c (14:44): 'Hyperliquid burned $2.5 million worth of HYPE today. Don't waste this HYPE dip.' @HypedLaunches (14:04): Hyperliquid crossed 400,000 active perp traders for the first time (400,267) while BTC ~-6.6% on the day. X News (16:03): Hyperliquid surpasses 400,000 unique active perp traders. @HypedLaunches (14:45): possible correction toward $45-50 then accumulation (scenario). @auraslayer1 (14:49): bearish, 'HYPE to single digits'.",
-      "as_of": "2026-12-10 16:09 MST"
+      "sentiment": "mixed (fundamentals and some whales bullish; relative-weakness and floor-break calls flagged)",
+      "read": "@ceruleuscapital (20:39): expects HYPE to unwind its recent pump vs BTC by 15-20% over coming weeks on lower volumes and weaker buybacks. @gandreou007 (17:00, 684 imp): $54.6 floor held three times since November; gives 55% odds it breaks toward ~$43.7. @Coiniseasy (19:21): smart money HYPE 69.4% short, long share -4.3 points vs yesterday. Bullish: @RichPeterLi (18:08): HYPE lost less than most this week, six-month target $120; @SmartWhaleHL (19:38): 3 top Hyperliquid traders now long HYPE, combined $3.57M.",
+      "as_of": "2026-12-10 20:59 MST"
     },
     {
       "token": "ZEC",
@@ -34,16 +34,16 @@
     }
   ],
   "market_read": [
-    "2026-12-10 20:01 MST hourly check: no trades opened or closed, stops unchanged. Equity $9,543.35 at the 20:01:02 MST mark = new peak, up $51.76 from $9,491.59 at 18:59. P079 SOL trail stays active, stop 59.68503. P078 BTC and P080 HYPE trails still armed, not active. All five coins DOWN. HYPE short signal fires again, but already short as P080 and the book is at 3/3. 3/3 positions, open risk $73.65 (0.77%). Watcher pid 70617 healthy."
+    "2026-12-10 20:59 MST hourly check: no trades opened or closed. Equity $9,532.20 at the 20:59:33 MST mark, down $11.15 from the $9,543.35 peak at 20:01. P079 SOL trail stays active; its stop ratcheted from 59.68503 to 59.53106 at 20:02 as the extreme fell to 57.464. P078 BTC and P080 HYPE trails still armed, not active. All five coins DOWN. HYPE short signal still fires, but already short as P080 and the book is at 3/3. 3/3 positions, open risk $72.33 (0.76%). Watcher pid 70617 healthy."
   ],
   "armed_orders": [],
   "strategy": "trend-v1: 4h EMA20/EMA50 regime; 1h closed 24-bar Donchian break in regime direction; 2xATR14(1h) stop; no target; 3xATR chandelier after +1R; exit on 4h close through EMA50; max 3 positions, 1/coin; total risk <= 2.25%; BTC/ETH/SOL 0.5%, HYPE/ZEC 0.25%; -3% daily halt; -8% peak brake. No fades, no limit orders.",
   "regime": [
-    "BTC DOWN (4h close 46,890 < EMA50 49,670.1; EMA20 48,050.1 < EMA50); ATR14(1h) 549.087; prior-24h high 49,220 / low 46,651; last 1h close 46,731 range 518 (0.94xATR) (live 46,455.5) -> no signal (1h close did not close below prior-24h low 46,651); already short as P078",
-    "ETH DOWN (4h close 1,448.3 < EMA50 1,492.49; EMA20 1,463.48 < EMA50); ATR 16.7188; prior-24h high 1,492.8 / low 1,436.6; last 1h close 1,447.9 range 13.5 (0.80xATR) (live 1,439.85) -> no signal (short needs a 1h close below 1,436.6); book at 3/3 positions",
-    "SOL DOWN (4h close 57.935 < EMA50 62.2048; EMA20 60.227 < EMA50); ATR 0.68902; prior-24h high 61.248 / low 57.63; last 1h close 57.905 range 0.557 (0.80xATR) (live 57.5905) -> no signal (1h close did not close below prior-24h low 57.63); already short as P079; trail ACTIVE, stop 59.68503",
-    "HYPE DOWN (4h close 60.148 < EMA50 61.7403; EMA20 61.4292 < EMA50); ATR 0.818995; prior-24h high 64.6 / low 59.529; last 1h close 59.415 range 0.554 (0.66xATR) (live 59.2475) -> SHORT ENTRY FIRES, but already short as P080 and the book is at 3/3, so no new entry",
-    "ZEC DOWN (4h close 748.06 < EMA50 790.467; EMA20 777.703 < EMA50); ATR 16.3494; prior-24h high 817 / low 739.21; last 1h close 740.27 range 10.03 (0.60xATR) (live 738.31) -> no signal (1h close did not close below prior-24h low 739.21); book at 3/3"
+    "BTC DOWN (4h close 46,890 < EMA50 49,670.1; EMA20 48,050.1 < EMA50); ATR14(1h) 549.087; prior-24h high 49,220 / low 46,651; last 1h close 46,731 range 518 (0.94xATR) (live 46,637.5) -> no signal (1h close did not close below prior-24h low 46,651); already short as P078",
+    "ETH DOWN (4h close 1,448.3 < EMA50 1,492.49; EMA20 1,463.48 < EMA50); ATR 16.7188; prior-24h high 1,492.8 / low 1,436.6; last 1h close 1,447.9 range 13.5 (0.80xATR) (live 1,448.75) -> no signal (short needs a 1h close below 1,436.6); book at 3/3 positions",
+    "SOL DOWN (4h close 57.935 < EMA50 62.2048; EMA20 60.227 < EMA50); ATR 0.68902; prior-24h high 61.248 / low 57.63; last 1h close 57.905 range 0.557 (0.80xATR) (live 57.9675) -> no signal (1h close did not close below prior-24h low 57.63); already short as P079; trail ACTIVE, stop 59.53106",
+    "HYPE DOWN (4h close 60.148 < EMA50 61.7403; EMA20 61.4292 < EMA50); ATR 0.818995; prior-24h high 64.6 / low 59.529; last 1h close 59.415 range 0.554 (0.66xATR) (live 59.2485) -> SHORT ENTRY FIRES, but already short as P080 and the book is at 3/3, so no new entry",
+    "ZEC DOWN (4h close 748.06 < EMA50 790.467; EMA20 777.703 < EMA50); ATR 16.3494; prior-24h high 817 / low 739.21; last 1h close 740.27 range 10.03 (0.60xATR) (live 740.585) -> no signal (1h close did not close below prior-24h low 739.21); book at 3/3"
   ],
   "open_positions": [
     {
@@ -53,7 +53,7 @@
       "side": "short",
       "size": 0.035455,
       "entry": 47595.0,
-      "mark": 46522.5,
+      "mark": 46637.5,
       "stop": 48882.32315708,
       "target": null,
       "leverage": 5,
@@ -69,15 +69,15 @@
         "mult": 3.0,
         "after_r": 1.0,
         "dist0": 1287.32315708,
-        "ext": 46651.0,
-        "atr": 546.8388603844502,
+        "ext": 46390.0,
+        "atr": 549.0871691857633,
         "active": false
       },
       "mid_at_entry": 47595.0,
       "funding_hourly_at_entry": -1.66325e-05,
       "est_liq_px": 56519.0625,
-      "unrealized_pnl_usd": 38.23,
-      "funding_accrued": 0.1359
+      "unrealized_pnl_usd": 34.18,
+      "funding_accrued": 0.2283
     },
     {
       "id": "P079",
@@ -86,8 +86,8 @@
       "side": "short",
       "size": 29.247254,
       "entry": 59.64,
-      "mark": 57.7125,
-      "stop": 59.6850259,
+      "mark": 57.9675,
+      "stop": 59.53106119,
       "target": null,
       "leverage": 5,
       "notional_usd": 1744.31,
@@ -102,16 +102,16 @@
         "mult": 3.0,
         "after_r": 1.0,
         "dist0": 1.55872174,
-        "ext": 57.63,
-        "atr": 0.6850086346204224,
+        "ext": 57.464,
+        "atr": 0.6890203973254619,
         "active": true,
         "activated_at": "2026-12-10 15:44:00 MST"
       },
       "mid_at_entry": 59.64,
       "funding_hourly_at_entry": 1.23335e-05,
       "est_liq_px": 70.077,
-      "unrealized_pnl_usd": 56.31,
-      "funding_accrued": -0.0262,
+      "unrealized_pnl_usd": 48.83,
+      "funding_accrued": -0.084,
       "adjustments": [
         {
           "ts": "2026-12-10 15:44:00 MST",
@@ -126,8 +126,16 @@
           "hr": "2026-12-10 16",
           "field": "stop",
           "from": 60.1427202,
-          "to": 59.7097202,
+          "to": 59.6850259,
           "reason": "chandelier trail: extreme 57.63 -/+ 3.0xATR14(1h) 0.69324"
+        },
+        {
+          "ts": "2026-12-10 20:02:00 MST",
+          "hr": "2026-12-10 20",
+          "field": "stop",
+          "from": 59.6850259,
+          "to": 59.53106119,
+          "reason": "chandelier trail: extreme 57.464 -/+ 3.0xATR14(1h) 0.68902"
         }
       ]
     },
@@ -138,7 +146,7 @@
       "side": "short",
       "size": 11.885559,
       "entry": 60.84165887599351,
-      "mark": 59.2805,
+      "mark": 59.2485,
       "stop": 62.77280142,
       "target": null,
       "leverage": 3,
@@ -154,15 +162,15 @@
         "mult": 3.0,
         "after_r": 1.0,
         "dist0": 1.93114254,
-        "ext": 59.365,
+        "ext": 59.162,
         "atr": 0.8189949452964943,
         "active": false
       },
       "mid_at_entry": 60.84165887599351,
       "funding_hourly_at_entry": 1.11288e-05,
       "est_liq_px": 78.080129,
-      "unrealized_pnl_usd": 18.57,
-      "funding_accrued": 0.009
+      "unrealized_pnl_usd": 18.96,
+      "funding_accrued": 0.0235
     }
   ]
 }
