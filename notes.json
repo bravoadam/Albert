@@ -1,337 +1,337 @@
 {
-  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-11 10:07 MST",
-  "sentiment": [
+ "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
+ "updated": "2026-12-11 10:59 MST",
+ "sentiment": [
+  {
+   "token": "BTC",
+   "sentiment": "bearish, bounce stalling under resistance (BTC ~$46.7-46.9K, -1.6% 24h, back above the $45,690 low; bounce toward $46.8-47K seen as unconvincing under the broken trendline; $46,200 support; below long-term holder cost ~$47.6K; extreme fear)",
+   "read": "@BTC_NewsBot (10:17): BTC $46,837, -1.57% 24h, 24h low $45,677 / high $47,683, -7.6% 7d. @itsmselawi (10:30): BTC $46,693, -1.96% 24h, back above its 45,690 low; OI fell from 111,821 to 109,091 BTC in three hours; 'price recovering on less leverage is the healthy version of a bounce'. @CRYPTOMOJO_TA (10:39): BTC broke below the rising trendline and is bouncing toward $46.8K-$47K; 'this bounce doesn't look convincing', broken trendline could act as resistance. @Finora_EN (10:49): BTC 15m pressing toward the 47,137.6 structure-flip ceiling; bias bearish; rejection favors 46,288.7 then 46,108.7. @ApolloTradingHQ (10:32): BTC might be setting a bear trap ahead of the weekend; retraced 10% from local highs, broke its descending trendline. @0xrompasso (10:39): Talos puts long-term holder average cost at $47,600; Friday's price about 4% below. @tsukisima_san (10:45): current support $46,200, the Dec 8 low; a daily close below opens lower. @RidwanOnChain (10:16): BTC ~$46,768 approaching support zone $45,600-$45,800. @ConnorOnChain (10:06): mid-40k 'there isn't any support', expects slow bleed unless a recovery bounce. @CryptoTodaynet (10:30): BTC ~$46,600-$47,000, broader downtrend intact, Fear & Greed ~5. @Bitreumalt (10:33): Glassnode ~28,000 BTC left exchanges net since the Dec 5 low, reversing only part of the ~99,000 BTC long-term holder deposit wave. @Invest2140 (10:56): US midday, BTC $46,970 (+1.0% from the open), crypto catching a bid.",
+   "as_of": "2026-12-11 10:59 MST"
+  },
+  {
+   "token": "SOL",
+   "sentiment": "bearish (SOL ~$56.9, -4.2% 24h, inside $54.41-$56.88 support and under the ~$60 swing low; 1h rebound near 56.71 with resistance 58.01-58.83; failed relief bounce / lower high talk; approaching weekly $50-55 support)",
+   "read": "@Finora_EN (10:22): SOL rebounding near 56.71 after a steep selloff; bearish on the 1h, daily/weekly/BTC structure aligned down; expects a retest of 58.01 then 58.83 as resistance. @CIReviewstoday (10:40): SOL ~$56 on Kraken, inside $54.41-$56.88 support and under the ~$60 swing low; a dip to $48.55 isn't decided. @ExpectedThrill (10:26): 'Solana just failed the relief bounce', lower high (written in market-cap terms). @ScarlettMetaX (10:22): SOL $56.86, -4.18% 24h. @CryptoPig027 (10:30): SOL down 4.06% today. @Invest2140 (10:56): SOL $56.99, +0.3% from the 9:30 ET open. @KarIeyooo (10:45): approaching the $50-$55 weekly support zone; if it holds, a strong bounce possible. @bitrebelution (10:47): BTC and SOL broke their June lows. @Rex_Ogjy (10:29): Megaport server hack confirmed Dec 9 raised concerns among staked-SOL holders; Megaport runs servers for many Solana validators.",
+   "as_of": "2026-12-11 10:59 MST"
+  },
+  {
+   "token": "ETH",
+   "sentiment": "bearish",
+   "read": "@CT_MarketPulse (12:33): ETH positioning on Hyperliquid, 91% of tracked top-PnL wallets short (53 wallets, $208.21M gross), 'one-sided books like this are fragile'. @WallStreet2Web3 (08:27): ETH 'the weakest link', hovering ~$1,460; line to hold $1,426, then $1,400.",
+   "as_of": "2026-12-10 13:04 MST"
+  },
+  {
+   "token": "HYPE",
+   "sentiment": "mixed to bearish on price (~$58.5-59.2, -3.7% to -7% 24h; smart money short ~$51M HYPE; 63% of top HYPE holders short; open bets on HYPE futures down from $4B to $2.3B; against biggest fee week in three months $35.3M, HIP-3 non-crypto OI ~$4B)",
+   "read": "@HypedLaunches (10:54): HYPE ~$59.16, -3.68% 24h, volume $260.4M, bearish pressure continues. @ScarlettMetaX (10:22): HYPE $58.55, -7.04% 24h. @Eliastrip (10:52): HYPE down 9% in 24h from ~$63.5 to $57.8 on Kraken (14:57 UTC), almost 2x BTC's drop; HYPE futures open bets fell from $4B in Oct to $2.3B; next test $55.30. @OnlyHades_ (10:48): smart money on Hyperliquid short $51M of HYPE (also $95M ETH, $52M BTC), long $45M S&P 500. @DojiPad (10:45): 63% of top traders holding HYPE were short at 17:20 UTC. @smartmovezz (10:20): Hyperliquid took $35.3M fees in the last 7 days, biggest week in three months; HYPE still dropped 6% today. @HypedLaunches (10:38): non-crypto HIP-3 perps hold nearly $4B OI, more than BTC and ETH perps combined. @whitey_xyz (10:19): Hyperliquid doing more revenue at $60+ than when it was at $90+, per Cousincrypto. @CryptoOutlooks (10:19): HYPE down 6.1% this week; long setup entry 56.59-58.83, target 64.70.",
+   "as_of": "2026-12-11 10:59 MST"
+  },
+  {
+   "token": "ZEC",
+   "sentiment": "mixed",
+   "read": "@RogueInfra (12:43): ZEC ~$769, firmed from the afternoon low, +4.0% 24h, range $735-813. @Onerisk1_mis (08:34): ZEC ~$760, -2.3% 24h but falling less than BTC; support $730, resistance $780. @nearstatsorg (08:04): whale swapped $596.9K USDT into shielded ZEC. @shakawat002 (08:27): Bonsai post-quantum signatures live on testnet.",
+   "as_of": "2026-12-10 13:04 MST"
+  }
+ ],
+ "market_read": [
+  "2026-12-11 10:59 MST hourly check: no material change. No trades opened or closed since the 10:07 check. Equity $9,555.22 at the 10:59:33 MST mark, up $6.41 from $9,548.81 at 10:08:17, 0.91% below the $9,642.72 peak (07:59:25 MST); day +0.20% vs $9,536.00. All three trails active; no stop changes (P078 BTC 47,115.50, P079 SOL 57.92823, P080 HYPE 59.43026). 9:00 AM 4h close: all five coins DOWN; all signals NONE (last closed 1h bar is the 09:00 MST bar). No 4h EMA50 regime exit. 3/3 positions, open risk $3.74 (0.04%), no armed orders. Watcher pid 131806 healthy; 2,212s box-pause gap backfilled with 1m candles at 10:57:55 MST, no restart.",
+  "2026-12-11 10:07 MST hourly check: no material change. No trades opened or closed since the 09:06 check. Equity $9,562.38 at the 10:07:47 MST mark, down $12.69 from $9,575.07 at 09:06:18, 0.83% below the $9,642.72 peak (07:59:25 MST); day +0.28% vs $9,536.00. All three trails active; no stop changes (P078 BTC 47,115.50, P079 SOL 57.92823, P080 HYPE 59.43026). All five coins DOWN; all signals NONE (the 09:00 1h bar closed inside prior-24h ranges). No 4h EMA50 regime exit. 3/3 positions, open risk $3.74 (0.04%), no armed orders. Watcher pid 131806 healthy; 3,247s box-pause gap backfilled with 1m candles at 10:07:10 MST, no restart.",
+  "2026-12-11 09:06 MST hourly check: no material change. No trades opened or closed since the 07:59 check. Equity $9,575.07 at the 09:06:18 MST mark, down $64.19 from $9,639.26 at 08:01:43 as prices bounced, 0.70% below the $9,642.72 peak (07:59:25 MST); day +0.41% vs $9,536.00. All three trails active; no stop changes since 08:01 (P078 BTC 47,115.50, P079 SOL 57.92823, P080 HYPE 59.43026). 9:00 AM 4h close: all five coins DOWN, no regime change; all signals NONE (the 08:00 1h bar bounced and closed back above prior-24h lows). No 4h EMA50 regime exit: BTC, SOL and HYPE 4h closes all still below EMA50. 3/3 positions, open risk $3.74 (0.04%). Watcher pid 131806 healthy; 3,085s box-pause gap backfilled with 1m candles at 09:04:28 MST, no restart."
+ ],
+ "armed_orders": [],
+ "strategy": "trend-v1: 4h EMA20/EMA50 regime; 1h closed 24-bar Donchian break in regime direction; 2xATR14(1h) stop; no target; 3xATR chandelier after +1R; exit on 4h close through EMA50; max 3 positions, 1/coin; total risk <= 2.25%; BTC/ETH/SOL 0.5%, HYPE/ZEC 0.25%; -3% daily halt; -8% peak brake. No fades, no limit orders.",
+ "regime": [
+  "BTC DOWN (4h close 46,684 < EMA50 49,220.2; EMA20 47,583 < EMA50); ATR14(1h) 576.262; prior-24h high 47,731 / low 45,652; last 1h close 46,724 range 522 (0.90xATR) (live 46,951.5) -> signal NONE; already short as P078; trail ACTIVE, stop 47,115.50",
+  "ETH DOWN (4h close 1,439.3 < EMA50 1,485.45; EMA20 1,457.34 < EMA50); ATR 17.9743; prior-24h high 1,478.8 / low 1,411; last 1h close 1,441.3 range 16.7 (0.92xATR) (live 1,444.15) -> signal NONE; book 3/3",
+  "SOL DOWN (4h close 56.874 < EMA50 61.4664; EMA20 59.2264 < EMA50); ATR 0.73257; prior-24h high 59.622 / low 55.949; last 1h close 56.834 range 1.045 (1.47xATR) (live 56.9115) -> signal NONE; already short as P079; trail ACTIVE, stop 57.92823",
+  "HYPE DOWN (4h close 58.276 < EMA50 61.2961; EMA20 60.535 < EMA50); ATR 0.732939; prior-24h high 63.427 / low 57.455; last 1h close 58.436 range 0.907 (1.26xATR) (live 58.9895) -> signal NONE; already short as P080; trail ACTIVE, stop 59.43026",
+  "ZEC DOWN (4h close 705.17 < EMA50 779.806; EMA20 757.894 < EMA50); ATR 16.042; prior-24h high 777.52 / low 689; last 1h close 703.51 range 19.26 (1.22xATR) (live 705.675) -> signal NONE; book 3/3"
+ ],
+ "open_positions": [
+  {
+   "id": "P078",
+   "venue": "Hyperliquid perp",
+   "instrument": "BTC-PERP",
+   "coin": "BTC",
+   "side": "short",
+   "size": 0.035455,
+   "entry": 47595.0,
+   "notional_usd": 1687.47,
+   "leverage": 5,
+   "margin_usd": 337.49,
+   "est_liq_px": 56519.0625,
+   "stop": 47115.4985149,
+   "target": null,
+   "fees_paid": 0.7594,
+   "funding_accrued": 0.3084,
+   "opened_at": "2026-12-10 02:06:08 MST",
+   "opened_ms": 1796893568678,
+   "last_check_ms": 1797011973995,
+   "mid_at_entry": 47595.0,
+   "funding_hourly_at_entry": -1.66325e-05,
+   "risk_usd_at_stop": 47.16,
+   "risk_pct_equity": 0.5,
+   "thesis": "trend-v1: 4h DOWN (48,458 < EMA50 50,057.4, EMA20 48,365.2); 2:00 AM 1h close 47,596 below prior-24h low 47,963, range 1.60xATR (cascade ok).",
+   "trail": {
+    "on": true,
+    "mult": 3.0,
+    "after_r": 1.0,
+    "dist0": 1287.32315708,
+    "ext": 45652.0,
+    "atr": 523.3923974704066,
+    "active": true,
+    "activated_at": "2026-12-11 00:48:00 MST"
+   },
+   "mark": 46951.5,
+   "unrealized_pnl_usd": 23.12,
+   "adjustments": [
     {
-      "token": "BTC",
-      "sentiment": "bearish, with accumulation under the surface (BTC ~$46.7-46.8K after the 15:54 UTC +2.5% bounce; 'plunges to 3-year low' weekly recap; Sunday close below $46,492 would be 10 straight red weeks; Ledger Taproot-app flaw still circulating)",
-      "read": "@StelliumTape (09:27): weekly recap 'Bitcoin Plunges to 3-Year Low, Fed Spoils Recovery'. @sohaibsirv (10:00): BTC near $46.8K after a 46% nine-week slide; a Sunday close below $46,492 = 10 straight red weeks, breaking the 2022 record. @TWO6ALPHA (08:56): BTC +2.5% over the hour at 15:54 UTC. @ZohaibIshfaq91 (09:51): Glassnode: exchanges sent out ~28K BTC net since the Dec 5 low; wallets under 1 BTC added 17K BTC in 2 weeks; ETFs fit; yet BTC -8.1% on 7d, 'accumulation isn't a bottom call'. @NBTC_finance (10:03): small holders added 17,000 BTC in two weeks, quickest pace since post-FTX. @Bitcoin_Bratan (09:29): CryptoQuant 30d: whales (1K-10K BTC) +148,465 BTC, dolphins -198,972 BTC, US spot ETFs -85,916 BTC. @Solana_Emperor (09:13): Ledger Bitcoin app reportedly actively exploited, 8+ BTC stolen. @CryptoEconomyEN (08:58): Ledger urges affected Taproot users to move BTC today.",
-      "as_of": "2026-12-11 10:08 MST"
+     "ts": "2026-12-11 00:48:00 MST",
+     "hr": "2026-12-11 00",
+     "field": "stop",
+     "from": 48882.32315708,
+     "to": 47683.46855262,
+     "reason": "chandelier trail: extreme 46238 -/+ 3.0xATR14(1h) 510.823"
     },
     {
-      "token": "SOL",
-      "sentiment": "bearish on price (SOL ~$56.3-57.1, daily structure below all major EMAs, RSI ~30; SOL/BTC -4.1% 7d), with on-chain/ETF adoption counterpoints",
-      "read": "@Asiftahsin10 (09:39): SOL ~$56.33-56.50 after breakdown below $67.84; daily structure strongly bearish below all four major EMAs; RSI 30.19; support $55-56 then $51.01. @radar_sol_byxc (09:00): 4.4K SOL sold at $57.10 ($249K). @ZohaibIshfaq91 (09:49): SOL/BTC -4.1% over 7 days; SOL/ETH -4.8%. @SmithpabloFX (09:00): SOL facing another difficult session, price still under pressure. @my_mad89 (09:42): SOL under $60 after the Fed hike; Ninety One launches a USDC tokenized bond fund on Solana; US spot SOL ETFs $6.8M net inflows. @silentphnix (09:41): Dec 10 US spot ETFs: BTC -$41.05M, ETH +$19.04M, SOL +$6.80M. @solggl (09:23): SOL down 30% in a month; spot SOL ETFs ~$135M net outflows since Oct 26, but stablecoin supply on Solana +$1.25B in a week. @solananew (09:19): Solana onchain trading beats Binance and Coinbase in daily SOL spot volume with $257.7M traded. @TateOnChain (09:36): token account rent step three live, ~half the SOL.",
-      "as_of": "2026-12-11 10:08 MST"
+     "ts": "2026-12-11 06:00:00 MST",
+     "hr": "2026-12-11 06",
+     "field": "stop",
+     "from": 47683.46855262,
+     "to": 47607.4985149,
+     "reason": "chandelier trail: extreme 46151 -/+ 3.0xATR14(1h) 497.076"
     },
     {
-      "token": "ETH",
-      "sentiment": "bearish",
-      "read": "@CT_MarketPulse (12:33): ETH positioning on Hyperliquid, 91% of tracked top-PnL wallets short (53 wallets, $208.21M gross), 'one-sided books like this are fragile'. @WallStreet2Web3 (08:27): ETH 'the weakest link', hovering ~$1,460; line to hold $1,426, then $1,400.",
-      "as_of": "2026-12-10 13:04 MST"
-    },
-    {
-      "token": "HYPE",
-      "sentiment": "mixed to bearish on positioning (HYPE $58.43, -6.3% day; 29 of 39 tracked copyable traders short; ~95% of 7d HYPE liquidations were longs; whale HYPE short), against record fees and volume",
-      "read": "@hullsimon (09:55): HYPE $58.43, day -6.3%, month -20.2%. @hypercopybot (09:20): of 146 copyable Hyperliquid traders, HYPE 10 long / 29 short, the clearest lean. @Dmyonhl (09:56): $35.7M HYPE positions liquidated in 7 days, $34.1M from longs (~95%). @shovelresearch (10:01): whale 0x0b8a...d4f8 up $22.56M in 30 days; biggest open position a HYPE short. @BlockScholes (10:04): $39M in weekly fees at Hyperliquid, a record, as HYPE fell. @AltcoinSherpa (09:23): expecting more chop but thinks the $50s are a decent place to buy HYPE. @outerninth (08:51): weekly bearish divergence; price down ~40% since. @OnchainLens (09:23): three Hyperliquid ETFs hold $270.12M. @BSCNWire (08:52) / @MrBrondorDeFi (09:00): perp DEX busiest week since February, Hyperliquid ~half of volume; 400K active perp traders.",
-      "as_of": "2026-12-11 10:08 MST"
-    },
-    {
-      "token": "ZEC",
-      "sentiment": "mixed",
-      "read": "@RogueInfra (12:43): ZEC ~$769, firmed from the afternoon low, +4.0% 24h, range $735-813. @Onerisk1_mis (08:34): ZEC ~$760, -2.3% 24h but falling less than BTC; support $730, resistance $780. @nearstatsorg (08:04): whale swapped $596.9K USDT into shielded ZEC. @shakawat002 (08:27): Bonsai post-quantum signatures live on testnet.",
-      "as_of": "2026-12-10 13:04 MST"
+     "ts": "2026-12-11 07:36:00 MST",
+     "hr": "2026-12-11 07",
+     "field": "stop",
+     "from": 47607.4985149,
+     "to": 47115.4985149,
+     "reason": "chandelier trail: extreme 46126 -/+ 3.0xATR14(1h) 485.5"
     }
-  ],
-  "market_read": [
-    "2026-12-11 10:07 MST hourly check: no material change. No trades opened or closed since the 09:06 check. Equity $9,562.38 at the 10:07:47 MST mark, down $12.69 from $9,575.07 at 09:06:18, 0.83% below the $9,642.72 peak (07:59:25 MST); day +0.28% vs $9,536.00. All three trails active; no stop changes (P078 BTC 47,115.50, P079 SOL 57.92823, P080 HYPE 59.43026). All five coins DOWN; all signals NONE (the 09:00 1h bar closed inside prior-24h ranges). No 4h EMA50 regime exit. 3/3 positions, open risk $3.74 (0.04%), no armed orders. Watcher pid 131806 healthy; 3,247s box-pause gap backfilled with 1m candles at 10:07:10 MST, no restart.",
-    "2026-12-11 09:06 MST hourly check: no material change. No trades opened or closed since the 07:59 check. Equity $9,575.07 at the 09:06:18 MST mark, down $64.19 from $9,639.26 at 08:01:43 as prices bounced, 0.70% below the $9,642.72 peak (07:59:25 MST); day +0.41% vs $9,536.00. All three trails active; no stop changes since 08:01 (P078 BTC 47,115.50, P079 SOL 57.92823, P080 HYPE 59.43026). 9:00 AM 4h close: all five coins DOWN, no regime change; all signals NONE (the 08:00 1h bar bounced and closed back above prior-24h lows). No 4h EMA50 regime exit: BTC, SOL and HYPE 4h closes all still below EMA50. 3/3 positions, open risk $3.74 (0.04%). Watcher pid 131806 healthy; 3,085s box-pause gap backfilled with 1m candles at 09:04:28 MST, no restart.",
-    "2026-12-11 07:59 MST hourly check: no material change. No trades opened or closed since the 07:07 check. Equity $9,639.26 at the 08:01:43 MST mark, up $58.13 from $9,581.13 at 07:11:09, 0.04% below the new $9,642.72 peak (07:59:25 MST); day +1.08% vs $9,536.00. All three trails active; ratchets only: P078 BTC trailing stop 47,607.50 -> 47,115.50 at 07:36 MST, P079 SOL 58.47823 -> 57.95523 at 07:35 and -> 57.92823 at 08:01, P080 HYPE 60.09226 -> 59.43026 (ledger stamps this 07:03:00 MST). 5:00 AM 4h close: all five coins DOWN, no regime change; all five short signals fire on the 07:00 1h closes below prior-24h lows, but BTC/SOL/HYPE are already short and the book is 3/3, so no new entry. No 4h EMA50 regime exit. 3/3 positions, open risk $3.74 (0.04%). Watcher pid 131806 healthy; 2,297s box-pause gap backfilled with 1m candles at 07:59:21 MST, no restart."
-  ],
-  "armed_orders": [],
-  "strategy": "trend-v1: 4h EMA20/EMA50 regime; 1h closed 24-bar Donchian break in regime direction; 2xATR14(1h) stop; no target; 3xATR chandelier after +1R; exit on 4h close through EMA50; max 3 positions, 1/coin; total risk <= 2.25%; BTC/ETH/SOL 0.5%, HYPE/ZEC 0.25%; -3% daily halt; -8% peak brake. No fades, no limit orders.",
-  "regime": [
-    "BTC DOWN (4h close 46,684 < EMA50 49,220.2; EMA20 47,583 < EMA50); ATR14(1h) 576.262; prior-24h high 47,731 / low 45,652; last 1h close 46,724 range 522 (0.90xATR) (live 46,867.5) -> signal NONE; already short as P078; trail ACTIVE, stop 47,115.50",
-    "ETH DOWN (4h close 1,439.3 < EMA50 1,485.45; EMA20 1,457.34 < EMA50); ATR 17.9743; prior-24h high 1,478.8 / low 1,411; last 1h close 1,441.3 range 16.7 (0.92xATR) (live 1,444.05) -> signal NONE; book 3/3",
-    "SOL DOWN (4h close 56.874 < EMA50 61.4664; EMA20 59.2264 < EMA50); ATR 0.73257; prior-24h high 59.622 / low 55.949; last 1h close 56.834 range 1.045 (1.47xATR) (live 56.8985) -> signal NONE; already short as P079; trail ACTIVE, stop 57.92823",
-    "HYPE DOWN (4h close 58.276 < EMA50 61.2961; EMA20 60.535 < EMA50); ATR 0.732939; prior-24h high 63.427 / low 57.455; last 1h close 58.436 range 0.907 (1.26xATR) (live 58.5655) -> signal NONE; already short as P080; trail ACTIVE, stop 59.43026",
-    "ZEC DOWN (4h close 705.17 < EMA50 779.806; EMA20 757.894 < EMA50); ATR 16.042; prior-24h high 777.52 / low 689; last 1h close 703.51 range 19.26 (1.22xATR) (live 703.23) -> signal NONE; book 3/3"
-  ],
-  "open_positions": [
+   ]
+  },
+  {
+   "id": "P079",
+   "venue": "Hyperliquid perp",
+   "instrument": "SOL-PERP",
+   "coin": "SOL",
+   "side": "short",
+   "size": 29.247254,
+   "entry": 59.64,
+   "notional_usd": 1744.31,
+   "leverage": 5,
+   "margin_usd": 348.86,
+   "est_liq_px": 70.077,
+   "stop": 57.92822852,
+   "target": null,
+   "fees_paid": 0.7849,
+   "funding_accrued": -0.0608,
+   "opened_at": "2026-12-10 02:06:12 MST",
+   "opened_ms": 1796893572054,
+   "last_check_ms": 1797011973995,
+   "mid_at_entry": 59.64,
+   "funding_hourly_at_entry": 1.23335e-05,
+   "risk_usd_at_stop": 47.16,
+   "risk_pct_equity": 0.5,
+   "thesis": "trend-v1: 4h DOWN (60.634 < EMA50 62.7574, EMA20 60.843); 2:00 AM 1h close 59.619 below prior-24h low 59.906, range 1.48xATR (cascade ok).",
+   "trail": {
+    "on": true,
+    "mult": 3.0,
+    "after_r": 1.0,
+    "dist0": 1.55872174,
+    "ext": 55.963,
+    "atr": 0.683808826399921,
+    "active": true,
+    "activated_at": "2026-12-10 15:44:00 MST"
+   },
+   "mark": 56.9115,
+   "unrealized_pnl_usd": 79.74,
+   "adjustments": [
     {
-      "id": "P078",
-      "venue": "Hyperliquid perp",
-      "instrument": "BTC-PERP",
-      "coin": "BTC",
-      "side": "short",
-      "size": 0.035455,
-      "entry": 47595.0,
-      "notional_usd": 1687.47,
-      "leverage": 5,
-      "margin_usd": 337.49,
-      "est_liq_px": 56519.0625,
-      "stop": 47115.4985149,
-      "target": null,
-      "fees_paid": 0.7594,
-      "funding_accrued": 0.2907,
-      "opened_at": "2026-12-10 02:06:08 MST",
-      "opened_ms": 1796893568678,
-      "last_check_ms": 1797008897461,
-      "mid_at_entry": 47595.0,
-      "funding_hourly_at_entry": -1.66325e-05,
-      "risk_usd_at_stop": 47.16,
-      "risk_pct_equity": 0.5,
-      "thesis": "trend-v1: 4h DOWN (48,458 < EMA50 50,057.4, EMA20 48,365.2); 2:00 AM 1h close 47,596 below prior-24h low 47,963, range 1.60xATR (cascade ok).",
-      "trail": {
-        "on": true,
-        "mult": 3.0,
-        "after_r": 1.0,
-        "dist0": 1287.32315708,
-        "ext": 45652.0,
-        "atr": 523.3923974704066,
-        "active": true,
-        "activated_at": "2026-12-11 00:48:00 MST"
-      },
-      "mark": 47033.5,
-      "unrealized_pnl_usd": 20.2,
-      "adjustments": [
-        {
-          "ts": "2026-12-11 00:48:00 MST",
-          "hr": "2026-12-11 00",
-          "field": "stop",
-          "from": 48882.32315708,
-          "to": 47683.46855262,
-          "reason": "chandelier trail: extreme 46238 -/+ 3.0xATR14(1h) 510.823"
-        },
-        {
-          "ts": "2026-12-11 06:00:00 MST",
-          "hr": "2026-12-11 06",
-          "field": "stop",
-          "from": 47683.46855262,
-          "to": 47607.4985149,
-          "reason": "chandelier trail: extreme 46151 -/+ 3.0xATR14(1h) 497.076"
-        },
-        {
-          "ts": "2026-12-11 07:36:00 MST",
-          "hr": "2026-12-11 07",
-          "field": "stop",
-          "from": 47607.4985149,
-          "to": 47115.4985149,
-          "reason": "chandelier trail: extreme 46126 -/+ 3.0xATR14(1h) 485.5"
-        }
-      ]
+     "ts": "2026-12-10 15:44:00 MST",
+     "hr": "2026-12-10 15",
+     "field": "stop",
+     "from": 61.19872174,
+     "to": 60.1427202,
+     "reason": "chandelier trail: extreme 58.063 -/+ 3.0xATR14(1h) 0.69324"
     },
     {
-      "id": "P079",
-      "venue": "Hyperliquid perp",
-      "instrument": "SOL-PERP",
-      "coin": "SOL",
-      "side": "short",
-      "size": 29.247254,
-      "entry": 59.64,
-      "notional_usd": 1744.31,
-      "leverage": 5,
-      "margin_usd": 348.86,
-      "est_liq_px": 70.077,
-      "stop": 57.92822852,
-      "target": null,
-      "fees_paid": 0.7849,
-      "funding_accrued": -0.0785,
-      "opened_at": "2026-12-10 02:06:12 MST",
-      "opened_ms": 1796893572054,
-      "last_check_ms": 1797008897461,
-      "mid_at_entry": 59.64,
-      "funding_hourly_at_entry": 1.23335e-05,
-      "risk_usd_at_stop": 47.16,
-      "risk_pct_equity": 0.5,
-      "thesis": "trend-v1: 4h DOWN (60.634 < EMA50 62.7574, EMA20 60.843); 2:00 AM 1h close 59.619 below prior-24h low 59.906, range 1.48xATR (cascade ok).",
-      "trail": {
-        "on": true,
-        "mult": 3.0,
-        "after_r": 1.0,
-        "dist0": 1.55872174,
-        "ext": 55.963,
-        "atr": 0.683808826399921,
-        "active": true,
-        "activated_at": "2026-12-10 15:44:00 MST"
-      },
-      "mark": 57.113,
-      "unrealized_pnl_usd": 73.83,
-      "adjustments": [
-        {
-          "ts": "2026-12-10 15:44:00 MST",
-          "hr": "2026-12-10 15",
-          "field": "stop",
-          "from": 61.19872174,
-          "to": 60.1427202,
-          "reason": "chandelier trail: extreme 58.063 -/+ 3.0xATR14(1h) 0.69324"
-        },
-        {
-          "ts": "2026-12-10 16:00:00 MST",
-          "hr": "2026-12-10 16",
-          "field": "stop",
-          "from": 60.1427202,
-          "to": 59.6850259,
-          "reason": "chandelier trail: extreme 57.63 -/+ 3.0xATR14(1h) 0.69324"
-        },
-        {
-          "ts": "2026-12-10 20:02:00 MST",
-          "hr": "2026-12-10 20",
-          "field": "stop",
-          "from": 59.6850259,
-          "to": 59.53106119,
-          "reason": "chandelier trail: extreme 57.464 -/+ 3.0xATR14(1h) 0.68902"
-        },
-        {
-          "ts": "2026-12-10 21:05:00 MST",
-          "hr": "2026-12-10 21",
-          "field": "stop",
-          "from": 59.53106119,
-          "to": 59.50051705,
-          "reason": "chandelier trail: extreme 57.464 -/+ 3.0xATR14(1h) 0.678839"
-        },
-        {
-          "ts": "2026-12-10 22:11:00 MST",
-          "hr": "2026-12-10 22",
-          "field": "stop",
-          "from": 59.50051705,
-          "to": 59.47483726,
-          "reason": "chandelier trail: extreme 57.464 -/+ 3.0xATR14(1h) 0.670279"
-        },
-        {
-          "ts": "2026-12-10 23:00:00 MST",
-          "hr": "2026-12-10 23",
-          "field": "stop",
-          "from": 59.47483726,
-          "to": 59.33183726,
-          "reason": "chandelier trail: extreme 57.425 -/+ 3.0xATR14(1h) 0.670279"
-        },
-        {
-          "ts": "2026-12-11 00:02:00 MST",
-          "hr": "2026-12-11 00",
-          "field": "stop",
-          "from": 59.33183726,
-          "to": 58.58649174,
-          "reason": "chandelier trail: extreme 57.321 -/+ 3.0xATR14(1h) 0.660831"
-        },
-        {
-          "ts": "2026-12-11 04:10:00 MST",
-          "hr": "2026-12-11 04",
-          "field": "stop",
-          "from": 58.58649174,
-          "to": 58.546981,
-          "reason": "chandelier trail: extreme 56.56 -/+ 3.0xATR14(1h) 0.662327"
-        },
-        {
-          "ts": "2026-12-11 06:03:00 MST",
-          "hr": "2026-12-11 06",
-          "field": "stop",
-          "from": 58.546981,
-          "to": 58.47822852,
-          "reason": "chandelier trail: extreme 56.56 -/+ 3.0xATR14(1h) 0.650518"
-        },
-        {
-          "ts": "2026-12-11 07:35:00 MST",
-          "hr": "2026-12-11 07",
-          "field": "stop",
-          "from": 58.47822852,
-          "to": 57.95522852,
-          "reason": "chandelier trail: extreme 56.426 -/+ 3.0xATR14(1h) 0.63941"
-        },
-        {
-          "ts": "2026-12-11 08:01:00 MST",
-          "hr": "2026-12-11 08",
-          "field": "stop",
-          "from": 57.95522852,
-          "to": 57.92822852,
-          "reason": "chandelier trail: extreme 56.01 -/+ 3.0xATR14(1h) 0.63941"
-        }
-      ]
+     "ts": "2026-12-10 16:00:00 MST",
+     "hr": "2026-12-10 16",
+     "field": "stop",
+     "from": 60.1427202,
+     "to": 59.6850259,
+     "reason": "chandelier trail: extreme 57.63 -/+ 3.0xATR14(1h) 0.69324"
     },
     {
-      "id": "P080",
-      "venue": "Hyperliquid perp",
-      "instrument": "HYPE-PERP",
-      "coin": "HYPE",
-      "side": "short",
-      "size": 11.885559,
-      "entry": 60.84165887599351,
-      "notional_usd": 723.14,
-      "leverage": 3,
-      "margin_usd": 241.05,
-      "est_liq_px": 78.080129,
-      "stop": 59.43025617,
-      "target": null,
-      "fees_paid": 0.3254,
-      "funding_accrued": 0.1097,
-      "opened_at": "2026-12-10 13:02:31 MST",
-      "opened_ms": 1796932951241,
-      "last_check_ms": 1797008897461,
-      "mid_at_entry": 60.84165887599351,
-      "funding_hourly_at_entry": 1.11288e-05,
-      "risk_usd_at_stop": 23.6,
-      "risk_pct_equity": 0.25,
-      "thesis": "trend-v1: 1:00 PM 4h close 60.703 < EMA50 61.8052, EMA20 61.5641 < EMA50 (flipped to DOWN); 1:00 PM 1h close 60.703 below prior-24h low 61.161, range 0.93xATR (cascade ok).",
-      "trail": {
-        "on": true,
-        "mult": 3.0,
-        "after_r": 1.0,
-        "dist0": 1.93114254,
-        "ext": 57.455,
-        "atr": 0.658418722696273,
-        "active": true,
-        "activated_at": "2026-12-10 23:17:00 MST"
-      },
-      "mark": 58.7855,
-      "unrealized_pnl_usd": 24.55,
-      "adjustments": [
-        {
-          "ts": "2026-12-10 23:17:00 MST",
-          "hr": "2026-12-10 23",
-          "field": "stop",
-          "from": 62.77280142,
-          "to": 61.12258298,
-          "reason": "chandelier trail: extreme 58.906 -/+ 3.0xATR14(1h) 0.753528"
-        },
-        {
-          "ts": "2026-12-11 00:02:00 MST",
-          "hr": "2026-12-11 00",
-          "field": "stop",
-          "from": 61.12258298,
-          "to": 60.60824246,
-          "reason": "chandelier trail: extreme 58.862 -/+ 3.0xATR14(1h) 0.725061"
-        },
-        {
-          "ts": "2026-12-11 01:04:00 MST",
-          "hr": "2026-12-11 01",
-          "field": "stop",
-          "from": 60.60824246,
-          "to": 60.56251086,
-          "reason": "chandelier trail: extreme 58.435 -/+ 3.0xATR14(1h) 0.717414"
-        },
-        {
-          "ts": "2026-12-11 03:05:00 MST",
-          "hr": "2026-12-11 03",
-          "field": "stop",
-          "from": 60.56251086,
-          "to": 60.54476191,
-          "reason": "chandelier trail: extreme 58.435 -/+ 3.0xATR14(1h) 0.703254"
-        },
-        {
-          "ts": "2026-12-11 04:10:00 MST",
-          "hr": "2026-12-11 04",
-          "field": "stop",
-          "from": 60.54476191,
-          "to": 60.50335035,
-          "reason": "chandelier trail: extreme 58.435 -/+ 3.0xATR14(1h) 0.68945"
-        },
-        {
-          "ts": "2026-12-11 06:00:00 MST",
-          "hr": "2026-12-11 06",
-          "field": "stop",
-          "from": 60.50335035,
-          "to": 60.41025617,
-          "reason": "chandelier trail: extreme 58.435 -/+ 3.0xATR14(1h) 0.664989"
-        },
-        {
-          "ts": "2026-12-11 07:03:00 MST",
-          "hr": "2026-12-11 07",
-          "field": "stop",
-          "from": 60.41025617,
-          "to": 59.43025617,
-          "reason": "chandelier trail: extreme 58.364 -/+ 3.0xATR14(1h) 0.658419"
-        }
-      ]
+     "ts": "2026-12-10 20:02:00 MST",
+     "hr": "2026-12-10 20",
+     "field": "stop",
+     "from": 59.6850259,
+     "to": 59.53106119,
+     "reason": "chandelier trail: extreme 57.464 -/+ 3.0xATR14(1h) 0.68902"
+    },
+    {
+     "ts": "2026-12-10 21:05:00 MST",
+     "hr": "2026-12-10 21",
+     "field": "stop",
+     "from": 59.53106119,
+     "to": 59.50051705,
+     "reason": "chandelier trail: extreme 57.464 -/+ 3.0xATR14(1h) 0.678839"
+    },
+    {
+     "ts": "2026-12-10 22:11:00 MST",
+     "hr": "2026-12-10 22",
+     "field": "stop",
+     "from": 59.50051705,
+     "to": 59.47483726,
+     "reason": "chandelier trail: extreme 57.464 -/+ 3.0xATR14(1h) 0.670279"
+    },
+    {
+     "ts": "2026-12-10 23:00:00 MST",
+     "hr": "2026-12-10 23",
+     "field": "stop",
+     "from": 59.47483726,
+     "to": 59.33183726,
+     "reason": "chandelier trail: extreme 57.425 -/+ 3.0xATR14(1h) 0.670279"
+    },
+    {
+     "ts": "2026-12-11 00:02:00 MST",
+     "hr": "2026-12-11 00",
+     "field": "stop",
+     "from": 59.33183726,
+     "to": 58.58649174,
+     "reason": "chandelier trail: extreme 57.321 -/+ 3.0xATR14(1h) 0.660831"
+    },
+    {
+     "ts": "2026-12-11 04:10:00 MST",
+     "hr": "2026-12-11 04",
+     "field": "stop",
+     "from": 58.58649174,
+     "to": 58.546981,
+     "reason": "chandelier trail: extreme 56.56 -/+ 3.0xATR14(1h) 0.662327"
+    },
+    {
+     "ts": "2026-12-11 06:03:00 MST",
+     "hr": "2026-12-11 06",
+     "field": "stop",
+     "from": 58.546981,
+     "to": 58.47822852,
+     "reason": "chandelier trail: extreme 56.56 -/+ 3.0xATR14(1h) 0.650518"
+    },
+    {
+     "ts": "2026-12-11 07:35:00 MST",
+     "hr": "2026-12-11 07",
+     "field": "stop",
+     "from": 58.47822852,
+     "to": 57.95522852,
+     "reason": "chandelier trail: extreme 56.426 -/+ 3.0xATR14(1h) 0.63941"
+    },
+    {
+     "ts": "2026-12-11 08:01:00 MST",
+     "hr": "2026-12-11 08",
+     "field": "stop",
+     "from": 57.95522852,
+     "to": 57.92822852,
+     "reason": "chandelier trail: extreme 56.01 -/+ 3.0xATR14(1h) 0.63941"
     }
-  ]
+   ]
+  },
+  {
+   "id": "P080",
+   "venue": "Hyperliquid perp",
+   "instrument": "HYPE-PERP",
+   "coin": "HYPE",
+   "side": "short",
+   "size": 11.885559,
+   "entry": 60.84165887599351,
+   "notional_usd": 723.14,
+   "leverage": 3,
+   "margin_usd": 241.05,
+   "est_liq_px": 78.080129,
+   "stop": 59.43025617,
+   "target": null,
+   "fees_paid": 0.3254,
+   "funding_accrued": 0.1172,
+   "opened_at": "2026-12-10 13:02:31 MST",
+   "opened_ms": 1796932951241,
+   "last_check_ms": 1797011973995,
+   "mid_at_entry": 60.84165887599351,
+   "funding_hourly_at_entry": 1.11288e-05,
+   "risk_usd_at_stop": 23.6,
+   "risk_pct_equity": 0.25,
+   "thesis": "trend-v1: 1:00 PM 4h close 60.703 < EMA50 61.8052, EMA20 61.5641 < EMA50 (flipped to DOWN); 1:00 PM 1h close 60.703 below prior-24h low 61.161, range 0.93xATR (cascade ok).",
+   "trail": {
+    "on": true,
+    "mult": 3.0,
+    "after_r": 1.0,
+    "dist0": 1.93114254,
+    "ext": 57.455,
+    "atr": 0.658418722696273,
+    "active": true,
+    "activated_at": "2026-12-10 23:17:00 MST"
+   },
+   "mark": 58.9895,
+   "unrealized_pnl_usd": 22.13,
+   "adjustments": [
+    {
+     "ts": "2026-12-10 23:17:00 MST",
+     "hr": "2026-12-10 23",
+     "field": "stop",
+     "from": 62.77280142,
+     "to": 61.12258298,
+     "reason": "chandelier trail: extreme 58.906 -/+ 3.0xATR14(1h) 0.753528"
+    },
+    {
+     "ts": "2026-12-11 00:02:00 MST",
+     "hr": "2026-12-11 00",
+     "field": "stop",
+     "from": 61.12258298,
+     "to": 60.60824246,
+     "reason": "chandelier trail: extreme 58.862 -/+ 3.0xATR14(1h) 0.725061"
+    },
+    {
+     "ts": "2026-12-11 01:04:00 MST",
+     "hr": "2026-12-11 01",
+     "field": "stop",
+     "from": 60.60824246,
+     "to": 60.56251086,
+     "reason": "chandelier trail: extreme 58.435 -/+ 3.0xATR14(1h) 0.717414"
+    },
+    {
+     "ts": "2026-12-11 03:05:00 MST",
+     "hr": "2026-12-11 03",
+     "field": "stop",
+     "from": 60.56251086,
+     "to": 60.54476191,
+     "reason": "chandelier trail: extreme 58.435 -/+ 3.0xATR14(1h) 0.703254"
+    },
+    {
+     "ts": "2026-12-11 04:10:00 MST",
+     "hr": "2026-12-11 04",
+     "field": "stop",
+     "from": 60.54476191,
+     "to": 60.50335035,
+     "reason": "chandelier trail: extreme 58.435 -/+ 3.0xATR14(1h) 0.68945"
+    },
+    {
+     "ts": "2026-12-11 06:00:00 MST",
+     "hr": "2026-12-11 06",
+     "field": "stop",
+     "from": 60.50335035,
+     "to": 60.41025617,
+     "reason": "chandelier trail: extreme 58.435 -/+ 3.0xATR14(1h) 0.664989"
+    },
+    {
+     "ts": "2026-12-11 07:03:00 MST",
+     "hr": "2026-12-11 07",
+     "field": "stop",
+     "from": 60.41025617,
+     "to": 59.43025617,
+     "reason": "chandelier trail: extreme 58.364 -/+ 3.0xATR14(1h) 0.658419"
+    }
+   ]
+  }
+ ]
 }
