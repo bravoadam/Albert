@@ -1,18 +1,18 @@
 {
   "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
-  "updated": "2026-12-11 02:04 MST",
+  "updated": "2026-12-11 02:58 MST",
   "sentiment": [
     {
       "token": "BTC",
-      "sentiment": "bearish (~$46,400-46,800; near 10th straight red week; Fear & Greed 4)",
-      "read": "@Sarmad_Crypto (02:04): BTC on the verge of its 10th consecutive red week, weekly open $46,431; spot ETFs -$86.3M on Thursday ex-IBIT; longs $166M of $214M liquidations in 24h; Fear & Greed 4; Sunday close below $46.4K puts $43K back in focus. @AxiomLens (02:04): BTC 'back near $46K', watching whether support is holding or selling is absorbed. @Crypto_Ever (02:03): pressure from a hawkish Fed, high inflation, ETF outflows and low liquidity. @CryptoOnchain (02:02): BTC 'COLD', fear and deleveraging; MVRV 0.914. @Gust_ste (02:01): BTC $46,474, -2.36% 24h. @pete_rizzo_ (01:01): potential Ledger vulnerability for Taproot addresses; Galaxy found 22 addresses already drained. @misterrcrypto (02:02): BTC below realized price as around previous cycle bottoms, a patience/accumulation view.",
-      "as_of": "2026-12-11 02:06 MST"
+      "sentiment": "bearish (~$46,500-46,800, -2.3% 24h, ~9% in two days; Fear & Greed 5; ETF outflows Thursday)",
+      "read": "@Rina_BingX (02:46): BTC 46,563, -2.26% 24h, down ~21% over ~12 days on the 1h chart, all EMAs stacked bearish. @Maxellum (02:15): BTC handed back its $51,000 spike, ~$46,300, down roughly 9% in two days; worst Wall Street session since early November, hawkish Fed. @alliancetrd (02:37): BTC ~$46,560, 'slide day 2', Fed signals more hikes, Fear & Greed 5/100. @metalpaysme (02:25): US spot BTC ETFs -$40.8M on Thu Dec 10, ending a three-day inflow streak (IBIT +$40.8M, FBTC -$41.2M, GBTC -$31.3M). @Lemonfi56538965 (02:47): ETF flows Dec 7-9 +$214.0M/+$418.2M/+$177.1M, Dec 10 -$86.3M; 'ETF buying isn't guaranteeing a rally'. @cryptorover (02:49): Ledger officially confirmed the security issue for BTC sent from Taproot addresses with Ledger Bitcoin app < 2.6.0. @helvetictrader_ (02:23): BTC forming a bear flag that could send it toward $30K. @MubarakHan25483 (02:39): BTC holding above $46.5K after the dip, 'consolidation, not capitulation'. @BTC_NewsBot (02:17): BTC $46,535, -2.33% 24h, range $46,215-48,590, -8.96% 7d.",
+      "as_of": "2026-12-11 03:00 MST"
     },
     {
       "token": "SOL",
-      "sentiment": "bearish (~$56.7, -4.7% 24h; daily RSI ~30; $57 watched as support)",
-      "read": "@radar_sol_byxc (02:00): SOL $56.77, -4.7%, range $56.52-60.85, RSI 30.4, below EMA20 $65.59 / 50 $76.46 / 200 $89.57. @solana_m_signal (02:04): SOL $56.73, -4.8% 24h. @amtheson (02:02): SOL dipping back as the market takes a breather; watching whether $57 holds as support or it tests lower. @masonbtc_ (01:22): nearly $900M stablecoin growth on Solana over 7 days while sentiment stays bearish. @djsoldier88 (02:02): Kraken investigating delayed SOL deposits and withdrawals. @SolanaDailyN (01:50): SOL ETF products +$6.80M on Dec 8 while BTC funds saw outflows.",
-      "as_of": "2026-12-11 02:06 MST"
+      "sentiment": "bearish (~$56.7, -4.7% 24h; daily RSI 30.4; double top near $63)",
+      "read": "@radar_sol_byxc (02:00): SOL $56.77, -4.7%, range $56.52-60.85, RSI 30.4, below EMA20 $65.59 / 50 $76.46 / 200 $89.57. @solana_m_signal (02:04): SOL $56.73, -4.8% 24h; DEX volume $1.16B. @ApolloTradingHQ (02:17): SOL formed a double top around $63 after a failed rally, then lost mid-range support, confirming the bearish pattern. @Parsa85_ (02:22): SOL dipped to ~$52 this week and everyone panicked, while Solana cut rent, shipped Firedancer and started a post-quantum working group ('price is noise'). @CoinWorldCap (02:58): new Solana accounts need ~63% less SOL for storage since Dec 9. @djsoldier88 (02:02): Kraken investigating delayed SOL deposits and withdrawals. @vuntqn91 (02:11): many suffering heavy losses after buying SOL above $100.",
+      "as_of": "2026-12-11 03:00 MST"
     },
     {
       "token": "ETH",
@@ -22,9 +22,9 @@
     },
     {
       "token": "HYPE",
-      "sentiment": "mixed (record fees, buybacks, $32.3M Kraken withdrawal, Fidelity HYPE ETF filing bullish; price ~$58.6 down 6.6% 24h, whale unstaking flagged)",
-      "read": "@chainonsight (01:02): HYPE perp 58.63, -6.6% 24h; support 54.18 tested 5 times; daily close back above 63.35 invalidates the bearish read. @BimbaCrypto (01:02): ~$72M of whale HYPE unstaking due in the next 7 days; HYPE -3% overnight. @Thunder_Cryptox (01:45): Fidelity filed S-1s for spot ETFs tracking HYPE and NEAR, both with staking. @Markets_xyz (01:06): 541K HYPE ($32.3M) withdrawn from Kraken; HIP-3 deployers need to stake 500K HYPE, speculation about Payward. @HypedLaunches (01:20): biggest week of fees ($42.89M) while BTC had its worst weekly decline since June 2022. @findasorg (01:35): December team unlock far smaller than unlock calendars implied (60K HYPE unstaked vs 9.92M headline). @TolaTolK (01:45): HYPE on watchlist but only interested around $26-30.",
-      "as_of": "2026-12-11 02:06 MST"
+      "sentiment": "mixed (AF buybacks, Fidelity HYPE ETF filing, $32.3M Kraken withdrawal bullish; slide from $64.60 to $58.44, ~$8.7M queued TWAP sells, whale unstaking flagged)",
+      "read": "@nahnah64 (02:41): Hyperliquid Assistance Fund bought 27,000 HYPE ($1.7M) at ~$61.3 in the past 24h; AF holds 50.21M HYPE. @CWN_HQ (01:26): HYPE ran to $64.60 on Dec 10, then slid to $58.44 with the crypto/stock selloff; futures OI 42.5% below its October peak. @ElyssaJuuu (02:37): ~$8.7M of HYPE TWAP sells queued for the next 24h, ~$5.8M from one wallet closing a perp long, close to 3 days of AF buybacks. @MavenHL (01:55): opportunity to buy HYPE below $60 ahead of a possible Payward deployment needing 500K HYPE. @Markets_xyz (01:06): 541K HYPE ($32.3M) withdrawn from Kraken; speculation Payward is preparing regulated US markets. @Thunder_Cryptox (01:45): Fidelity filed S-1s for spot HYPE and NEAR ETFs with staking. @BimbaCrypto (01:02): ~$72M of whale HYPE unstaking due in the next 7 days. @eMRight2 (01:00): Hyperliquid stock-perp open interest (~$4B) now exceeds BTC+ETH combined (~$3.3B); HYPE leans on crypto fees. @HypedLaunches (02:22): HYPE 'more than just a token', long-term focus (quoted price $61.89 looks stale).",
+      "as_of": "2026-12-11 03:00 MST"
     },
     {
       "token": "ZEC",
@@ -34,16 +34,16 @@
     }
   ],
   "market_read": [
-    "2026-12-11 02:04 MST hourly check: no material change. No trades opened or closed. Equity $9,585.42 at the 02:05:02 MST mark, down $3.23 from $9,588.65 at 01:01:37, 0.08% below the $9,592.85 peak (01:00:01 MST); day +0.52% vs $9,536.00. All three trails active; only stop change is P080 HYPE ratcheting 60.60824 -> 60.56251 at 01:04 MST (minor). 1:00 AM 4h close: all five coins DOWN; all signals NONE this hour. No 4h EMA50 regime exit. 3/3 positions, open risk $6.88 (0.07%). Watcher pid 99312 healthy; box-pause gap of 3,488s backfilled with 1m candles at 02:04:11 MST, no restart."
+    "2026-12-11 02:58 MST hourly check: no material change. No trades opened or closed. Equity $9,545.63 at the 02:59:30 MST mark, down $39.79 from $9,585.42 at 02:05:02, 0.49% below the $9,592.85 peak (01:00:01 MST); day +0.10% vs $9,536.00. All three trails active; no stop changes since the 02:04 check. 1:00 AM 4h close: all five coins DOWN; all signals NONE this hour. No 4h EMA50 regime exit. 3/3 positions, open risk $6.88 (0.07%). Watcher restarted itself at 02:58:43 MST as pid 109465 after a box pause; 2,859s gap backfilled with 1m candles; healthy."
   ],
   "armed_orders": [],
   "strategy": "trend-v1: 4h EMA20/EMA50 regime; 1h closed 24-bar Donchian break in regime direction; 2xATR14(1h) stop; no target; 3xATR chandelier after +1R; exit on 4h close through EMA50; max 3 positions, 1/coin; total risk <= 2.25%; BTC/ETH/SOL 0.5%, HYPE/ZEC 0.25%; -3% daily halt; -8% peak brake. No fades, no limit orders.",
   "regime": [
-    "BTC DOWN (4h close 46,261 < EMA50 49,421.8; EMA20 47,757.3 < EMA50); ATR14(1h) 535.735; prior-24h high 48,777 / low 46,151; last 1h close 46,481 range 618 (1.17xATR) (live 46,415.5) -> NONE; already short as P078; trail ACTIVE, stop 47,683.47",
-    "ETH DOWN (4h close 1,432.7 < EMA50 1,488.5; EMA20 1,459.29 < EMA50); ATR 16.9118; prior-24h high 1,492.8 / low 1,428.3; last 1h close 1,438.1 range 22 (1.33xATR) (live 1,436.95) -> NONE",
-    "SOL DOWN (4h close 56.628 < EMA50 61.8257; EMA20 59.688 < EMA50); ATR 0.701981; prior-24h high 60.805 / low 56.604; last 1h close 56.783 range 0.805 (1.16xATR) (live 56.7225) -> NONE; already short as P079; trail ACTIVE, stop 58.58649",
-    "HYPE DOWN (4h close 58.505 < EMA50 61.5194; EMA20 60.9625 < EMA50); ATR 0.70917; prior-24h high 64.6 / low 58.456; last 1h close 58.528 range 0.602 (0.84xATR) (live 58.4875) -> NONE; already short as P080; trail ACTIVE, stop 60.56251",
-    "ZEC DOWN (4h close 710.24 < EMA50 785.449; EMA20 768.098 < EMA50); ATR 15.6459; prior-24h high 806.91 / low 706.41; last 1h close 715.46 range 15.93 (1.02xATR) (live 714.235) -> NONE"
+    "BTC DOWN (4h close 46,261 < EMA50 49,421.8; EMA20 47,757.3 < EMA50); ATR14(1h) 535.735; prior-24h high 48,777 / low 46,151; last 1h close 46,481 range 618 (1.17xATR) (live 46,831.5) -> NONE; already short as P078; trail ACTIVE, stop 47,683.47",
+    "ETH DOWN (4h close 1,432.7 < EMA50 1,488.5; EMA20 1,459.29 < EMA50); ATR 16.9118; prior-24h high 1,492.8 / low 1,428.3; last 1h close 1,438.1 range 22 (1.33xATR) (live 1,453.55) -> NONE",
+    "SOL DOWN (4h close 56.628 < EMA50 61.8257; EMA20 59.688 < EMA50); ATR 0.701981; prior-24h high 60.805 / low 56.604; last 1h close 56.783 range 0.805 (1.16xATR) (live 57.2865) -> NONE; already short as P079; trail ACTIVE, stop 58.58649",
+    "HYPE DOWN (4h close 58.505 < EMA50 61.5194; EMA20 60.9625 < EMA50); ATR 0.70917; prior-24h high 64.6 / low 58.456; last 1h close 58.528 range 0.602 (0.84xATR) (live 59.2055) -> NONE; already short as P080; trail ACTIVE, stop 60.56251",
+    "ZEC DOWN (4h close 710.24 < EMA50 785.449; EMA20 768.098 < EMA50); ATR 15.6459; prior-24h high 806.91 / low 706.41; last 1h close 715.46 range 15.93 (1.02xATR) (live 720.485) -> NONE"
   ],
   "open_positions": [
     {
@@ -61,10 +61,10 @@
       "stop": 47683.46855262,
       "target": null,
       "fees_paid": 0.7594,
-      "funding_accrued": 0.1858,
+      "funding_accrued": 0.1759,
       "opened_at": "2026-12-10 02:06:08 MST",
       "opened_ms": 1796893568678,
-      "last_check_ms": 1796979902823,
+      "last_check_ms": 1796983170831,
       "mid_at_entry": 47595.0,
       "funding_hourly_at_entry": -1.66325e-05,
       "risk_usd_at_stop": 47.16,
@@ -80,8 +80,8 @@
         "active": true,
         "activated_at": "2026-12-11 00:48:00 MST"
       },
-      "mark": 46415.5,
-      "unrealized_pnl_usd": 42.0,
+      "mark": 46831.5,
+      "unrealized_pnl_usd": 27.25,
       "adjustments": [
         {
           "ts": "2026-12-11 00:48:00 MST",
@@ -108,10 +108,10 @@
       "stop": 58.58649174,
       "target": null,
       "fees_paid": 0.7849,
-      "funding_accrued": -0.1817,
+      "funding_accrued": -0.1889,
       "opened_at": "2026-12-10 02:06:12 MST",
       "opened_ms": 1796893572054,
-      "last_check_ms": 1796979902823,
+      "last_check_ms": 1796983170831,
       "mid_at_entry": 59.64,
       "funding_hourly_at_entry": 1.23335e-05,
       "risk_usd_at_stop": 47.16,
@@ -127,8 +127,8 @@
         "active": true,
         "activated_at": "2026-12-10 15:44:00 MST"
       },
-      "mark": 56.7225,
-      "unrealized_pnl_usd": 85.15,
+      "mark": 57.2865,
+      "unrealized_pnl_usd": 68.64,
       "adjustments": [
         {
           "ts": "2026-12-10 15:44:00 MST",
@@ -203,10 +203,10 @@
       "stop": 60.56251086,
       "target": null,
       "fees_paid": 0.3254,
-      "funding_accrued": 0.0576,
+      "funding_accrued": 0.0656,
       "opened_at": "2026-12-10 13:02:31 MST",
       "opened_ms": 1796932951241,
-      "last_check_ms": 1796979902823,
+      "last_check_ms": 1796983170831,
       "mid_at_entry": 60.84165887599351,
       "funding_hourly_at_entry": 1.11288e-05,
       "risk_usd_at_stop": 23.6,
@@ -222,8 +222,8 @@
         "active": true,
         "activated_at": "2026-12-10 23:17:00 MST"
       },
-      "mark": 58.4875,
-      "unrealized_pnl_usd": 28.04,
+      "mark": 59.2055,
+      "unrealized_pnl_usd": 19.51,
       "adjustments": [
         {
           "ts": "2026-12-10 23:17:00 MST",
