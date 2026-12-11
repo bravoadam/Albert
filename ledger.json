@@ -20,10 +20,10 @@
       "stop": 47683.46855262,
       "target": null,
       "fees_paid": 0.7594,
-      "funding_accrued": 0.1759,
+      "funding_accrued": 0.1926,
       "opened_at": "2026-12-10 02:06:08 MST",
       "opened_ms": 1796893568678,
-      "last_check_ms": 1796983170831,
+      "last_check_ms": 1796987098844,
       "mid_at_entry": 47595.0,
       "funding_hourly_at_entry": -1.66325e-05,
       "risk_usd_at_stop": 47.16,
@@ -39,8 +39,8 @@
         "active": true,
         "activated_at": "2026-12-11 00:48:00 MST"
       },
-      "mark": 46831.5,
-      "unrealized_pnl_usd": 27.25,
+      "mark": 46797.5,
+      "unrealized_pnl_usd": 28.47,
       "adjustments": [
         {
           "ts": "2026-12-11 00:48:00 MST",
@@ -67,10 +67,10 @@
       "stop": 58.58649174,
       "target": null,
       "fees_paid": 0.7849,
-      "funding_accrued": -0.1889,
+      "funding_accrued": -0.1785,
       "opened_at": "2026-12-10 02:06:12 MST",
       "opened_ms": 1796893572054,
-      "last_check_ms": 1796983170831,
+      "last_check_ms": 1796987098844,
       "mid_at_entry": 59.64,
       "funding_hourly_at_entry": 1.23335e-05,
       "risk_usd_at_stop": 47.16,
@@ -86,8 +86,8 @@
         "active": true,
         "activated_at": "2026-12-10 15:44:00 MST"
       },
-      "mark": 57.2865,
-      "unrealized_pnl_usd": 68.64,
+      "mark": 57.2845,
+      "unrealized_pnl_usd": 68.71,
       "adjustments": [
         {
           "ts": "2026-12-10 15:44:00 MST",
@@ -159,13 +159,13 @@
       "leverage": 3,
       "margin_usd": 241.05,
       "est_liq_px": 78.080129,
-      "stop": 60.56251086,
+      "stop": 60.54476191,
       "target": null,
       "fees_paid": 0.3254,
-      "funding_accrued": 0.0656,
+      "funding_accrued": 0.0751,
       "opened_at": "2026-12-10 13:02:31 MST",
       "opened_ms": 1796932951241,
-      "last_check_ms": 1796983170831,
+      "last_check_ms": 1796987098844,
       "mid_at_entry": 60.84165887599351,
       "funding_hourly_at_entry": 1.11288e-05,
       "risk_usd_at_stop": 23.6,
@@ -177,12 +177,12 @@
         "after_r": 1.0,
         "dist0": 1.93114254,
         "ext": 58.435,
-        "atr": 0.7091702863113507,
+        "atr": 0.7032539713602978,
         "active": true,
         "activated_at": "2026-12-10 23:17:00 MST"
       },
-      "mark": 59.2055,
-      "unrealized_pnl_usd": 19.51,
+      "mark": 59.064,
+      "unrealized_pnl_usd": 21.2,
       "adjustments": [
         {
           "ts": "2026-12-10 23:17:00 MST",
@@ -207,6 +207,14 @@
           "from": 60.60824246,
           "to": 60.56251086,
           "reason": "chandelier trail: extreme 58.435 -/+ 3.0xATR14(1h) 0.717414"
+        },
+        {
+          "ts": "2026-12-11 03:05:00 MST",
+          "hr": "2026-12-11 03",
+          "field": "stop",
+          "from": 60.56251086,
+          "to": 60.54476191,
+          "reason": "chandelier trail: extreme 58.435 -/+ 3.0xATR14(1h) 0.703254"
         }
       ]
     }
@@ -6075,6 +6083,38 @@
       "open_positions": 3,
       "note": "mark",
       "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-11 04:03:08 MST",
+      "equity": 9549.12,
+      "cash": 9430.23,
+      "open_positions": 3,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-11 04:03:44 MST",
+      "equity": 9549.95,
+      "cash": 9430.23,
+      "open_positions": 3,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-11 04:03:57 MST",
+      "equity": 9549.93,
+      "cash": 9430.23,
+      "open_positions": 3,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-11 04:04:58 MST",
+      "equity": 9548.61,
+      "cash": 9430.23,
+      "open_positions": 3,
+      "note": "mark",
+      "price_source": "hyperliquid"
     }
   ],
   "risk_summary_at_open": {
@@ -9663,8 +9703,8 @@
       "status_note": "strategy switch Dec 5: range/fade orders cancelled (Adam approved 6:13 PM MST)"
     }
   ],
-  "last_checked_ms": 1796983200000,
-  "last_checked": "2026-12-11 03:00:00 MST",
+  "last_checked_ms": 1796987220000,
+  "last_checked": "2026-12-11 04:07:00 MST",
   "peak_equity": 9592.85,
   "switch_baseline": {
     "ts": "2026-12-05 18:19:25 MST",
