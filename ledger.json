@@ -2,153 +2,9 @@
   "book": "Adam mock crypto paper-trading book (PAPER ONLY)",
   "base_currency": "USDT",
   "starting_equity": 10000.0,
-  "cash": 9462.4319,
+  "cash": 9514.2894,
   "created_at": "2026-11-28 02:22:36 MST",
-  "open_positions": [
-    {
-      "id": "P079",
-      "venue": "Hyperliquid perp",
-      "instrument": "SOL-PERP",
-      "coin": "SOL",
-      "side": "short",
-      "size": 29.247254,
-      "entry": 59.64,
-      "notional_usd": 1744.31,
-      "leverage": 5,
-      "margin_usd": 348.86,
-      "est_liq_px": 70.077,
-      "stop": 57.86067776,
-      "target": null,
-      "fees_paid": 0.7849,
-      "funding_accrued": 0.1056,
-      "opened_at": "2026-12-10 02:06:12 MST",
-      "opened_ms": 1796893572054,
-      "last_check_ms": 1797040760974,
-      "mid_at_entry": 59.64,
-      "funding_hourly_at_entry": 1.23335e-05,
-      "risk_usd_at_stop": 47.16,
-      "risk_pct_equity": 0.5,
-      "thesis": "trend-v1: 4h DOWN (60.634 < EMA50 62.7574, EMA20 60.843); 2:00 AM 1h close 59.619 below prior-24h low 59.906, range 1.48xATR (cascade ok).",
-      "trail": {
-        "on": true,
-        "mult": 3.0,
-        "after_r": 1.0,
-        "dist0": 1.55872174,
-        "ext": 55.963,
-        "atr": 0.6325592548231841,
-        "active": true,
-        "activated_at": "2026-12-10 15:44:00 MST"
-      },
-      "mark": 57.5675,
-      "unrealized_pnl_usd": 60.72,
-      "adjustments": [
-        {
-          "ts": "2026-12-10 15:44:00 MST",
-          "hr": "2026-12-10 15",
-          "field": "stop",
-          "from": 61.19872174,
-          "to": 60.1427202,
-          "reason": "chandelier trail: extreme 58.063 -/+ 3.0xATR14(1h) 0.69324"
-        },
-        {
-          "ts": "2026-12-10 16:00:00 MST",
-          "hr": "2026-12-10 16",
-          "field": "stop",
-          "from": 60.1427202,
-          "to": 59.6850259,
-          "reason": "chandelier trail: extreme 57.63 -/+ 3.0xATR14(1h) 0.69324"
-        },
-        {
-          "ts": "2026-12-10 20:02:00 MST",
-          "hr": "2026-12-10 20",
-          "field": "stop",
-          "from": 59.6850259,
-          "to": 59.53106119,
-          "reason": "chandelier trail: extreme 57.464 -/+ 3.0xATR14(1h) 0.68902"
-        },
-        {
-          "ts": "2026-12-10 21:05:00 MST",
-          "hr": "2026-12-10 21",
-          "field": "stop",
-          "from": 59.53106119,
-          "to": 59.50051705,
-          "reason": "chandelier trail: extreme 57.464 -/+ 3.0xATR14(1h) 0.678839"
-        },
-        {
-          "ts": "2026-12-10 22:11:00 MST",
-          "hr": "2026-12-10 22",
-          "field": "stop",
-          "from": 59.50051705,
-          "to": 59.47483726,
-          "reason": "chandelier trail: extreme 57.464 -/+ 3.0xATR14(1h) 0.670279"
-        },
-        {
-          "ts": "2026-12-10 23:00:00 MST",
-          "hr": "2026-12-10 23",
-          "field": "stop",
-          "from": 59.47483726,
-          "to": 59.33183726,
-          "reason": "chandelier trail: extreme 57.425 -/+ 3.0xATR14(1h) 0.670279"
-        },
-        {
-          "ts": "2026-12-11 00:02:00 MST",
-          "hr": "2026-12-11 00",
-          "field": "stop",
-          "from": 59.33183726,
-          "to": 58.58649174,
-          "reason": "chandelier trail: extreme 57.321 -/+ 3.0xATR14(1h) 0.660831"
-        },
-        {
-          "ts": "2026-12-11 04:10:00 MST",
-          "hr": "2026-12-11 04",
-          "field": "stop",
-          "from": 58.58649174,
-          "to": 58.546981,
-          "reason": "chandelier trail: extreme 56.56 -/+ 3.0xATR14(1h) 0.662327"
-        },
-        {
-          "ts": "2026-12-11 06:03:00 MST",
-          "hr": "2026-12-11 06",
-          "field": "stop",
-          "from": 58.546981,
-          "to": 58.47822852,
-          "reason": "chandelier trail: extreme 56.56 -/+ 3.0xATR14(1h) 0.650518"
-        },
-        {
-          "ts": "2026-12-11 07:35:00 MST",
-          "hr": "2026-12-11 07",
-          "field": "stop",
-          "from": 58.47822852,
-          "to": 57.95522852,
-          "reason": "chandelier trail: extreme 56.426 -/+ 3.0xATR14(1h) 0.63941"
-        },
-        {
-          "ts": "2026-12-11 08:01:00 MST",
-          "hr": "2026-12-11 08",
-          "field": "stop",
-          "from": 57.95522852,
-          "to": 57.92822852,
-          "reason": "chandelier trail: extreme 56.01 -/+ 3.0xATR14(1h) 0.63941"
-        },
-        {
-          "ts": "2026-12-11 17:00:00 MST",
-          "hr": "2026-12-11 17",
-          "field": "stop",
-          "from": 57.92822852,
-          "to": 57.90811452,
-          "reason": "chandelier trail: extreme 55.963 -/+ 3.0xATR14(1h) 0.648372"
-        },
-        {
-          "ts": "2026-12-11 18:00:00 MST",
-          "hr": "2026-12-11 18",
-          "field": "stop",
-          "from": 57.90811452,
-          "to": 57.86067776,
-          "reason": "chandelier trail: extreme 55.963 -/+ 3.0xATR14(1h) 0.632559"
-        }
-      ]
-    }
-  ],
+  "open_positions": [],
   "closed_trades": [
     {
       "id": "P003",
@@ -3072,6 +2928,163 @@
       "exit_reason": "STOP hit (1m candle 2026-12-11 17:05:00 MST h=47306.0 l=47000.0)",
       "exit_fee": 0.7518,
       "realized_pnl_usd": 15.56
+    },
+    {
+      "id": "P079",
+      "venue": "Hyperliquid perp",
+      "instrument": "SOL-PERP",
+      "coin": "SOL",
+      "side": "short",
+      "size": 29.247254,
+      "entry": 59.64,
+      "notional_usd": 1744.31,
+      "leverage": 5,
+      "margin_usd": 348.86,
+      "est_liq_px": 70.077,
+      "stop": 57.78682419,
+      "target": null,
+      "fees_paid": 0.7849,
+      "funding_accrued": 0.1086,
+      "opened_at": "2026-12-10 02:06:12 MST",
+      "opened_ms": 1796893572054,
+      "last_check_ms": 1797041280000,
+      "mid_at_entry": 59.64,
+      "funding_hourly_at_entry": 1.23335e-05,
+      "risk_usd_at_stop": 47.16,
+      "risk_pct_equity": 0.5,
+      "thesis": "trend-v1: 4h DOWN (60.634 < EMA50 62.7574, EMA20 60.843); 2:00 AM 1h close 59.619 below prior-24h low 59.906, range 1.48xATR (cascade ok).",
+      "trail": {
+        "on": true,
+        "mult": 3.0,
+        "after_r": 1.0,
+        "dist0": 1.55872174,
+        "ext": 55.963,
+        "atr": 0.6079413982914188,
+        "active": true,
+        "activated_at": "2026-12-10 15:44:00 MST"
+      },
+      "mark": 57.5675,
+      "unrealized_pnl_usd": 60.72,
+      "adjustments": [
+        {
+          "ts": "2026-12-10 15:44:00 MST",
+          "hr": "2026-12-10 15",
+          "field": "stop",
+          "from": 61.19872174,
+          "to": 60.1427202,
+          "reason": "chandelier trail: extreme 58.063 -/+ 3.0xATR14(1h) 0.69324"
+        },
+        {
+          "ts": "2026-12-10 16:00:00 MST",
+          "hr": "2026-12-10 16",
+          "field": "stop",
+          "from": 60.1427202,
+          "to": 59.6850259,
+          "reason": "chandelier trail: extreme 57.63 -/+ 3.0xATR14(1h) 0.69324"
+        },
+        {
+          "ts": "2026-12-10 20:02:00 MST",
+          "hr": "2026-12-10 20",
+          "field": "stop",
+          "from": 59.6850259,
+          "to": 59.53106119,
+          "reason": "chandelier trail: extreme 57.464 -/+ 3.0xATR14(1h) 0.68902"
+        },
+        {
+          "ts": "2026-12-10 21:05:00 MST",
+          "hr": "2026-12-10 21",
+          "field": "stop",
+          "from": 59.53106119,
+          "to": 59.50051705,
+          "reason": "chandelier trail: extreme 57.464 -/+ 3.0xATR14(1h) 0.678839"
+        },
+        {
+          "ts": "2026-12-10 22:11:00 MST",
+          "hr": "2026-12-10 22",
+          "field": "stop",
+          "from": 59.50051705,
+          "to": 59.47483726,
+          "reason": "chandelier trail: extreme 57.464 -/+ 3.0xATR14(1h) 0.670279"
+        },
+        {
+          "ts": "2026-12-10 23:00:00 MST",
+          "hr": "2026-12-10 23",
+          "field": "stop",
+          "from": 59.47483726,
+          "to": 59.33183726,
+          "reason": "chandelier trail: extreme 57.425 -/+ 3.0xATR14(1h) 0.670279"
+        },
+        {
+          "ts": "2026-12-11 00:02:00 MST",
+          "hr": "2026-12-11 00",
+          "field": "stop",
+          "from": 59.33183726,
+          "to": 58.58649174,
+          "reason": "chandelier trail: extreme 57.321 -/+ 3.0xATR14(1h) 0.660831"
+        },
+        {
+          "ts": "2026-12-11 04:10:00 MST",
+          "hr": "2026-12-11 04",
+          "field": "stop",
+          "from": 58.58649174,
+          "to": 58.546981,
+          "reason": "chandelier trail: extreme 56.56 -/+ 3.0xATR14(1h) 0.662327"
+        },
+        {
+          "ts": "2026-12-11 06:03:00 MST",
+          "hr": "2026-12-11 06",
+          "field": "stop",
+          "from": 58.546981,
+          "to": 58.47822852,
+          "reason": "chandelier trail: extreme 56.56 -/+ 3.0xATR14(1h) 0.650518"
+        },
+        {
+          "ts": "2026-12-11 07:35:00 MST",
+          "hr": "2026-12-11 07",
+          "field": "stop",
+          "from": 58.47822852,
+          "to": 57.95522852,
+          "reason": "chandelier trail: extreme 56.426 -/+ 3.0xATR14(1h) 0.63941"
+        },
+        {
+          "ts": "2026-12-11 08:01:00 MST",
+          "hr": "2026-12-11 08",
+          "field": "stop",
+          "from": 57.95522852,
+          "to": 57.92822852,
+          "reason": "chandelier trail: extreme 56.01 -/+ 3.0xATR14(1h) 0.63941"
+        },
+        {
+          "ts": "2026-12-11 17:00:00 MST",
+          "hr": "2026-12-11 17",
+          "field": "stop",
+          "from": 57.92822852,
+          "to": 57.90811452,
+          "reason": "chandelier trail: extreme 55.963 -/+ 3.0xATR14(1h) 0.648372"
+        },
+        {
+          "ts": "2026-12-11 18:00:00 MST",
+          "hr": "2026-12-11 18",
+          "field": "stop",
+          "from": 57.90811452,
+          "to": 57.86067776,
+          "reason": "chandelier trail: extreme 55.963 -/+ 3.0xATR14(1h) 0.632559"
+        },
+        {
+          "ts": "2026-12-11 19:02:00 MST",
+          "hr": "2026-12-11 19",
+          "field": "stop",
+          "from": 57.86067776,
+          "to": 57.78682419,
+          "reason": "chandelier trail: extreme 55.963 -/+ 3.0xATR14(1h) 0.622091"
+        }
+      ],
+      "exit": 57.844611014189994,
+      "closed_at": "2026-12-11 19:08:00 MST",
+      "closed_ms": 1797041280000,
+      "exit_reason": "STOP hit (1m candle 2026-12-11 19:08:00 MST h=57.791 l=57.593)",
+      "exit_fee": 0.7613,
+      "realized_pnl_usd": 51.07
     }
   ],
   "equity_history": [
@@ -6597,6 +6610,38 @@
       "equity": 9523.15,
       "cash": 9462.43,
       "open_positions": 1,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-11 20:03:34 MST",
+      "equity": 9514.29,
+      "cash": 9514.29,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-11 20:04:06 MST",
+      "equity": 9514.29,
+      "cash": 9514.29,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-11 20:04:33 MST",
+      "equity": 9514.29,
+      "cash": 9514.29,
+      "open_positions": 0,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-11 20:05:18 MST",
+      "equity": 9514.29,
+      "cash": 9514.29,
+      "open_positions": 0,
       "note": "mark",
       "price_source": "hyperliquid"
     }
@@ -10187,8 +10232,8 @@
       "status_note": "strategy switch Dec 5: range/fade orders cancelled (Adam approved 6:13 PM MST)"
     }
   ],
-  "last_checked_ms": 1797040740000,
-  "last_checked": "2026-12-11 18:59:00 MST",
+  "last_checked_ms": 1797044760000,
+  "last_checked": "2026-12-11 20:06:00 MST",
   "peak_equity": 9642.72,
   "switch_baseline": {
     "ts": "2026-12-05 18:19:25 MST",
