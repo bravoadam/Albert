@@ -2,80 +2,9 @@
   "book": "Adam mock crypto paper-trading book (PAPER ONLY)",
   "base_currency": "USDT",
   "starting_equity": 10000.0,
-  "cash": 9446.1134,
+  "cash": 9462.4319,
   "created_at": "2026-11-28 02:22:36 MST",
   "open_positions": [
-    {
-      "id": "P078",
-      "venue": "Hyperliquid perp",
-      "instrument": "BTC-PERP",
-      "coin": "BTC",
-      "side": "short",
-      "size": 0.035455,
-      "entry": 47595.0,
-      "notional_usd": 1687.47,
-      "leverage": 5,
-      "margin_usd": 337.49,
-      "est_liq_px": 56519.0625,
-      "stop": 47076.19391707,
-      "target": null,
-      "fees_paid": 0.7594,
-      "funding_accrued": 0.3436,
-      "opened_at": "2026-12-10 02:06:08 MST",
-      "opened_ms": 1796893568678,
-      "last_check_ms": 1797033625112,
-      "mid_at_entry": 47595.0,
-      "funding_hourly_at_entry": -1.66325e-05,
-      "risk_usd_at_stop": 47.16,
-      "risk_pct_equity": 0.5,
-      "thesis": "trend-v1: 4h DOWN (48,458 < EMA50 50,057.4, EMA20 48,365.2); 2:00 AM 1h close 47,596 below prior-24h low 47,963, range 1.60xATR (cascade ok).",
-      "trail": {
-        "on": true,
-        "mult": 3.0,
-        "after_r": 1.0,
-        "dist0": 1287.32315708,
-        "ext": 45652.0,
-        "atr": 474.7313056901645,
-        "active": true,
-        "activated_at": "2026-12-11 00:48:00 MST"
-      },
-      "mark": 46953.5,
-      "unrealized_pnl_usd": 23.09,
-      "adjustments": [
-        {
-          "ts": "2026-12-11 00:48:00 MST",
-          "hr": "2026-12-11 00",
-          "field": "stop",
-          "from": 48882.32315708,
-          "to": 47683.46855262,
-          "reason": "chandelier trail: extreme 46238 -/+ 3.0xATR14(1h) 510.823"
-        },
-        {
-          "ts": "2026-12-11 06:00:00 MST",
-          "hr": "2026-12-11 06",
-          "field": "stop",
-          "from": 47683.46855262,
-          "to": 47607.4985149,
-          "reason": "chandelier trail: extreme 46151 -/+ 3.0xATR14(1h) 497.076"
-        },
-        {
-          "ts": "2026-12-11 07:36:00 MST",
-          "hr": "2026-12-11 07",
-          "field": "stop",
-          "from": 47607.4985149,
-          "to": 47115.4985149,
-          "reason": "chandelier trail: extreme 46126 -/+ 3.0xATR14(1h) 485.5"
-        },
-        {
-          "ts": "2026-12-11 17:00:00 MST",
-          "hr": "2026-12-11 17",
-          "field": "stop",
-          "from": 47115.4985149,
-          "to": 47076.19391707,
-          "reason": "chandelier trail: extreme 45652 -/+ 3.0xATR14(1h) 474.731"
-        }
-      ]
-    },
     {
       "id": "P079",
       "venue": "Hyperliquid perp",
@@ -88,13 +17,13 @@
       "leverage": 5,
       "margin_usd": 348.86,
       "est_liq_px": 70.077,
-      "stop": 57.90811452,
+      "stop": 57.86067776,
       "target": null,
       "fees_paid": 0.7849,
-      "funding_accrued": 0.0639,
+      "funding_accrued": 0.0858,
       "opened_at": "2026-12-10 02:06:12 MST",
       "opened_ms": 1796893572054,
-      "last_check_ms": 1797033625112,
+      "last_check_ms": 1797037367828,
       "mid_at_entry": 59.64,
       "funding_hourly_at_entry": 1.23335e-05,
       "risk_usd_at_stop": 47.16,
@@ -106,12 +35,12 @@
         "after_r": 1.0,
         "dist0": 1.55872174,
         "ext": 55.963,
-        "atr": 0.6483715051941983,
+        "atr": 0.6325592548231841,
         "active": true,
         "activated_at": "2026-12-10 15:44:00 MST"
       },
-      "mark": 57.2955,
-      "unrealized_pnl_usd": 68.63,
+      "mark": 57.5835,
+      "unrealized_pnl_usd": 60.23,
       "adjustments": [
         {
           "ts": "2026-12-10 15:44:00 MST",
@@ -208,6 +137,14 @@
           "from": 57.92822852,
           "to": 57.90811452,
           "reason": "chandelier trail: extreme 55.963 -/+ 3.0xATR14(1h) 0.648372"
+        },
+        {
+          "ts": "2026-12-11 18:00:00 MST",
+          "hr": "2026-12-11 18",
+          "field": "stop",
+          "from": 57.90811452,
+          "to": 57.86067776,
+          "reason": "chandelier trail: extreme 55.963 -/+ 3.0xATR14(1h) 0.632559"
         }
       ]
     }
@@ -3057,6 +2994,83 @@
       "closed_ms": 1797024840000,
       "exit_reason": "STOP hit (1m candle 2026-12-11 14:34:00 MST h=59.5 l=59.408)",
       "exit_fee": 0.3182,
+      "realized_pnl_usd": 15.56
+    },
+    {
+      "id": "P078",
+      "venue": "Hyperliquid perp",
+      "instrument": "BTC-PERP",
+      "coin": "BTC",
+      "side": "short",
+      "size": 0.035455,
+      "entry": 47595.0,
+      "notional_usd": 1687.47,
+      "leverage": 5,
+      "margin_usd": 337.49,
+      "est_liq_px": 56519.0625,
+      "stop": 47076.19391707,
+      "target": null,
+      "fees_paid": 0.7594,
+      "funding_accrued": 0.3452,
+      "opened_at": "2026-12-10 02:06:08 MST",
+      "opened_ms": 1796893568678,
+      "last_check_ms": 1797033900000,
+      "mid_at_entry": 47595.0,
+      "funding_hourly_at_entry": -1.66325e-05,
+      "risk_usd_at_stop": 47.16,
+      "risk_pct_equity": 0.5,
+      "thesis": "trend-v1: 4h DOWN (48,458 < EMA50 50,057.4, EMA20 48,365.2); 2:00 AM 1h close 47,596 below prior-24h low 47,963, range 1.60xATR (cascade ok).",
+      "trail": {
+        "on": true,
+        "mult": 3.0,
+        "after_r": 1.0,
+        "dist0": 1287.32315708,
+        "ext": 45652.0,
+        "atr": 474.7313056901645,
+        "active": true,
+        "activated_at": "2026-12-11 00:48:00 MST"
+      },
+      "mark": 46953.5,
+      "unrealized_pnl_usd": 23.09,
+      "adjustments": [
+        {
+          "ts": "2026-12-11 00:48:00 MST",
+          "hr": "2026-12-11 00",
+          "field": "stop",
+          "from": 48882.32315708,
+          "to": 47683.46855262,
+          "reason": "chandelier trail: extreme 46238 -/+ 3.0xATR14(1h) 510.823"
+        },
+        {
+          "ts": "2026-12-11 06:00:00 MST",
+          "hr": "2026-12-11 06",
+          "field": "stop",
+          "from": 47683.46855262,
+          "to": 47607.4985149,
+          "reason": "chandelier trail: extreme 46151 -/+ 3.0xATR14(1h) 497.076"
+        },
+        {
+          "ts": "2026-12-11 07:36:00 MST",
+          "hr": "2026-12-11 07",
+          "field": "stop",
+          "from": 47607.4985149,
+          "to": 47115.4985149,
+          "reason": "chandelier trail: extreme 46126 -/+ 3.0xATR14(1h) 485.5"
+        },
+        {
+          "ts": "2026-12-11 17:00:00 MST",
+          "hr": "2026-12-11 17",
+          "field": "stop",
+          "from": 47115.4985149,
+          "to": 47076.19391707,
+          "reason": "chandelier trail: extreme 45652 -/+ 3.0xATR14(1h) 474.731"
+        }
+      ],
+      "exit": 47123.27011098706,
+      "closed_at": "2026-12-11 17:05:00 MST",
+      "closed_ms": 1797033900000,
+      "exit_reason": "STOP hit (1m candle 2026-12-11 17:05:00 MST h=47306.0 l=47000.0)",
+      "exit_fee": 0.7518,
       "realized_pnl_usd": 15.56
     }
   ],
@@ -6551,6 +6565,22 @@
       "equity": 9537.84,
       "cash": 9446.11,
       "open_positions": 2,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-11 18:01:47 MST",
+      "equity": 9524.54,
+      "cash": 9462.43,
+      "open_positions": 1,
+      "note": "mark",
+      "price_source": "hyperliquid"
+    },
+    {
+      "ts": "2026-12-11 18:02:47 MST",
+      "equity": 9522.66,
+      "cash": 9462.43,
+      "open_positions": 1,
       "note": "mark",
       "price_source": "hyperliquid"
     }
@@ -10141,8 +10171,8 @@
       "status_note": "strategy switch Dec 5: range/fade orders cancelled (Adam approved 6:13 PM MST)"
     }
   ],
-  "last_checked_ms": 1797033600000,
-  "last_checked": "2026-12-11 17:00:00 MST",
+  "last_checked_ms": 1797037320000,
+  "last_checked": "2026-12-11 18:02:00 MST",
   "peak_equity": 9642.72,
   "switch_baseline": {
     "ts": "2026-12-05 18:19:25 MST",
