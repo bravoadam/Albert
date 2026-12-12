@@ -1,6 +1,6 @@
 {
  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-12 03:05 MST",
+ "updated": "2026-12-12 04:06 MST",
  "sentiment": [
   {
    "token": "BTC",
@@ -34,18 +34,18 @@
   }
  ],
  "market_read": [
+  "2026-12-12 04:06 MST hourly check: no material change since 03:05. No fills or exits; book flat (last close still P079 SOL trailing stop at 19:08 Dec 11; no trade opened or closed since). Equity $9,514.29 = cash $9,514.29 at the 04:07:58 MST mark, unchanged from 03:06:25, 1.33% below the $9,642.72 peak; day -0.00%. 0/3 positions, closed trades 80. 1:00 AM 4h close: all five DOWN; all signals NONE (last closed 1h bar is the 03:00 MST bar), so all three slots stay empty. Watcher pid 131806 healthy; 3,172s box-pause gap backfilled at 04:06:52 MST, nothing found, no restart. X sentiment not refreshed (no open positions).",
   "2026-12-12 03:05 MST hourly check: no material change since 02:02. No fills or exits; book flat (last close still P079 SOL trailing stop at 19:08 Dec 11; no trade opened or closed since). Equity $9,514.29 = cash $9,514.29 at the 03:06:25 MST mark, unchanged from 02:03:36, 1.33% below the $9,642.72 peak; day -0.00%. 0/3 positions, closed trades 80. 1:00 AM 4h close: all five DOWN; all signals NONE (last closed 1h bar is the 02:00 MST bar), so all three slots stay empty. Watcher pid 131806 healthy; 3,271s box-pause gap backfilled at 03:05:31 MST, nothing found, no restart. X sentiment not refreshed (no open positions).",
-  "2026-12-12 02:02 MST hourly check: no material change since 01:01. No fills or exits; book flat (last close still P079 SOL trailing stop at 19:08 Dec 11; no trade opened or closed since). Equity $9,514.29 = cash $9,514.29 at the 02:03:36 MST mark, unchanged from 01:03:07, 1.33% below the $9,642.72 peak; day -0.00%. 0/3 positions, closed trades 80. 1:00 AM 4h close: all five DOWN; all signals NONE (last closed 1h bar is the 01:00 MST bar), so all three slots stay empty. Watcher pid 131806 healthy; 3,160s box-pause gap backfilled at 02:02:39 MST, nothing found, no restart. X sentiment not refreshed (no open positions).",
-  "2026-12-12 01:01 MST hourly check: no material change since 23:58 Dec 11. No fills or exits; book flat (last close still P079 SOL trailing stop at 19:08 Dec 11; no trade opened or closed since). Equity $9,514.29 = cash $9,514.29 at the 01:03:07 MST mark, unchanged from 23:59:35, 1.33% below the $9,642.72 peak; day -0.00% (new day). 0/3 positions, closed trades 80. New 1:00 AM 4h close: all five still DOWN; all signals NONE (last closed 1h bar is the 00:00 MST bar), so all three slots stay empty. Watcher pid 131806 healthy; 3,293s box-pause gap backfilled at 01:01:52 MST, nothing found, no restart. X sentiment not refreshed (no open positions)."
+  "2026-12-12 02:02 MST hourly check: no material change since 01:01. No fills or exits; book flat (last close still P079 SOL trailing stop at 19:08 Dec 11; no trade opened or closed since). Equity $9,514.29 = cash $9,514.29 at the 02:03:36 MST mark, unchanged from 01:03:07, 1.33% below the $9,642.72 peak; day -0.00%. 0/3 positions, closed trades 80. 1:00 AM 4h close: all five DOWN; all signals NONE (last closed 1h bar is the 01:00 MST bar), so all three slots stay empty. Watcher pid 131806 healthy; 3,160s box-pause gap backfilled at 02:02:39 MST, nothing found, no restart. X sentiment not refreshed (no open positions)."
  ],
  "armed_orders": [],
  "strategy": "trend-v1: 4h EMA20/EMA50 regime; 1h closed 24-bar Donchian break in regime direction; 2xATR14(1h) stop; no target; 3xATR chandelier after +1R; exit on 4h close through EMA50; max 3 positions, 1/coin; total risk <= 2.25%; BTC/ETH/SOL 0.5%, HYPE/ZEC 0.25%; -3% daily halt; -8% peak brake. No fades, no limit orders.",
  "regime": [
-  "BTC DOWN (1:00 AM 4h close 47,471 < EMA50 48,912.7; EMA20 47,444.4 < EMA50); ATR14(1h) 369.169; prior-24h high 47,753 / low 45,652; last 1h close 47,624 range 325 (0.87xATR) (live 47,665.5) -> signal NONE; flat (P078 trailing stop 17:05 Dec 11)",
-  "ETH DOWN (1:00 AM 4h close 1,458.7 < EMA50 1,480.49; EMA20 1,455.7 < EMA50); ATR 10.7738; prior-24h high 1,466.8 / low 1,411; last 1h close 1,462.3 range 9.1 (0.83xATR) (live 1,463.25) -> signal NONE",
-  "SOL DOWN (1:00 AM 4h close 57.83 < EMA50 60.8462; EMA20 58.5948 < EMA50); ATR 0.506377; prior-24h high 58.142 / low 55.949; last 1h close 57.792 range 0.385 (0.75xATR) (live 57.8775) -> signal NONE; flat (P079 trailing stop 19:08 Dec 11); no break of prior-24h low 55.949",
-  "HYPE DOWN (1:00 AM 4h close 60.057 < EMA50 61.0282; EMA20 60.1965 < EMA50); ATR 0.601827; prior-24h high 60.59 / low 57.455; last 1h close 60.137 range 0.377 (0.61xATR) (live 60.1105) -> signal NONE; no break of prior-24h low 57.455",
-  "ZEC DOWN (1:00 AM 4h close 741.31 < EMA50 771.277; EMA20 746.441 < EMA50); ATR 11.3593; prior-24h high 748.88 / low 689; last 1h close 745.54 range 6.83 (0.58xATR) (live 743.775) -> signal NONE"
+  "BTC DOWN (1:00 AM 4h close 47,471 < EMA50 48,912.7; EMA20 47,444.4 < EMA50); ATR14(1h) 353.229; prior-24h high 47,849 / low 45,652; last 1h close 47,700 range 146 (0.40xATR) (live 47,704.5) -> signal NONE; flat (P078 trailing stop 17:05 Dec 11)",
+  "ETH DOWN (1:00 AM 4h close 1,458.7 < EMA50 1,480.49; EMA20 1,455.7 < EMA50); ATR 10.2399; prior-24h high 1,469.7 / low 1,411; last 1h close 1,462.8 range 3.3 (0.31xATR) (live 1,462.75) -> signal NONE",
+  "SOL DOWN (1:00 AM 4h close 57.83 < EMA50 60.8462; EMA20 58.5948 < EMA50); ATR 0.489635; prior-24h high 58.142 / low 55.949; last 1h close 57.985 range 0.272 (0.54xATR) (live 58.0025) -> signal NONE; flat (P079 trailing stop 19:08 Dec 11); no break of prior-24h low 55.949",
+  "HYPE DOWN (1:00 AM 4h close 60.057 < EMA50 61.0282; EMA20 60.1965 < EMA50); ATR 0.581196; prior-24h high 60.59 / low 57.455; last 1h close 60 range 0.313 (0.52xATR) (live 60.0305) -> signal NONE; no break of prior-24h low 57.455",
+  "ZEC DOWN (1:00 AM 4h close 741.31 < EMA50 771.277; EMA20 746.441 < EMA50); ATR 10.9193; prior-24h high 748.88 / low 689; last 1h close 744.3 range 5.2 (0.46xATR) (live 743.565) -> signal NONE"
  ],
  "open_positions": []
 }
