@@ -1,18 +1,18 @@
 {
  "_help": "Hourly run updates this file. sentiment[] = one row per token we hold or are watching (token, sentiment, read, as_of). market_read[] = short bullets. Only real, sourced reads; omit a token rather than guess. dashboard.py skips empty/missing fields.",
- "updated": "2026-12-11 16:03 MST",
+ "updated": "2026-12-11 16:59 MST",
  "sentiment": [
   {
    "token": "BTC",
-   "sentiment": "bearish (BTC ~$46.7K; today's $45,617 dip broke the Dec 7 low then got bought; below $45.6K the next floor is the Dec 5 low $40,811; resistance $48,737 then $51,081; failed $50K rejection, lower high at $46.7K; Fear & Greed 4; ~$18.5B short liquidation leverage stacked above)",
-   "read": "@nisobelgendia (15:36): BTC ~$46.7K; today's dip to $45,617 broke the Dec 7 low, then got bought; lose $45.6K and the Dec 5 low at $40,811 is the next real floor; above, $48,737 then $51,081; price under its 4h ... @ExpectedThrill (15:43): BTC 'failed the $50K rejection trap'; V-shaped bounce off $42,000 hammered at $50,000; bleeding again at $46,700, 'textbook lower high'. @x_MrXvn (15:20): ~11x more short liquidation leverage above price than long liquidity below; ~$18.5B short liquidations above, anchored at $46,906. @ibocrc (15:25): Fear & Greed 4/100; 55% of BTC supply in a loss; compares with December crash-bounce-sweep patterns of 2018 and 2022. @OnchainIns5699 (15:55): BTC deep in bear territory below broken support, extreme fear, capitulation signals not fully flushed. @Cryptocratico (15:19): crypto lagged the equity bounce, BTC hovering near $46.7K amid hawkish Fed remarks. @rittikd (14:59): 'Bitcoin Fades From $47,000'. @tmcterminal (15:18): BTC ~$46,610, almost exactly where it was on 1 Jan 2022. @TimothyonCrypto (15:10): bearish weekend call, 'new low 35/38k'. Counterpoint: @nohopiumtrading (15:27): analyst Evan Aldo thinks the bottom is likely in at ~$40K. @nohopiumtrading (15:26): VirtualBacon waiting to go long BTC at $45K, nearest big liquidation cluster.",
-   "as_of": "2026-12-11 16:03 MST"
+   "sentiment": "bearish, trying to stabilize (BTC ~$46.8-47.0K, -0.5% 24h; 'downtrend isn't over', oversold 4h RSI 22.5 but 'oversold doesn't mean bottom'; $47.6K resistance, $45.6K support; 1h descending triangle / lower highs since $51K; daily bearish engulfing after the ~$50K bounce; Fear & Greed 4; some lean long into Asia)",
+   "read": "@Khwarizm_830 (16:08): 'Bitcoin is trying to stabilize, but the downtrend isn't over'; BTC ~$46,765, 24h low $45,621, 4h RSI 22.5, daily RSI 27.7, Fear & Greed 4; 'oversold doesn't mean bottom'; watch $47.6K resistance and $45.6K support. @DonkeyKong17q (16:15): BTC $46,763; bearish pressure on 1h, 4h and daily; 1h descending triangle, lower highs since the ~$51,000 rejection. @Finora_EN (16:04): BTC ~46,748 after selloff and rebound; bearish on 1h, below the 47,047 structure-flip; hourly/daily/weekly bearish. @Finora_EN (16:55): BTC pressing toward the last confirmed lower high at 47,047; 1h structure bearish below it. @x_MrXvn (16:10): BTC printed another daily bearish engulfing after bouncing near $50,000; same pattern preceded the selloff from $76K-$80K. @BTC_NewsBot (16:17): BTC $46,844, -0.55% 24h, range $45,677-$47,391. @thed_finance (16:51): BTC range check; resistance $49.0K-$50.5K, support $39.5K-$40.8K; mid-range is no-man's land. @coinmagx (16:20): mining income at a record-low ~$21 per petahash; miners liquidating holdings, MARA sold 13,597 BTC. Counterpoint: @TraderTmv (16:50): 45,617 tagged and bought back; leans long into Asia, path of least resistance up into the London high at 47,122, possible bounce toward 48,050.",
+   "as_of": "2026-12-11 16:59 MST"
   },
   {
    "token": "SOL",
-   "sentiment": "bearish to mixed (SOL ~$57.1 live; 1h short setup posted at 57.04-57.32 with EMA20 57.15 as dynamic resistance, targets 56.32 / 55.67; a possible inverse head-and-shoulders right shoulder claimed on 2h/8h; some see $40 if BTC weakens)",
-   "read": "@NiteshAmiro (15:32): SOL 1H SHORT, entry 57.04-57.32, TP1 56.32, TP2 55.67, SL 57.79; EMA20 57.15 acting as dynamic resistance. @BigBlueNation85 (15:01): SOL 'just broke the resistance on 2hr', and the last green 8hr candle 'could be the right shoulder formed on the IHS'. @DmitrySuv (15:46): 'sol can go cheaper, maybe $40 if bitcoin will do bad', not as low as $8. @nohopiumtrading (15:29): Nick Valdez says Bitcoin is heading for a record run of red weekly candles. @MoistToken (15:22): bullish 'Solana goes over $500' post.",
-   "as_of": "2026-12-11 16:03 MST"
+   "sentiment": "bearish (SOL ~$57.3 live; pressing up from the 56.2-56.7 demand area but 1h bias bearish, below both key EMAs; relief bounce expected to meet supply ~58.01 then 58.83; swing low 55.93)",
+   "read": "@Finora_EN (16:06): SOL pressing up from the 56.2-56.7 demand area, but 1h bias remains bearish: below both key EMAs, and 1h, daily, weekly and BTC structures all point down; relief bounce expected to meet supply around 58.01, then 58.83; stronger retracement 59.21-60.23; latest swing low 55.93.",
+   "as_of": "2026-12-11 16:59 MST"
   },
   {
    "token": "ETH",
@@ -34,18 +34,18 @@
   }
  ],
  "market_read": [
+  "2026-12-11 16:59 MST hourly check: no fills or exits since 16:03, but both trailing stops ratcheted at 17:00:00 MST on the closed 16:00 1h bar: P078 BTC 47,115.4985149 -> 47,076.19391707; P079 SOL 57.92822852 -> 57.90811452. Equity $9,537.93 at the 16:59:38 MST mark ($9,537.84 at 17:00:25), down $13.31 from $9,551.24 at 16:03:46, 1.09% below the $9,642.72 peak; day +0.02% vs $9,536.00. 2/3 positions; P078 and P079 trails active. The 5:00 PM MST 4h bar closed during this check (signals re-run 17:00:09): all five DOWN; all signals NONE (last closed 1h bar is the 16:00 MST bar), so the free slot stays empty. No 4h EMA50 regime exit (BTC 4h close 46,948 < EMA50 49,033.2; SOL 57.302 < 61.103). Watcher pid 131806 healthy; 2,842s box-pause gap backfilled with 1m candles at 16:58:24 MST, no restart.",
   "2026-12-11 16:03 MST hourly check: no material change since 14:58. No trades opened or closed (the P080 trailing-stop exit at 14:34 was already recorded and reported). Equity $9,551.24 at the 16:03:46 MST mark, down $6.94 from $9,558.18 at 14:58:53, 0.95% below the $9,642.72 peak; day +0.16% vs $9,536.00. 2/3 positions; P078 and P079 trails active, stops unchanged (47,115.50 / 57.92823). 1:00 PM 4h close: all five coins DOWN; all signals NONE (last closed 1h bar is the 15:00 MST bar), so the free slot stays empty. No 4h EMA50 regime exit. Watcher pid 131806 healthy; 3,410s box-pause gap backfilled with 1m candles at 16:02:52 MST, no restart.",
-  "2026-12-11 14:58 MST hourly check: MATERIAL CHANGE. P080 HYPE short closed by its trailing stop: STOP hit on the 14:34:00 MST 1m candle (h 59.5 / l 59.408), exit 59.4897 (stop 59.43025617 + 0.1% slippage), realized +$15.56. The watcher recorded it at 14:57:19 MST while backfilling a 3,016s box-pause gap. No new position opened. Equity $9,558.18 at the 14:58:53 MST mark, down $38.53 from $9,596.71 at 13:59:46; cash $9,446.11. 2/3 positions. All five coins DOWN (1:00 PM 4h close); all signals NONE, so the free slot stays empty. No 4h EMA50 regime exit. Watcher pid 131806 healthy, no restart.",
-  "2026-12-11 13:59 MST hourly check: no material change. No trades opened or closed since the 13:08 check. Equity $9,596.71 at the 13:59:46 MST mark, down $0.71 from $9,597.42 at 13:08:08, 0.48% below the $9,642.72 peak (07:59:25 MST); day +0.64% vs $9,536.00. All three trails active; no stop changes (P078 BTC 47,115.50, P079 SOL 57.92823, P080 HYPE 59.43026). 1:00 PM 4h close: all five coins DOWN; all signals NONE (last closed 1h bar is the 12:00 MST bar; the 13:00 bar closes at 14:00). No 4h EMA50 regime exit. 3/3 positions, open risk $3.74 (0.04%), no armed orders. Watcher pid 131806 healthy; 2,630s box-pause gap backfilled with 1m candles at 13:58:53 MST, no restart."
+  "2026-12-11 14:58 MST hourly check: MATERIAL CHANGE. P080 HYPE short closed by its trailing stop: STOP hit on the 14:34:00 MST 1m candle (h 59.5 / l 59.408), exit 59.4897 (stop 59.43025617 + 0.1% slippage), realized +$15.56. The watcher recorded it at 14:57:19 MST while backfilling a 3,016s box-pause gap. No new position opened. Equity $9,558.18 at the 14:58:53 MST mark, down $38.53 from $9,596.71 at 13:59:46; cash $9,446.11. 2/3 positions. All five coins DOWN (1:00 PM 4h close); all signals NONE, so the free slot stays empty. No 4h EMA50 regime exit. Watcher pid 131806 healthy, no restart."
  ],
  "armed_orders": [],
  "strategy": "trend-v1: 4h EMA20/EMA50 regime; 1h closed 24-bar Donchian break in regime direction; 2xATR14(1h) stop; no target; 3xATR chandelier after +1R; exit on 4h close through EMA50; max 3 positions, 1/coin; total risk <= 2.25%; BTC/ETH/SOL 0.5%, HYPE/ZEC 0.25%; -3% daily halt; -8% peak brake. No fades, no limit orders.",
  "regime": [
-  "BTC DOWN (4h close 46,622 < EMA50 49,118.4; EMA20 47,491.5 < EMA50); ATR14(1h) 490.634; prior-24h high 47,451 / low 45,652; last 1h close 46,774 range 359 (0.72xATR) (live 46,757.5) -> signal NONE; already short as P078; trail ACTIVE, stop 47,115.50",
-  "ETH DOWN (4h close 1,441.5 < EMA50 1,483.73; EMA20 1,455.83 < EMA50); ATR 15.27; prior-24h high 1,466.8 / low 1,411; last 1h close 1,445.1 range 10.1 (0.64xATR) (live 1,444.45) -> signal NONE",
-  "SOL DOWN (4h close 56.156 < EMA50 61.2581; EMA20 58.934 < EMA50); ATR 0.673939; prior-24h high 58.949 / low 55.949; last 1h close 57.12 range 0.436 (0.63xATR) (live 57.0735) -> signal NONE; already short as P079; trail ACTIVE, stop 57.92823",
-  "HYPE DOWN (4h close 58.75 < EMA50 61.1963; EMA20 60.365 < EMA50); ATR 0.722031; prior-24h high 60.593 / low 57.455; last 1h close 59.911 range 0.603 (0.82xATR) (live 59.9255) -> signal NONE; slot free, no break of prior-24h low 57.455",
-  "ZEC DOWN (4h close 698.1 < EMA50 776.602; EMA20 752.2 < EMA50); ATR 14.6887; prior-24h high 761.5 / low 689; last 1h close 718.12 range 8.89 (0.59xATR) (live 716.2) -> signal NONE"
+  "BTC DOWN (5:00 PM 4h close 46,948 < EMA50 49,033.2; EMA20 47,439.7 < EMA50); ATR14(1h) 474.731; prior-24h high 47,436 / low 45,652; last 1h close 46,948 range 268 (0.55xATR) (live 46,953.5) -> signal NONE; already short as P078; trail ACTIVE, stop ratcheted 17:00 to 47,076.19",
+  "ETH DOWN (5:00 PM 4h close 1,449.2 < EMA50 1,482.37; EMA20 1,455.2 < EMA50); ATR 14.7364; prior-24h high 1,466.8 / low 1,411; last 1h close 1,449.2 range 7.8 (0.51xATR) (live 1,449.15) -> signal NONE",
+  "SOL DOWN (5:00 PM 4h close 57.302 < EMA50 61.103; EMA20 58.7786 < EMA50); ATR 0.648372; prior-24h high 58.721 / low 55.949; last 1h close 57.302 range 0.316 (0.47xATR) (live 57.2955) -> signal NONE; already short as P079; trail ACTIVE, stop ratcheted 17:00 to 57.90811",
+  "HYPE DOWN (5:00 PM 4h close 59.804 < EMA50 61.1417; EMA20 60.3115 < EMA50); ATR 0.728671; prior-24h high 60.567 / low 57.455; last 1h close 59.804 range 0.815 (1.13xATR) (live 59.8045) -> signal NONE; slot free, no break of prior-24h low 57.455",
+  "ZEC DOWN (5:00 PM 4h close 717.21 < EMA50 774.273; EMA20 748.867 < EMA50); ATR 14.0595; prior-24h high 759.25 / low 689; last 1h close 717.21 range 5.88 (0.40xATR) (live 716.845) -> signal NONE"
  ],
  "open_positions": [
   {
@@ -60,13 +60,13 @@
    "leverage": 5,
    "margin_usd": 337.49,
    "est_liq_px": 56519.0625,
-   "stop": 47115.4985149,
+   "stop": 47076.19391707,
    "target": null,
    "fees_paid": 0.7594,
-   "funding_accrued": 0.3239,
+   "funding_accrued": 0.3436,
    "opened_at": "2026-12-10 02:06:08 MST",
    "opened_ms": 1796893568678,
-   "last_check_ms": 1797030226819,
+   "last_check_ms": 1797033625112,
    "mid_at_entry": 47595.0,
    "funding_hourly_at_entry": -1.66325e-05,
    "risk_usd_at_stop": 47.16,
@@ -78,12 +78,12 @@
     "after_r": 1.0,
     "dist0": 1287.32315708,
     "ext": 45652.0,
-    "atr": 523.3923974704066,
+    "atr": 474.7313056901645,
     "active": true,
     "activated_at": "2026-12-11 00:48:00 MST"
    },
-   "mark": 46757.5,
-   "unrealized_pnl_usd": 30.02,
+   "mark": 46953.5,
+   "unrealized_pnl_usd": 23.09,
    "adjustments": [
     {
      "ts": "2026-12-11 00:48:00 MST",
@@ -108,6 +108,14 @@
      "from": 47607.4985149,
      "to": 47115.4985149,
      "reason": "chandelier trail: extreme 46126 -/+ 3.0xATR14(1h) 485.5"
+    },
+    {
+     "ts": "2026-12-11 17:00:00 MST",
+     "hr": "2026-12-11 17",
+     "field": "stop",
+     "from": 47115.4985149,
+     "to": 47076.19391707,
+     "reason": "chandelier trail: extreme 45652 -/+ 3.0xATR14(1h) 474.731"
     }
    ]
   },
@@ -123,13 +131,13 @@
    "leverage": 5,
    "margin_usd": 348.86,
    "est_liq_px": 70.077,
-   "stop": 57.92822852,
+   "stop": 57.90811452,
    "target": null,
    "fees_paid": 0.7849,
-   "funding_accrued": 0.0441,
+   "funding_accrued": 0.0639,
    "opened_at": "2026-12-10 02:06:12 MST",
    "opened_ms": 1796893572054,
-   "last_check_ms": 1797030226819,
+   "last_check_ms": 1797033625112,
    "mid_at_entry": 59.64,
    "funding_hourly_at_entry": 1.23335e-05,
    "risk_usd_at_stop": 47.16,
@@ -141,12 +149,12 @@
     "after_r": 1.0,
     "dist0": 1.55872174,
     "ext": 55.963,
-    "atr": 0.683808826399921,
+    "atr": 0.6483715051941983,
     "active": true,
     "activated_at": "2026-12-10 15:44:00 MST"
    },
-   "mark": 57.0735,
-   "unrealized_pnl_usd": 75.11,
+   "mark": 57.2955,
+   "unrealized_pnl_usd": 68.63,
    "adjustments": [
     {
      "ts": "2026-12-10 15:44:00 MST",
@@ -235,6 +243,14 @@
      "from": 57.95522852,
      "to": 57.92822852,
      "reason": "chandelier trail: extreme 56.01 -/+ 3.0xATR14(1h) 0.63941"
+    },
+    {
+     "ts": "2026-12-11 17:00:00 MST",
+     "hr": "2026-12-11 17",
+     "field": "stop",
+     "from": 57.92822852,
+     "to": 57.90811452,
+     "reason": "chandelier trail: extreme 55.963 -/+ 3.0xATR14(1h) 0.648372"
     }
    ]
   }
